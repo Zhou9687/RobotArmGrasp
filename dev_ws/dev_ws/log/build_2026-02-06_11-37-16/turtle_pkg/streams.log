@@ -1,0 +1,29 @@
+[8.415s] Invoking command in '/home/itheima/dev_ws/src/turtle_pkg': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/itheima/dev_ws/build/turtle_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/itheima/dev_ws/install/turtle_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/turtle_pkg build --build-base /home/itheima/dev_ws/build/turtle_pkg/build install --record /home/itheima/dev_ws/build/turtle_pkg/install.log --single-version-externally-managed install_data
+[10.719s] running egg_info
+[10.788s] writing ../../build/turtle_pkg/turtle_pkg.egg-info/PKG-INFO
+[10.790s] writing dependency_links to ../../build/turtle_pkg/turtle_pkg.egg-info/dependency_links.txt
+[10.793s] writing entry points to ../../build/turtle_pkg/turtle_pkg.egg-info/entry_points.txt
+[10.794s] writing requirements to ../../build/turtle_pkg/turtle_pkg.egg-info/requires.txt
+[10.799s] writing top-level names to ../../build/turtle_pkg/turtle_pkg.egg-info/top_level.txt
+[10.926s] reading manifest file '../../build/turtle_pkg/turtle_pkg.egg-info/SOURCES.txt'
+[10.934s] writing manifest file '../../build/turtle_pkg/turtle_pkg.egg-info/SOURCES.txt'
+[10.934s] running build
+[10.934s] running build_py
+[10.942s] copying turtle_pkg/turtle_gui_ctrl_node.py -> /home/itheima/dev_ws/build/turtle_pkg/build/lib/turtle_pkg
+[10.946s] copying turtle_pkg/turtle_advce_ctrl_node.py -> /home/itheima/dev_ws/build/turtle_pkg/build/lib/turtle_pkg
+[10.949s] running install
+[10.975s] running install_lib
+[11.072s] copying /home/itheima/dev_ws/build/turtle_pkg/build/lib/turtle_pkg/turtle_gui_ctrl_node.py -> /home/itheima/dev_ws/install/turtle_pkg/lib/python3.12/site-packages/turtle_pkg
+[11.073s] copying /home/itheima/dev_ws/build/turtle_pkg/build/lib/turtle_pkg/turtle_advce_ctrl_node.py -> /home/itheima/dev_ws/install/turtle_pkg/lib/python3.12/site-packages/turtle_pkg
+[11.076s] byte-compiling /home/itheima/dev_ws/install/turtle_pkg/lib/python3.12/site-packages/turtle_pkg/turtle_gui_ctrl_node.py to turtle_gui_ctrl_node.cpython-312.pyc
+[11.085s] byte-compiling /home/itheima/dev_ws/install/turtle_pkg/lib/python3.12/site-packages/turtle_pkg/turtle_advce_ctrl_node.py to turtle_advce_ctrl_node.cpython-312.pyc
+[11.091s] running install_data
+[11.091s] running install_egg_info
+[11.177s] removing '/home/itheima/dev_ws/install/turtle_pkg/lib/python3.12/site-packages/turtle_pkg-0.0.0-py3.12.egg-info' (and everything under it)
+[11.183s] Copying ../../build/turtle_pkg/turtle_pkg.egg-info to /home/itheima/dev_ws/install/turtle_pkg/lib/python3.12/site-packages/turtle_pkg-0.0.0-py3.12.egg-info
+[11.198s] running install_scripts
+[11.789s] Installing turtle_advce_ctrl_node script to /home/itheima/dev_ws/install/turtle_pkg/lib/turtle_pkg
+[11.793s] Installing turtle_ctrl_node script to /home/itheima/dev_ws/install/turtle_pkg/lib/turtle_pkg
+[11.795s] Installing turtle_gui_ctrl_node script to /home/itheima/dev_ws/install/turtle_pkg/lib/turtle_pkg
+[11.799s] writing list of installed files to '/home/itheima/dev_ws/build/turtle_pkg/install.log'
+[12.073s] Invoked command in '/home/itheima/dev_ws/src/turtle_pkg' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/itheima/dev_ws/build/turtle_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/itheima/dev_ws/install/turtle_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/turtle_pkg build --build-base /home/itheima/dev_ws/build/turtle_pkg/build install --record /home/itheima/dev_ws/build/turtle_pkg/install.log --single-version-externally-managed install_data

@@ -1,0 +1,104 @@
+[0.000000] (-) TimerEvent: {}
+[0.000658] (-) JobUnselected: {'identifier': 'arm_msg'}
+[0.001417] (-) JobUnselected: {'identifier': 'my_package'}
+[0.001558] (-) JobUnselected: {'identifier': 'turtle_pkg'}
+[0.001664] (arm_pkg) JobQueued: {'identifier': 'arm_pkg', 'dependencies': OrderedDict({'arm_msg': '/home/itheima/dev_ws/install/arm_msg'})}
+[0.001770] (arm_pkg) JobStarted: {'identifier': 'arm_pkg'}
+[0.097170] (-) TimerEvent: {}
+[0.199229] (-) TimerEvent: {}
+[0.301119] (-) TimerEvent: {}
+[0.404079] (-) TimerEvent: {}
+[0.505778] (-) TimerEvent: {}
+[0.607477] (-) TimerEvent: {}
+[0.709533] (-) TimerEvent: {}
+[0.812058] (-) TimerEvent: {}
+[0.914215] (-) TimerEvent: {}
+[1.015511] (-) TimerEvent: {}
+[1.117219] (-) TimerEvent: {}
+[1.225893] (-) TimerEvent: {}
+[1.327860] (-) TimerEvent: {}
+[1.429676] (-) TimerEvent: {}
+[1.534163] (-) TimerEvent: {}
+[1.635303] (-) TimerEvent: {}
+[1.736576] (-) TimerEvent: {}
+[1.838428] (-) TimerEvent: {}
+[1.940162] (-) TimerEvent: {}
+[2.042794] (-) TimerEvent: {}
+[2.145635] (-) TimerEvent: {}
+[2.248345] (-) TimerEvent: {}
+[2.353157] (-) TimerEvent: {}
+[2.457231] (-) TimerEvent: {}
+[2.559431] (-) TimerEvent: {}
+[2.660908] (-) TimerEvent: {}
+[2.764855] (-) TimerEvent: {}
+[2.871294] (-) TimerEvent: {}
+[2.973017] (-) TimerEvent: {}
+[3.073940] (-) TimerEvent: {}
+[3.177720] (-) TimerEvent: {}
+[3.279120] (-) TimerEvent: {}
+[3.381497] (-) TimerEvent: {}
+[3.483129] (-) TimerEvent: {}
+[3.585627] (-) TimerEvent: {}
+[3.689493] (-) TimerEvent: {}
+[3.790189] (-) TimerEvent: {}
+[3.893437] (-) TimerEvent: {}
+[3.995435] (-) TimerEvent: {}
+[4.067930] (arm_pkg) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/arm_pkg', 'build', '--build-base', '/home/itheima/dev_ws/build/arm_pkg/build', 'install', '--record', '/home/itheima/dev_ws/build/arm_pkg/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/itheima/dev_ws/src/arm_pkg', 'env': {'PYTHON_BASIC_REPL': '1', 'SERVER_SCRIPT_PRODUCT': '/home/itheima/.trae-server/bin/stable-91f22ddb51011710299a69e1fd5594a71b47fabf-debian10/product.json', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'ARCH': 'x86_64', 'SERVER_PACKAGE_NAME': 'Trae-linux-x64-1108025242626_19.tar.gz', 'AI_AGENT': 'TRAE', 'USER': 'itheima', 'SSH_CLIENT': '192.168.67.1 2206 22', 'DISTRO_COMMIT': '91f22ddb51011710299a69e1fd5594a71b47fabf', 'XDG_SESSION_TYPE': 'tty', 'GIT_ASKPASS': '/home/itheima/.trae-server/bin/stable-91f22ddb51011710299a69e1fd5594a71b47fabf-debian10/extensions/git/dist/askpass.sh', 'SERVER_LISTEN_FLAG': '--port=0', 'MANAGER_LOGS_DIR': '/home/itheima/.trae-server/manager-logs/1770446077572_304913', 'SCRIPT_ID': 'c6b25788df1a6294c766223e', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/home/itheima/dev_ws/install/arm_msg/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'BROWSER': '/home/itheima/.trae-server/bin/stable-91f22ddb51011710299a69e1fd5594a71b47fabf-debian10/bin/helpers/browser.sh', 'HOME': '/home/itheima', 'OLDPWD': '/home/itheima/dev_ws', 'TERM_PROGRAM_VERSION': '1.107.1', 'SERVER_APP_NAME': 'Trae', 'VSCODE_IPC_HOOK_CLI': '/run/user/1000/vscode-ipc-df3ce222-fea9-4463-8237-40253a12f9df.sock', 'OS_RELEASE_ID': 'ubuntu', 'TRAE_SANDBOX_CLI_PATH': '/home/itheima/.trae-server/bin/stable-91f22ddb51011710299a69e1fd5594a71b47fabf-debian10/modules/sandbox/trae-sandbox', 'ROS_PYTHON_VERSION': '3', 'TRAE_RESOLVE_TYPE': 'ssh', 'PAGER': '', 'VSCODE_GIT_ASKPASS_MAIN': '/home/itheima/.trae-server/bin/stable-91f22ddb51011710299a69e1fd5594a71b47fabf-debian10/extensions/git/dist/askpass-main.js', 'SERVER_DOWNLOAD_PREFIX': 'https://lf-cdn.trae.com.cn/obj/trae-com-cn/pkg/server/releases/stable/91f22ddb51011710299a69e1fd5594a71b47fabf/linux-debian10/', 'PS1': '\\n(TraeAI-5) \\w [$?] $', 'VSCODE_GIT_ASKPASS_NODE': '/home/itheima/.trae-server/bin/stable-91f22ddb51011710299a69e1fd5594a71b47fabf-debian10/node', 'TRAE_AI_SHELL_ID': '5', 'NO_USE_FETCH': '', 'TRAE_SANDBOX_SOURCE_FLAG_PATH': '/tmp/sandbox-source-flag-4645ff11-9670-41ae-bc36-f7d28e44564c', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'BUNDLED_DEBUGPY_PATH': '/home/itheima/.trae-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/libs/debugpy', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'SERVER_DIR': '/home/itheima/.trae-server/bin/stable-91f22ddb51011710299a69e1fd5594a71b47fabf-debian10', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'TRAE_SANDBOX_STORAGE_PATH': '/home/itheima/.trae-server/ai-agent/sandbox', 'SAFE_RM_AUTO_ADD_TEMP': '1', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'itheima', 'SAFE_RM_DENIED_PATH': '/home/itheima/dev_ws/.vscode:/home/itheima/dev_ws/.vscode:/home/itheima/dev_ws/.trae:/home/itheima/dev_ws/.trae:/home/itheima/dev_ws/.git:/home/itheima/dev_ws/.git', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TRAE_REMOTE_SKIP_REMOTE_CHECK': '', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'DISTRO_VERSION': '1.107.1', 'XDG_SESSION_ID': '39', 'SERVER_INITIAL_EXTENSIONS': '', 'TRAE_SANDBOX_LOG_DIR': '/home/itheima/.trae-server/manager-logs/1770446077572_304913/Modular', 'EXTRACT_RETRY_COUNT': '0', 'TRAE_DETECT_COUNTRY_CODE': '', 'AHA_RUNTIME_DIR': '/home/itheima/.trae-server/socks/96825/91f22dd', 'HISTCONTROL': 'ignorespace', 'vscode_base_dir': '/home/itheima/.trae-server', 'PATH': '\\home\\itheima/.trae-server/tools/trae-gopls/current:\\home\\itheima/.trae-server/sdks/workspaces/ace97eb0/versions/node/current:\\home\\itheima/.trae-server/sdks/versions/node/current:\\home\\itheima/.trae-server/tools/trae-gopls/current:\\home\\itheima/.trae-server/sdks/workspaces/ace97eb0/versions/node/current:\\home\\itheima/.trae-server/sdks/versions/node/current:/home/itheima/.trae-server/bin/stable-91f22ddb51011710299a69e1fd5594a71b47fabf-debian10/bin/remote-cli:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/itheima/.trae-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/scripts/noConfigScripts', 'PLATFORM': 'linux', 'DISTRO_QUALITY': 'stable', 'XDG_RUNTIME_DIR': '/run/user/1000', 'SERVER_SCRIPT': '/home/itheima/.trae-server/bin/stable-91f22ddb51011710299a69e1fd5594a71b47fabf-debian10/index_trae.js', 'FILESYSTEM_CASE_SENSITIVE': 'true', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/home/itheima/.trae-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-f1d63b5d414e3bdf.txt', 'LANG': 'zh_CN.UTF-8', 'PYTHONSTARTUP': '/home/itheima/.trae-server/data/User/workspaceStorage/ace97eb09d01d6ba12e8fe713876833b/ms-python.python/pythonrc.py', 'SERVER_PIDFILE': '/home/itheima/.trae-server/.stable-91f22ddb51011710299a69e1fd5594a71b47fabf.pid', 'TRAE_SANDBOX_CONFIG_NAME': '697e0036efc9b5849a769e73', 'SERVER_LOGS_DIR': '/home/itheima/.trae-server/logs', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'DOWNLOAD_RETRY_COUNT': '0', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-7f837b2386.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/home/itheima/dev_ws/install/arm_msg:/opt/ros/jazzy', 'SHELL': '/bin/bash', '__trae_PS1': '\\n(TraeAI-5) \\w [$?] $', 'SERVER_HOST': '127.0.0.1', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'SERVER_LOGFILE': '/home/itheima/.trae-server/.stable-91f22ddb51011710299a69e1fd5594a71b47fabf.log', 'TRAE_SANDBOX_TRACE_FILE': '/tmp/trae_sandbox_trace_5cc7c4ce-4ec1-4848-8773-0a553af93e59.jsonl', 'TRAE_STORE_REGION': 'SG', 'DISTRO_VSCODIUM_RELEASE': '', 'TMP_DIR': '/run/user/1000', 'SERVER_TOKENFILE': '/home/itheima/.trae-server/.stable-91f22ddb51011710299a69e1fd5594a71b47fabf.token', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'GIT_PAGER': '', 'TRAE_REMOTE_EXTENSION_REGION': 'cn', 'SERVER_EXTENSIONS_DIR': '/home/itheima/.trae-server/extensions', 'PWD': '/home/itheima/dev_ws/build/arm_pkg', 'SAFE_RM_ALLOWED_PATH': '/home/itheima/dev_ws:/home/itheima/dev_ws', 'SERVER_APP_VERSION': '', 'TERM_PRODUCT': 'Trae', 'SSH_CONNECTION': '192.168.67.1 2206 192.168.67.136 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'SERVER_ARCH': 'x64', 'PYTHONPATH': '/home/itheima/dev_ws/build/arm_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/itheima/dev_ws/install/arm_pkg/lib/python3.12/site-packages:/home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'SAFE_RM_PROTECTION_FLAG': '/tmp/safe-rm-protection-flag-2fd6d2d3-f651-44e5-9d23-b25b48161b90', 'TRAE_DETECT_REGION': 'CN', 'COLCON': '1', 'SAFE_RM_SOURCE_FLAG': '/tmp/safe-rm-source-flag-412fe8e3-768f-4c22-a350-bb4e49a1f545', 'SERVER_APP_QUALITY': 'stable', 'SERVER_DATA_DIR': '/home/itheima/.trae-server', 'REMOTE_VERSION': '1108025242626_19', 'CMAKE_PREFIX_PATH': '/home/itheima/dev_ws/install/arm_msg:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[4.095997] (-) TimerEvent: {}
+[4.199473] (-) TimerEvent: {}
+[4.302055] (-) TimerEvent: {}
+[4.405483] (-) TimerEvent: {}
+[4.507124] (-) TimerEvent: {}
+[4.609864] (-) TimerEvent: {}
+[4.712982] (-) TimerEvent: {}
+[4.814941] (-) TimerEvent: {}
+[4.916431] (-) TimerEvent: {}
+[5.019828] (-) TimerEvent: {}
+[5.122674] (-) TimerEvent: {}
+[5.225249] (-) TimerEvent: {}
+[5.289154] (arm_pkg) StdoutLine: {'line': b'running egg_info\n'}
+[5.327060] (-) TimerEvent: {}
+[5.430951] (-) TimerEvent: {}
+[5.525736] (arm_pkg) StdoutLine: {'line': b'writing ../../build/arm_pkg/arm_pkg.egg-info/PKG-INFO\n'}
+[5.531332] (-) TimerEvent: {}
+[5.537178] (arm_pkg) StdoutLine: {'line': b'writing dependency_links to ../../build/arm_pkg/arm_pkg.egg-info/dependency_links.txt\n'}
+[5.540597] (arm_pkg) StdoutLine: {'line': b'writing entry points to ../../build/arm_pkg/arm_pkg.egg-info/entry_points.txt\n'}
+[5.551512] (arm_pkg) StdoutLine: {'line': b'writing requirements to ../../build/arm_pkg/arm_pkg.egg-info/requires.txt\n'}
+[5.554316] (arm_pkg) StdoutLine: {'line': b'writing top-level names to ../../build/arm_pkg/arm_pkg.egg-info/top_level.txt\n'}
+[5.631739] (-) TimerEvent: {}
+[5.733918] (-) TimerEvent: {}
+[5.835645] (-) TimerEvent: {}
+[5.894109] (arm_pkg) StdoutLine: {'line': b"reading manifest file '../../build/arm_pkg/arm_pkg.egg-info/SOURCES.txt'\n"}
+[5.897100] (arm_pkg) StdoutLine: {'line': b"writing manifest file '../../build/arm_pkg/arm_pkg.egg-info/SOURCES.txt'\n"}
+[5.901323] (arm_pkg) StdoutLine: {'line': b'running build\n'}
+[5.902144] (arm_pkg) StdoutLine: {'line': b'running build_py\n'}
+[5.902995] (arm_pkg) StdoutLine: {'line': b'running install\n'}
+[5.922010] (arm_pkg) StdoutLine: {'line': b'running install_lib\n'}
+[5.935755] (-) TimerEvent: {}
+[6.015896] (arm_pkg) StdoutLine: {'line': b'running install_data\n'}
+[6.018759] (arm_pkg) StdoutLine: {'line': b'copying launch/arm_record_playback.launch.py -> /home/itheima/dev_ws/install/arm_pkg/share/arm_pkg/launch\n'}
+[6.021004] (arm_pkg) StdoutLine: {'line': b'running install_egg_info\n'}
+[6.036348] (-) TimerEvent: {}
+[6.114055] (arm_pkg) StdoutLine: {'line': b"removing '/home/itheima/dev_ws/install/arm_pkg/lib/python3.12/site-packages/arm_pkg-0.0.0-py3.12.egg-info' (and everything under it)\n"}
+[6.118110] (arm_pkg) StdoutLine: {'line': b'Copying ../../build/arm_pkg/arm_pkg.egg-info to /home/itheima/dev_ws/install/arm_pkg/lib/python3.12/site-packages/arm_pkg-0.0.0-py3.12.egg-info\n'}
+[6.121733] (arm_pkg) StdoutLine: {'line': b'running install_scripts\n'}
+[6.136619] (-) TimerEvent: {}
+[6.237836] (-) TimerEvent: {}
+[6.340330] (-) TimerEvent: {}
+[6.442658] (-) TimerEvent: {}
+[6.545182] (-) TimerEvent: {}
+[6.648642] (-) TimerEvent: {}
+[6.708360] (arm_pkg) StdoutLine: {'line': b'Installing arm_joint_node script to /home/itheima/dev_ws/install/arm_pkg/lib/arm_pkg\n'}
+[6.717210] (arm_pkg) StdoutLine: {'line': b'Installing arm_playback_node script to /home/itheima/dev_ws/install/arm_pkg/lib/arm_pkg\n'}
+[6.719003] (arm_pkg) StdoutLine: {'line': b'Installing arm_record_node script to /home/itheima/dev_ws/install/arm_pkg/lib/arm_pkg\n'}
+[6.722462] (arm_pkg) StdoutLine: {'line': b'Installing arm_record_playback_node script to /home/itheima/dev_ws/install/arm_pkg/lib/arm_pkg\n'}
+[6.723099] (arm_pkg) StdoutLine: {'line': b'Installing gui_record_playback_node script to /home/itheima/dev_ws/install/arm_pkg/lib/arm_pkg\n'}
+[6.723229] (arm_pkg) StdoutLine: {'line': b"writing list of installed files to '/home/itheima/dev_ws/build/arm_pkg/install.log'\n"}
+[6.754016] (-) TimerEvent: {}
+[6.858212] (-) TimerEvent: {}
+[6.965463] (-) TimerEvent: {}
+[7.066617] (-) TimerEvent: {}
+[7.119257] (arm_pkg) CommandEnded: {'returncode': 0}
+[7.170281] (-) TimerEvent: {}
+[7.182604] (arm_pkg) JobEnded: {'identifier': 'arm_pkg', 'rc': 0}
+[7.186442] (-) EventReactorShutdown: {}

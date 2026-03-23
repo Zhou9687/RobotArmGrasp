@@ -1,0 +1,27 @@
+[5.684s] Invoking command in '/home/itheima/dev_ws/src/arm_pkg': AMENT_PREFIX_PATH=/home/itheima/dev_ws/install/arm_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/itheima/dev_ws/install/arm_msg:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/itheima/dev_ws/install/arm_msg/lib:${LD_LIBRARY_PATH} PS1=\n(TraeAI-5) \w [$?] $ PYTHONPATH=/home/itheima/dev_ws/build/arm_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/itheima/dev_ws/install/arm_pkg/lib/python3.12/site-packages:/home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages:${PYTHONPATH} __trae_PS1=\n(TraeAI-5) \w [$?] $ /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/arm_pkg build --build-base /home/itheima/dev_ws/build/arm_pkg/build install --record /home/itheima/dev_ws/build/arm_pkg/install.log --single-version-externally-managed install_data
+[6.909s] running egg_info
+[6.977s] writing ../../build/arm_pkg/arm_pkg.egg-info/PKG-INFO
+[6.980s] writing dependency_links to ../../build/arm_pkg/arm_pkg.egg-info/dependency_links.txt
+[6.982s] writing entry points to ../../build/arm_pkg/arm_pkg.egg-info/entry_points.txt
+[6.986s] writing requirements to ../../build/arm_pkg/arm_pkg.egg-info/requires.txt
+[6.992s] writing top-level names to ../../build/arm_pkg/arm_pkg.egg-info/top_level.txt
+[7.161s] reading manifest file '../../build/arm_pkg/arm_pkg.egg-info/SOURCES.txt'
+[7.164s] writing manifest file '../../build/arm_pkg/arm_pkg.egg-info/SOURCES.txt'
+[7.166s] running build
+[7.166s] running build_py
+[7.168s] running install
+[7.183s] running install_lib
+[7.268s] running install_data
+[7.273s] creating /home/itheima/dev_ws/install/arm_pkg/share/arm_pkg/launch
+[7.273s] copying launch/arm_system.launch.py -> /home/itheima/dev_ws/install/arm_pkg/share/arm_pkg/launch
+[7.273s] running install_egg_info
+[7.356s] removing '/home/itheima/dev_ws/install/arm_pkg/lib/python3.12/site-packages/arm_pkg-0.0.0-py3.12.egg-info' (and everything under it)
+[7.357s] Copying ../../build/arm_pkg/arm_pkg.egg-info to /home/itheima/dev_ws/install/arm_pkg/lib/python3.12/site-packages/arm_pkg-0.0.0-py3.12.egg-info
+[7.362s] running install_scripts
+[7.984s] Installing arm_joint_node script to /home/itheima/dev_ws/install/arm_pkg/lib/arm_pkg
+[7.985s] Installing arm_playback_node script to /home/itheima/dev_ws/install/arm_pkg/lib/arm_pkg
+[7.990s] Installing arm_record_node script to /home/itheima/dev_ws/install/arm_pkg/lib/arm_pkg
+[7.992s] Installing arm_record_playback_node script to /home/itheima/dev_ws/install/arm_pkg/lib/arm_pkg
+[7.993s] Installing gui_record_playback_node script to /home/itheima/dev_ws/install/arm_pkg/lib/arm_pkg
+[7.995s] writing list of installed files to '/home/itheima/dev_ws/build/arm_pkg/install.log'
+[8.157s] Invoked command in '/home/itheima/dev_ws/src/arm_pkg' returned '0': AMENT_PREFIX_PATH=/home/itheima/dev_ws/install/arm_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/itheima/dev_ws/install/arm_msg:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/itheima/dev_ws/install/arm_msg/lib:${LD_LIBRARY_PATH} PS1=\n(TraeAI-5) \w [$?] $ PYTHONPATH=/home/itheima/dev_ws/build/arm_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/itheima/dev_ws/install/arm_pkg/lib/python3.12/site-packages:/home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages:${PYTHONPATH} __trae_PS1=\n(TraeAI-5) \w [$?] $ /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/arm_pkg build --build-base /home/itheima/dev_ws/build/arm_pkg/build install --record /home/itheima/dev_ws/build/arm_pkg/install.log --single-version-externally-managed install_data

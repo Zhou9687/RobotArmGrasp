@@ -1,0 +1,9 @@
+[console_scripts]
+arm_catch_box_node = arm_pkg.arm_catch_box_node:main
+arm_catch_box_node2 = arm_pkg.arm_catch_box_node2:main
+arm_joint_node = arm_pkg.arm_joint_node:main
+arm_playback_node = arm_pkg.arm_playback_node:main
+arm_record_node = arm_pkg.arm_record_node:main
+arm_record_playback_node = arm_pkg.arm_record_playback_node:main
+gui_record_playback_node = arm_pkg.gui_record_playback_node:main
+robot_nod_node = arm_pkg.robot_nod_node:main

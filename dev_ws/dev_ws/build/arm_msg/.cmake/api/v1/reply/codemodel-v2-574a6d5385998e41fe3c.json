@@ -1,0 +1,242 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-31f6e8f5a8220e69cf01.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				},
+				{
+					"build" : "arm_msg__py",
+					"jsonFile" : "directory-arm_msg__py-d9b85ee5f614c3114527.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/itheima/dev_ws/build/arm_msg/arm_msg__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "arm_msg",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_arm_msg_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_arm_msg_egg-557123eb54a643e4dc3a.json",
+					"name" : "ament_cmake_python_build_arm_msg_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_arm_msg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_arm_msg-fc2e419de529d8337bfe.json",
+					"name" : "ament_cmake_python_copy_arm_msg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "arm_msg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-arm_msg-709542be88e8e0726b28.json",
+					"name" : "arm_msg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "arm_msg__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-arm_msg__cpp-b4e66184da95e2ecac61.json",
+					"name" : "arm_msg__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "arm_msg__py::@7ae6963ee00e447fe55f",
+					"jsonFile" : "target-arm_msg__py-92875f96d56fd1bb9b8b.json",
+					"name" : "arm_msg__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "arm_msg__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-arm_msg__rosidl_generator_c-ccb0a88377d8388c3907.json",
+					"name" : "arm_msg__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "arm_msg__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-arm_msg__rosidl_generator_py-137f4faf893b76fd8b66.json",
+					"name" : "arm_msg__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "arm_msg__rosidl_generator_type_description::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-arm_msg__rosidl_generator_type_description-1d1852c9169488ebf458.json",
+					"name" : "arm_msg__rosidl_generator_type_description",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "arm_msg__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-arm_msg__rosidl_typesupport_c-2825c0319f16abbe8367.json",
+					"name" : "arm_msg__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "arm_msg__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-arm_msg__rosidl_typesupport_cpp-b0c6bb085520b4ef2891.json",
+					"name" : "arm_msg__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "arm_msg__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-arm_msg__rosidl_typesupport_fastrtps_c-7a4ab3aa937f01e998f3.json",
+					"name" : "arm_msg__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "arm_msg__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-arm_msg__rosidl_typesupport_fastrtps_cpp-91cdc9e2ca2ba899eddb.json",
+					"name" : "arm_msg__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "arm_msg__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-arm_msg__rosidl_typesupport_introspection_c-5f6e2cbe9e731860dc5e.json",
+					"name" : "arm_msg__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "arm_msg__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-arm_msg__rosidl_typesupport_introspection_cpp-2e9bd63aa569b855d741.json",
+					"name" : "arm_msg__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "arm_msg_s__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-arm_msg_s__rosidl_typesupport_c-ed8753be6ed387c31c01.json",
+					"name" : "arm_msg_s__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "arm_msg_s__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-arm_msg_s__rosidl_typesupport_fastrtps_c-0afaef3dbe45d458a1b9.json",
+					"name" : "arm_msg_s__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "arm_msg_s__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-arm_msg_s__rosidl_typesupport_introspection_c-0a974fb7cea3eb3322df.json",
+					"name" : "arm_msg_s__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "arm_msg_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-arm_msg_uninstall-499c05c73a83073dba16.json",
+					"name" : "arm_msg_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-3592c8a798a349c60cd1.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/itheima/dev_ws/build/arm_msg",
+		"source" : "/home/itheima/dev_ws/src/arm_msg"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

@@ -1,0 +1,27 @@
+[6.378s] Invoking command in '/home/itheima/dev_ws/src/vision_pkg': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=\n(TraeAI-5) \w [$?] $ PYTHONPATH=/home/itheima/dev_ws/build/vision_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/itheima/dev_ws/install/vision_pkg/lib/python3.12/site-packages:${PYTHONPATH} __trae_PS1=\n(TraeAI-5) \w [$?] $ /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/vision_pkg build --build-base /home/itheima/dev_ws/build/vision_pkg/build install --record /home/itheima/dev_ws/build/vision_pkg/install.log --single-version-externally-managed install_data
+[8.260s] running egg_info
+[8.325s] writing ../../build/vision_pkg/vision_pkg.egg-info/PKG-INFO
+[8.327s] writing dependency_links to ../../build/vision_pkg/vision_pkg.egg-info/dependency_links.txt
+[8.327s] writing entry points to ../../build/vision_pkg/vision_pkg.egg-info/entry_points.txt
+[8.327s] writing requirements to ../../build/vision_pkg/vision_pkg.egg-info/requires.txt
+[8.328s] writing top-level names to ../../build/vision_pkg/vision_pkg.egg-info/top_level.txt
+[8.483s] reading manifest file '../../build/vision_pkg/vision_pkg.egg-info/SOURCES.txt'
+[8.487s] writing manifest file '../../build/vision_pkg/vision_pkg.egg-info/SOURCES.txt'
+[8.489s] running build
+[8.489s] running build_py
+[8.492s] copying vision_pkg/box_tf_node.py -> /home/itheima/dev_ws/build/vision_pkg/build/lib/vision_pkg
+[8.493s] running install
+[8.517s] running install_lib
+[8.587s] copying /home/itheima/dev_ws/build/vision_pkg/build/lib/vision_pkg/box_tf_node.py -> /home/itheima/dev_ws/install/vision_pkg/lib/python3.12/site-packages/vision_pkg
+[8.591s] byte-compiling /home/itheima/dev_ws/install/vision_pkg/lib/python3.12/site-packages/vision_pkg/box_tf_node.py to box_tf_node.cpython-312.pyc
+[8.594s] running install_data
+[8.597s] running install_egg_info
+[8.695s] removing '/home/itheima/dev_ws/install/vision_pkg/lib/python3.12/site-packages/vision_pkg-0.0.0-py3.12.egg-info' (and everything under it)
+[8.700s] Copying ../../build/vision_pkg/vision_pkg.egg-info to /home/itheima/dev_ws/install/vision_pkg/lib/python3.12/site-packages/vision_pkg-0.0.0-py3.12.egg-info
+[8.705s] running install_scripts
+[9.221s] Installing box_detect_node script to /home/itheima/dev_ws/install/vision_pkg/lib/vision_pkg
+[9.221s] Installing box_tf_node script to /home/itheima/dev_ws/install/vision_pkg/lib/vision_pkg
+[9.222s] Installing camera_native_node script to /home/itheima/dev_ws/install/vision_pkg/lib/vision_pkg
+[9.225s] Installing hsv_image_node script to /home/itheima/dev_ws/install/vision_pkg/lib/vision_pkg
+[9.228s] writing list of installed files to '/home/itheima/dev_ws/build/vision_pkg/install.log'
+[9.319s] Invoked command in '/home/itheima/dev_ws/src/vision_pkg' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=\n(TraeAI-5) \w [$?] $ PYTHONPATH=/home/itheima/dev_ws/build/vision_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/itheima/dev_ws/install/vision_pkg/lib/python3.12/site-packages:${PYTHONPATH} __trae_PS1=\n(TraeAI-5) \w [$?] $ /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/vision_pkg build --build-base /home/itheima/dev_ws/build/vision_pkg/build install --record /home/itheima/dev_ws/build/vision_pkg/install.log --single-version-externally-managed install_data

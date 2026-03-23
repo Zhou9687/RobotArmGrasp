@@ -1,0 +1,904 @@
+[0.000000] (-) TimerEvent: {}
+[0.002532] (-) JobUnselected: {'identifier': 'my_package'}
+[0.003013] (-) JobUnselected: {'identifier': 'turtle_pkg'}
+[0.003063] (arm_msg) JobQueued: {'identifier': 'arm_msg', 'dependencies': OrderedDict()}
+[0.003099] (arm_pkg) JobQueued: {'identifier': 'arm_pkg', 'dependencies': OrderedDict({'arm_msg': '/home/itheima/dev_ws/install/arm_msg'})}
+[0.004986] (arm_msg) JobStarted: {'identifier': 'arm_msg'}
+[0.070800] (arm_msg) JobProgress: {'identifier': 'arm_msg', 'progress': 'cmake'}
+[0.077756] (arm_msg) Command: {'cmd': ['/usr/bin/cmake', '/home/itheima/dev_ws/src/arm_msg', '-DCMAKE_INSTALL_PREFIX=/home/itheima/dev_ws/install/arm_msg'], 'cwd': '/home/itheima/dev_ws/build/arm_msg', 'env': OrderedDict({'PYTHON_BASIC_REPL': '1', 'SERVER_SCRIPT_PRODUCT': '/home/itheima/.trae-server/bin/stable-91f22ddb51011710299a69e1fd5594a71b47fabf-debian10/product.json', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'ARCH': 'x86_64', 'SERVER_PACKAGE_NAME': 'Trae-linux-x64-1108025242626_19.tar.gz', 'AI_AGENT': 'TRAE', 'USER': 'itheima', 'SSH_CLIENT': '192.168.67.1 7748 22', 'DISTRO_COMMIT': '91f22ddb51011710299a69e1fd5594a71b47fabf', 'XDG_SESSION_TYPE': 'tty', 'GIT_ASKPASS': '/home/itheima/.trae-server/bin/stable-91f22ddb51011710299a69e1fd5594a71b47fabf-debian10/extensions/git/dist/askpass.sh', 'SERVER_LISTEN_FLAG': '--port=0', 'MANAGER_LOGS_DIR': '/home/itheima/.trae-server/manager-logs/1770282029893_269504', 'SCRIPT_ID': 'e956ee912ea3eca452df708e', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'BROWSER': '/home/itheima/.trae-server/bin/stable-91f22ddb51011710299a69e1fd5594a71b47fabf-debian10/bin/helpers/browser.sh', 'HOME': '/home/itheima', 'OLDPWD': '/home/itheima/dev_ws/src', 'TERM_PROGRAM_VERSION': '1.107.1', 'SERVER_APP_NAME': 'Trae', 'VSCODE_IPC_HOOK_CLI': '/run/user/1000/vscode-ipc-600cae28-43e5-4b86-a50c-1b735d31ae86.sock', 'OS_RELEASE_ID': 'ubuntu', 'TRAE_SANDBOX_CLI_PATH': '/home/itheima/.trae-server/bin/stable-91f22ddb51011710299a69e1fd5594a71b47fabf-debian10/modules/sandbox/trae-sandbox', 'ROS_PYTHON_VERSION': '3', 'TRAE_RESOLVE_TYPE': 'ssh', 'PAGER': '', 'VSCODE_GIT_ASKPASS_MAIN': '/home/itheima/.trae-server/bin/stable-91f22ddb51011710299a69e1fd5594a71b47fabf-debian10/extensions/git/dist/askpass-main.js', 'SERVER_DOWNLOAD_PREFIX': 'https://lf-cdn.trae.com.cn/obj/trae-com-cn/pkg/server/releases/stable/91f22ddb51011710299a69e1fd5594a71b47fabf/linux-debian10/', 'PS1': '\\n(TraeAI-5) \\w [$?] $', 'VSCODE_GIT_ASKPASS_NODE': '/home/itheima/.trae-server/bin/stable-91f22ddb51011710299a69e1fd5594a71b47fabf-debian10/node', 'TRAE_AI_SHELL_ID': '5', 'NO_USE_FETCH': '', 'TRAE_SANDBOX_SOURCE_FLAG_PATH': '/tmp/sandbox-source-flag-73619b49-6d13-4a86-8e8a-765c87ab1081', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'BUNDLED_DEBUGPY_PATH': '/home/itheima/.trae-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/libs/debugpy', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'SERVER_DIR': '/home/itheima/.trae-server/bin/stable-91f22ddb51011710299a69e1fd5594a71b47fabf-debian10', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'TRAE_SANDBOX_STORAGE_PATH': '/home/itheima/.trae-server/ai-agent/sandbox', 'SAFE_RM_AUTO_ADD_TEMP': '1', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'itheima', 'SAFE_RM_DENIED_PATH': '/home/itheima/dev_ws/.vscode:/home/itheima/dev_ws/.vscode:/home/itheima/dev_ws/.trae:/home/itheima/dev_ws/.trae:/home/itheima/dev_ws/.git:/home/itheima/dev_ws/.git', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TRAE_REMOTE_SKIP_REMOTE_CHECK': '', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'DISTRO_VERSION': '1.107.1', 'XDG_SESSION_ID': '46', 'SERVER_INITIAL_EXTENSIONS': '', 'TRAE_SANDBOX_LOG_DIR': '/home/itheima/.trae-server/manager-logs/1770282029893_269504/Modular', 'EXTRACT_RETRY_COUNT': '0', 'TRAE_DETECT_COUNTRY_CODE': '', 'AHA_RUNTIME_DIR': '/home/itheima/.trae-server/socks/57952/91f22dd', 'HISTCONTROL': 'ignorespace', 'vscode_base_dir': '/home/itheima/.trae-server', 'PATH': '\\home\\itheima/.trae-server/tools/trae-gopls/current:\\home\\itheima/.trae-server/sdks/workspaces/ace97eb0/versions/node/current:\\home\\itheima/.trae-server/sdks/versions/node/current:\\home\\itheima/.trae-server/tools/trae-gopls/current:\\home\\itheima/.trae-server/sdks/workspaces/ace97eb0/versions/node/current:\\home\\itheima/.trae-server/sdks/versions/node/current:/home/itheima/.trae-server/bin/stable-91f22ddb51011710299a69e1fd5594a71b47fabf-debian10/bin/remote-cli:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/itheima/.trae-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/scripts/noConfigScripts', 'PLATFORM': 'linux', 'DISTRO_QUALITY': 'stable', 'XDG_RUNTIME_DIR': '/run/user/1000', 'SERVER_SCRIPT': '/home/itheima/.trae-server/bin/stable-91f22ddb51011710299a69e1fd5594a71b47fabf-debian10/index_trae.js', 'FILESYSTEM_CASE_SENSITIVE': 'true', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/home/itheima/.trae-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-f1d63b5d414e3bdf.txt', 'LANG': 'zh_CN.UTF-8', 'PYTHONSTARTUP': '/home/itheima/.trae-server/data/User/workspaceStorage/ace97eb09d01d6ba12e8fe713876833b/ms-python.python/pythonrc.py', 'SERVER_PIDFILE': '/home/itheima/.trae-server/.stable-91f22ddb51011710299a69e1fd5594a71b47fabf.pid', 'TRAE_SANDBOX_CONFIG_NAME': '697e0036efc9b5849a769e73', 'SERVER_LOGS_DIR': '/home/itheima/.trae-server/logs', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'DOWNLOAD_RETRY_COUNT': '0', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-7f837b2386.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', '__trae_PS1': '\\n(TraeAI-5) \\w [$?] $', 'SERVER_HOST': '127.0.0.1', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'SERVER_LOGFILE': '/home/itheima/.trae-server/.stable-91f22ddb51011710299a69e1fd5594a71b47fabf.log', 'TRAE_SANDBOX_TRACE_FILE': '/tmp/trae_sandbox_trace_e2e5a66b-8b66-413a-9d8f-d1cd5ada8b00.jsonl', 'TRAE_STORE_REGION': 'SG', 'DISTRO_VSCODIUM_RELEASE': '', 'TMP_DIR': '/run/user/1000', 'SERVER_TOKENFILE': '/home/itheima/.trae-server/.stable-91f22ddb51011710299a69e1fd5594a71b47fabf.token', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'GIT_PAGER': '', 'TRAE_REMOTE_EXTENSION_REGION': 'cn', 'SERVER_EXTENSIONS_DIR': '/home/itheima/.trae-server/extensions', 'PWD': '/home/itheima/dev_ws/build/arm_msg', 'SAFE_RM_ALLOWED_PATH': '/home/itheima/dev_ws:/home/itheima/dev_ws', 'SERVER_APP_VERSION': '', 'TERM_PRODUCT': 'Trae', 'SSH_CONNECTION': '192.168.67.1 7748 192.168.67.136 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'SERVER_ARCH': 'x64', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'SAFE_RM_PROTECTION_FLAG': '/tmp/safe-rm-protection-flag-54676925-56c9-424a-a32f-9f6c7facc74a', 'TRAE_DETECT_REGION': 'CN', 'COLCON': '1', 'SAFE_RM_SOURCE_FLAG': '/tmp/safe-rm-source-flag-f1a2d1f1-a2ca-42de-ae17-3196aad62378', 'SERVER_APP_QUALITY': 'stable', 'SERVER_DATA_DIR': '/home/itheima/.trae-server', 'REMOTE_VERSION': '1108025242626_19', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.109893] (-) TimerEvent: {}
+[0.212505] (-) TimerEvent: {}
+[0.313624] (-) TimerEvent: {}
+[0.420100] (-) TimerEvent: {}
+[0.525886] (-) TimerEvent: {}
+[0.629769] (-) TimerEvent: {}
+[0.742425] (-) TimerEvent: {}
+[0.844007] (-) TimerEvent: {}
+[0.947275] (-) TimerEvent: {}
+[1.051788] (-) TimerEvent: {}
+[1.074581] (arm_msg) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[1.152191] (-) TimerEvent: {}
+[1.254168] (-) TimerEvent: {}
+[1.359812] (-) TimerEvent: {}
+[1.461289] (-) TimerEvent: {}
+[1.565787] (-) TimerEvent: {}
+[1.673520] (-) TimerEvent: {}
+[1.780184] (-) TimerEvent: {}
+[1.881175] (-) TimerEvent: {}
+[1.896099] (arm_msg) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[1.982111] (-) TimerEvent: {}
+[2.084774] (-) TimerEvent: {}
+[2.113087] (arm_msg) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[2.187233] (-) TimerEvent: {}
+[2.290356] (-) TimerEvent: {}
+[2.391109] (-) TimerEvent: {}
+[2.494334] (-) TimerEvent: {}
+[2.596269] (-) TimerEvent: {}
+[2.686219] (arm_msg) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[2.697358] (-) TimerEvent: {}
+[2.729081] (arm_msg) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[2.744415] (arm_msg) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[2.747460] (arm_msg) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[2.797387] (-) TimerEvent: {}
+[2.843990] (arm_msg) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[2.898257] (-) TimerEvent: {}
+[3.000780] (-) TimerEvent: {}
+[3.102308] (-) TimerEvent: {}
+[3.205260] (-) TimerEvent: {}
+[3.308314] (-) TimerEvent: {}
+[3.413617] (-) TimerEvent: {}
+[3.515831] (-) TimerEvent: {}
+[3.548264] (arm_msg) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[3.586028] (arm_msg) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[3.588073] (arm_msg) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[3.590273] (arm_msg) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[3.617063] (-) TimerEvent: {}
+[3.677864] (arm_msg) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[3.717654] (-) TimerEvent: {}
+[3.821059] (-) TimerEvent: {}
+[3.924140] (-) TimerEvent: {}
+[4.028284] (-) TimerEvent: {}
+[4.129961] (-) TimerEvent: {}
+[4.232169] (-) TimerEvent: {}
+[4.335628] (-) TimerEvent: {}
+[4.438011] (-) TimerEvent: {}
+[4.541419] (-) TimerEvent: {}
+[4.634301] (arm_msg) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[4.642491] (-) TimerEvent: {}
+[4.745928] (-) TimerEvent: {}
+[4.846802] (-) TimerEvent: {}
+[4.948714] (-) TimerEvent: {}
+[5.049790] (-) TimerEvent: {}
+[5.151687] (-) TimerEvent: {}
+[5.253522] (-) TimerEvent: {}
+[5.350461] (arm_msg) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)\n'}
+[5.353983] (-) TimerEvent: {}
+[5.392176] (arm_msg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[5.454254] (-) TimerEvent: {}
+[5.557394] (-) TimerEvent: {}
+[5.660144] (-) TimerEvent: {}
+[5.760736] (-) TimerEvent: {}
+[5.852255] (arm_msg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[5.862664] (-) TimerEvent: {}
+[5.971226] (-) TimerEvent: {}
+[6.074643] (-) TimerEvent: {}
+[6.176413] (-) TimerEvent: {}
+[6.267100] (arm_msg) StdoutLine: {'line': b'-- Found rosidl_adapter: 4.6.7 (/opt/ros/jazzy/share/rosidl_adapter/cmake)\n'}
+[6.277243] (-) TimerEvent: {}
+[6.380558] (-) TimerEvent: {}
+[6.482764] (-) TimerEvent: {}
+[6.584260] (-) TimerEvent: {}
+[6.687374] (-) TimerEvent: {}
+[6.791040] (-) TimerEvent: {}
+[6.893669] (-) TimerEvent: {}
+[6.995868] (-) TimerEvent: {}
+[7.099741] (-) TimerEvent: {}
+[7.200577] (-) TimerEvent: {}
+[7.302050] (-) TimerEvent: {}
+[7.405344] (-) TimerEvent: {}
+[7.506590] (-) TimerEvent: {}
+[7.609169] (-) TimerEvent: {}
+[7.710723] (-) TimerEvent: {}
+[7.815978] (-) TimerEvent: {}
+[7.917159] (-) TimerEvent: {}
+[8.019471] (-) TimerEvent: {}
+[8.121937] (-) TimerEvent: {}
+[8.225024] (-) TimerEvent: {}
+[8.336733] (-) TimerEvent: {}
+[8.441160] (-) TimerEvent: {}
+[8.554947] (-) TimerEvent: {}
+[8.658297] (-) TimerEvent: {}
+[8.762023] (-) TimerEvent: {}
+[8.866008] (-) TimerEvent: {}
+[8.968148] (-) TimerEvent: {}
+[9.070587] (-) TimerEvent: {}
+[9.172396] (-) TimerEvent: {}
+[9.275690] (-) TimerEvent: {}
+[9.377842] (-) TimerEvent: {}
+[9.478749] (-) TimerEvent: {}
+[9.575485] (arm_msg) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)\n'}
+[9.579248] (-) TimerEvent: {}
+[9.684127] (-) TimerEvent: {}
+[9.785463] (-) TimerEvent: {}
+[9.888183] (-) TimerEvent: {}
+[9.991176] (-) TimerEvent: {}
+[10.095109] (-) TimerEvent: {}
+[10.199621] (-) TimerEvent: {}
+[10.300965] (-) TimerEvent: {}
+[10.402182] (-) TimerEvent: {}
+[10.504766] (-) TimerEvent: {}
+[10.605839] (-) TimerEvent: {}
+[10.707967] (-) TimerEvent: {}
+[10.810264] (-) TimerEvent: {}
+[10.912956] (-) TimerEvent: {}
+[11.018027] (-) TimerEvent: {}
+[11.120414] (-) TimerEvent: {}
+[11.225134] (-) TimerEvent: {}
+[11.326980] (-) TimerEvent: {}
+[11.431261] (-) TimerEvent: {}
+[11.533773] (-) TimerEvent: {}
+[11.636941] (-) TimerEvent: {}
+[11.740011] (-) TimerEvent: {}
+[11.842657] (-) TimerEvent: {}
+[11.945765] (-) TimerEvent: {}
+[12.049033] (-) TimerEvent: {}
+[12.154711] (-) TimerEvent: {}
+[12.227026] (arm_msg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[12.256844] (-) TimerEvent: {}
+[12.358147] (-) TimerEvent: {}
+[12.460437] (-) TimerEvent: {}
+[12.566379] (-) TimerEvent: {}
+[12.667422] (-) TimerEvent: {}
+[12.774006] (-) TimerEvent: {}
+[12.874929] (-) TimerEvent: {}
+[12.975739] (-) TimerEvent: {}
+[13.079063] (-) TimerEvent: {}
+[13.180481] (-) TimerEvent: {}
+[13.281425] (-) TimerEvent: {}
+[13.385020] (-) TimerEvent: {}
+[13.491874] (-) TimerEvent: {}
+[13.593071] (-) TimerEvent: {}
+[13.695969] (-) TimerEvent: {}
+[13.800171] (-) TimerEvent: {}
+[13.901032] (-) TimerEvent: {}
+[14.016459] (-) TimerEvent: {}
+[14.118486] (-) TimerEvent: {}
+[14.236269] (-) TimerEvent: {}
+[14.337361] (-) TimerEvent: {}
+[14.440386] (-) TimerEvent: {}
+[14.542419] (-) TimerEvent: {}
+[14.643092] (-) TimerEvent: {}
+[14.749270] (-) TimerEvent: {}
+[14.851440] (-) TimerEvent: {}
+[14.953069] (-) TimerEvent: {}
+[15.060591] (-) TimerEvent: {}
+[15.163292] (-) TimerEvent: {}
+[15.265426] (-) TimerEvent: {}
+[15.370306] (-) TimerEvent: {}
+[15.473043] (-) TimerEvent: {}
+[15.575866] (-) TimerEvent: {}
+[15.678487] (-) TimerEvent: {}
+[15.780052] (-) TimerEvent: {}
+[15.881197] (-) TimerEvent: {}
+[15.983273] (-) TimerEvent: {}
+[16.086032] (-) TimerEvent: {}
+[16.157327] (arm_msg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[16.172258] (arm_msg) StdoutLine: {'line': b'-- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)\n'}
+[16.187530] (-) TimerEvent: {}
+[16.289636] (-) TimerEvent: {}
+[16.393757] (-) TimerEvent: {}
+[16.495720] (-) TimerEvent: {}
+[16.598875] (-) TimerEvent: {}
+[16.699392] (-) TimerEvent: {}
+[16.802106] (-) TimerEvent: {}
+[16.904544] (-) TimerEvent: {}
+[17.006271] (-) TimerEvent: {}
+[17.046608] (arm_msg) StdoutLine: {'line': b'-- Found PythonExtra: /usr/bin/python3  \n'}
+[17.107642] (-) TimerEvent: {}
+[17.210817] (-) TimerEvent: {}
+[17.312897] (-) TimerEvent: {}
+[17.414757] (-) TimerEvent: {}
+[17.518465] (-) TimerEvent: {}
+[17.620997] (-) TimerEvent: {}
+[17.722845] (-) TimerEvent: {}
+[17.826412] (-) TimerEvent: {}
+[17.928426] (-) TimerEvent: {}
+[18.032140] (-) TimerEvent: {}
+[18.135671] (-) TimerEvent: {}
+[18.236887] (-) TimerEvent: {}
+[18.339379] (-) TimerEvent: {}
+[18.445176] (-) TimerEvent: {}
+[18.554559] (-) TimerEvent: {}
+[18.661637] (-) TimerEvent: {}
+[18.765879] (-) TimerEvent: {}
+[18.872363] (-) TimerEvent: {}
+[18.973837] (-) TimerEvent: {}
+[19.075565] (-) TimerEvent: {}
+[19.177892] (-) TimerEvent: {}
+[19.279911] (-) TimerEvent: {}
+[19.381679] (-) TimerEvent: {}
+[19.484072] (-) TimerEvent: {}
+[19.586319] (-) TimerEvent: {}
+[19.688975] (-) TimerEvent: {}
+[19.790230] (-) TimerEvent: {}
+[19.872425] (arm_msg) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed \n'}
+[19.890389] (-) TimerEvent: {}
+[19.993287] (-) TimerEvent: {}
+[20.054933] (arm_msg) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)\n'}
+[20.094182] (-) TimerEvent: {}
+[20.196144] (-) TimerEvent: {}
+[20.202236] (arm_msg) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[20.211459] (arm_msg) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[20.249832] (arm_msg) StdoutLine: {'line': b'-- Configuring done (19.9s)\n'}
+[20.296256] (-) TimerEvent: {}
+[20.400360] (-) TimerEvent: {}
+[20.402224] (arm_msg) StdoutLine: {'line': b'-- Generating done (0.1s)\n'}
+[20.459112] (arm_msg) StdoutLine: {'line': b'-- Build files have been written to: /home/itheima/dev_ws/build/arm_msg\n'}
+[20.494985] (arm_msg) CommandEnded: {'returncode': 0}
+[20.499034] (arm_msg) JobProgress: {'identifier': 'arm_msg', 'progress': 'build'}
+[20.501012] (-) TimerEvent: {}
+[20.503381] (arm_msg) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/itheima/dev_ws/build/arm_msg', '--', '-j2', '-l2'], 'cwd': '/home/itheima/dev_ws/build/arm_msg', 'env': OrderedDict({'PYTHON_BASIC_REPL': '1', 'SERVER_SCRIPT_PRODUCT': '/home/itheima/.trae-server/bin/stable-91f22ddb51011710299a69e1fd5594a71b47fabf-debian10/product.json', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'ARCH': 'x86_64', 'SERVER_PACKAGE_NAME': 'Trae-linux-x64-1108025242626_19.tar.gz', 'AI_AGENT': 'TRAE', 'USER': 'itheima', 'SSH_CLIENT': '192.168.67.1 7748 22', 'DISTRO_COMMIT': '91f22ddb51011710299a69e1fd5594a71b47fabf', 'XDG_SESSION_TYPE': 'tty', 'GIT_ASKPASS': '/home/itheima/.trae-server/bin/stable-91f22ddb51011710299a69e1fd5594a71b47fabf-debian10/extensions/git/dist/askpass.sh', 'SERVER_LISTEN_FLAG': '--port=0', 'MANAGER_LOGS_DIR': '/home/itheima/.trae-server/manager-logs/1770282029893_269504', 'SCRIPT_ID': 'e956ee912ea3eca452df708e', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'BROWSER': '/home/itheima/.trae-server/bin/stable-91f22ddb51011710299a69e1fd5594a71b47fabf-debian10/bin/helpers/browser.sh', 'HOME': '/home/itheima', 'OLDPWD': '/home/itheima/dev_ws/src', 'TERM_PROGRAM_VERSION': '1.107.1', 'SERVER_APP_NAME': 'Trae', 'VSCODE_IPC_HOOK_CLI': '/run/user/1000/vscode-ipc-600cae28-43e5-4b86-a50c-1b735d31ae86.sock', 'OS_RELEASE_ID': 'ubuntu', 'TRAE_SANDBOX_CLI_PATH': '/home/itheima/.trae-server/bin/stable-91f22ddb51011710299a69e1fd5594a71b47fabf-debian10/modules/sandbox/trae-sandbox', 'ROS_PYTHON_VERSION': '3', 'TRAE_RESOLVE_TYPE': 'ssh', 'PAGER': '', 'VSCODE_GIT_ASKPASS_MAIN': '/home/itheima/.trae-server/bin/stable-91f22ddb51011710299a69e1fd5594a71b47fabf-debian10/extensions/git/dist/askpass-main.js', 'SERVER_DOWNLOAD_PREFIX': 'https://lf-cdn.trae.com.cn/obj/trae-com-cn/pkg/server/releases/stable/91f22ddb51011710299a69e1fd5594a71b47fabf/linux-debian10/', 'PS1': '\\n(TraeAI-5) \\w [$?] $', 'VSCODE_GIT_ASKPASS_NODE': '/home/itheima/.trae-server/bin/stable-91f22ddb51011710299a69e1fd5594a71b47fabf-debian10/node', 'TRAE_AI_SHELL_ID': '5', 'NO_USE_FETCH': '', 'TRAE_SANDBOX_SOURCE_FLAG_PATH': '/tmp/sandbox-source-flag-73619b49-6d13-4a86-8e8a-765c87ab1081', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'BUNDLED_DEBUGPY_PATH': '/home/itheima/.trae-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/libs/debugpy', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'SERVER_DIR': '/home/itheima/.trae-server/bin/stable-91f22ddb51011710299a69e1fd5594a71b47fabf-debian10', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'TRAE_SANDBOX_STORAGE_PATH': '/home/itheima/.trae-server/ai-agent/sandbox', 'SAFE_RM_AUTO_ADD_TEMP': '1', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'itheima', 'SAFE_RM_DENIED_PATH': '/home/itheima/dev_ws/.vscode:/home/itheima/dev_ws/.vscode:/home/itheima/dev_ws/.trae:/home/itheima/dev_ws/.trae:/home/itheima/dev_ws/.git:/home/itheima/dev_ws/.git', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TRAE_REMOTE_SKIP_REMOTE_CHECK': '', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'DISTRO_VERSION': '1.107.1', 'XDG_SESSION_ID': '46', 'SERVER_INITIAL_EXTENSIONS': '', 'TRAE_SANDBOX_LOG_DIR': '/home/itheima/.trae-server/manager-logs/1770282029893_269504/Modular', 'EXTRACT_RETRY_COUNT': '0', 'TRAE_DETECT_COUNTRY_CODE': '', 'AHA_RUNTIME_DIR': '/home/itheima/.trae-server/socks/57952/91f22dd', 'HISTCONTROL': 'ignorespace', 'vscode_base_dir': '/home/itheima/.trae-server', 'PATH': '\\home\\itheima/.trae-server/tools/trae-gopls/current:\\home\\itheima/.trae-server/sdks/workspaces/ace97eb0/versions/node/current:\\home\\itheima/.trae-server/sdks/versions/node/current:\\home\\itheima/.trae-server/tools/trae-gopls/current:\\home\\itheima/.trae-server/sdks/workspaces/ace97eb0/versions/node/current:\\home\\itheima/.trae-server/sdks/versions/node/current:/home/itheima/.trae-server/bin/stable-91f22ddb51011710299a69e1fd5594a71b47fabf-debian10/bin/remote-cli:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/itheima/.trae-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/scripts/noConfigScripts', 'PLATFORM': 'linux', 'DISTRO_QUALITY': 'stable', 'XDG_RUNTIME_DIR': '/run/user/1000', 'SERVER_SCRIPT': '/home/itheima/.trae-server/bin/stable-91f22ddb51011710299a69e1fd5594a71b47fabf-debian10/index_trae.js', 'FILESYSTEM_CASE_SENSITIVE': 'true', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/home/itheima/.trae-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-f1d63b5d414e3bdf.txt', 'LANG': 'zh_CN.UTF-8', 'PYTHONSTARTUP': '/home/itheima/.trae-server/data/User/workspaceStorage/ace97eb09d01d6ba12e8fe713876833b/ms-python.python/pythonrc.py', 'SERVER_PIDFILE': '/home/itheima/.trae-server/.stable-91f22ddb51011710299a69e1fd5594a71b47fabf.pid', 'TRAE_SANDBOX_CONFIG_NAME': '697e0036efc9b5849a769e73', 'SERVER_LOGS_DIR': '/home/itheima/.trae-server/logs', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'DOWNLOAD_RETRY_COUNT': '0', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-7f837b2386.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', '__trae_PS1': '\\n(TraeAI-5) \\w [$?] $', 'SERVER_HOST': '127.0.0.1', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'SERVER_LOGFILE': '/home/itheima/.trae-server/.stable-91f22ddb51011710299a69e1fd5594a71b47fabf.log', 'TRAE_SANDBOX_TRACE_FILE': '/tmp/trae_sandbox_trace_e2e5a66b-8b66-413a-9d8f-d1cd5ada8b00.jsonl', 'TRAE_STORE_REGION': 'SG', 'DISTRO_VSCODIUM_RELEASE': '', 'TMP_DIR': '/run/user/1000', 'SERVER_TOKENFILE': '/home/itheima/.trae-server/.stable-91f22ddb51011710299a69e1fd5594a71b47fabf.token', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'GIT_PAGER': '', 'TRAE_REMOTE_EXTENSION_REGION': 'cn', 'SERVER_EXTENSIONS_DIR': '/home/itheima/.trae-server/extensions', 'PWD': '/home/itheima/dev_ws/build/arm_msg', 'SAFE_RM_ALLOWED_PATH': '/home/itheima/dev_ws:/home/itheima/dev_ws', 'SERVER_APP_VERSION': '', 'TERM_PRODUCT': 'Trae', 'SSH_CONNECTION': '192.168.67.1 7748 192.168.67.136 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'SERVER_ARCH': 'x64', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'SAFE_RM_PROTECTION_FLAG': '/tmp/safe-rm-protection-flag-54676925-56c9-424a-a32f-9f6c7facc74a', 'TRAE_DETECT_REGION': 'CN', 'COLCON': '1', 'SAFE_RM_SOURCE_FLAG': '/tmp/safe-rm-source-flag-f1a2d1f1-a2ca-42de-ae17-3196aad62378', 'SERVER_APP_QUALITY': 'stable', 'SERVER_DATA_DIR': '/home/itheima/.trae-server', 'REMOTE_VERSION': '1108025242626_19', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[20.601373] (-) TimerEvent: {}
+[20.705852] (-) TimerEvent: {}
+[20.806965] (-) TimerEvent: {}
+[20.909728] (-) TimerEvent: {}
+[20.978372] (arm_msg) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating type hashes for ROS interfaces\x1b[0m\n'}
+[21.009879] (-) TimerEvent: {}
+[21.113011] (-) TimerEvent: {}
+[21.214871] (-) TimerEvent: {}
+[21.317615] (-) TimerEvent: {}
+[21.420351] (-) TimerEvent: {}
+[21.522865] (-) TimerEvent: {}
+[21.637704] (-) TimerEvent: {}
+[21.734316] (arm_msg) StdoutLine: {'line': b'[  2%] Built target arm_msg__rosidl_generator_type_description\n'}
+[21.736329] (-) TimerEvent: {}
+[21.838734] (-) TimerEvent: {}
+[21.898947] (arm_msg) StdoutLine: {'line': b'[  2%] Built target ament_cmake_python_copy_arm_msg\n'}
+[21.939036] (-) TimerEvent: {}
+[22.040875] (-) TimerEvent: {}
+[22.098411] (arm_msg) StdoutLine: {'line': b'[  5%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[22.143406] (-) TimerEvent: {}
+[22.253252] (-) TimerEvent: {}
+[22.355230] (-) TimerEvent: {}
+[22.458372] (-) TimerEvent: {}
+[22.559482] (-) TimerEvent: {}
+[22.660505] (-) TimerEvent: {}
+[22.761336] (-) TimerEvent: {}
+[22.864246] (-) TimerEvent: {}
+[22.967648] (-) TimerEvent: {}
+[23.072672] (-) TimerEvent: {}
+[23.174262] (-) TimerEvent: {}
+[23.275428] (-) TimerEvent: {}
+[23.378297] (-) TimerEvent: {}
+[23.481340] (-) TimerEvent: {}
+[23.583537] (-) TimerEvent: {}
+[23.679696] (arm_msg) StdoutLine: {'line': b'[  5%] Built target arm_msg__cpp\n'}
+[23.684042] (-) TimerEvent: {}
+[23.751833] (arm_msg) StdoutLine: {'line': b'[  8%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[23.784465] (-) TimerEvent: {}
+[23.887603] (-) TimerEvent: {}
+[23.988197] (-) TimerEvent: {}
+[24.091336] (-) TimerEvent: {}
+[24.193404] (-) TimerEvent: {}
+[24.294569] (-) TimerEvent: {}
+[24.397959] (-) TimerEvent: {}
+[24.500026] (-) TimerEvent: {}
+[24.600719] (-) TimerEvent: {}
+[24.703184] (-) TimerEvent: {}
+[24.804946] (-) TimerEvent: {}
+[24.907791] (-) TimerEvent: {}
+[25.011447] (-) TimerEvent: {}
+[25.115708] (-) TimerEvent: {}
+[25.216561] (-) TimerEvent: {}
+[25.317717] (arm_msg) StdoutLine: {'line': b'[ 11%] \x1b[32mBuilding C object CMakeFiles/arm_msg__rosidl_generator_c.dir/rosidl_generator_c/arm_msg/msg/detail/arm_joint_angles__description.c.o\x1b[0m\n'}
+[25.318082] (-) TimerEvent: {}
+[25.420948] (-) TimerEvent: {}
+[25.525572] (-) TimerEvent: {}
+[25.604245] (arm_msg) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding C object CMakeFiles/arm_msg__rosidl_generator_c.dir/rosidl_generator_c/arm_msg/msg/detail/arm_joint_angles__functions.c.o\x1b[0m\n'}
+[25.627881] (-) TimerEvent: {}
+[25.731648] (-) TimerEvent: {}
+[25.835298] (-) TimerEvent: {}
+[25.885037] (arm_msg) StdoutLine: {'line': b'[ 17%] \x1b[32mBuilding C object CMakeFiles/arm_msg__rosidl_generator_c.dir/rosidl_generator_c/arm_msg/msg/detail/arm_joint_angles__type_support.c.o\x1b[0m\n'}
+[25.935499] (-) TimerEvent: {}
+[26.038054] (-) TimerEvent: {}
+[26.055281] (arm_msg) StdoutLine: {'line': b'[ 20%] \x1b[32m\x1b[1mLinking C shared library libarm_msg__rosidl_generator_c.so\x1b[0m\n'}
+[26.138465] (-) TimerEvent: {}
+[26.240464] (-) TimerEvent: {}
+[26.344063] (-) TimerEvent: {}
+[26.369854] (arm_msg) StdoutLine: {'line': b'[ 20%] Built target arm_msg__rosidl_generator_c\n'}
+[26.443579] (-) TimerEvent: {}
+[26.551504] (-) TimerEvent: {}
+[26.654794] (-) TimerEvent: {}
+[26.756728] (-) TimerEvent: {}
+[26.860003] (-) TimerEvent: {}
+[26.963619] (-) TimerEvent: {}
+[27.069711] (-) TimerEvent: {}
+[27.170359] (-) TimerEvent: {}
+[27.271979] (-) TimerEvent: {}
+[27.374335] (-) TimerEvent: {}
+[27.481416] (-) TimerEvent: {}
+[27.588409] (-) TimerEvent: {}
+[27.693746] (-) TimerEvent: {}
+[27.798778] (-) TimerEvent: {}
+[27.900728] (-) TimerEvent: {}
+[28.003451] (-) TimerEvent: {}
+[28.107669] (-) TimerEvent: {}
+[28.211508] (-) TimerEvent: {}
+[28.315802] (-) TimerEvent: {}
+[28.418052] (-) TimerEvent: {}
+[28.520284] (-) TimerEvent: {}
+[28.621831] (-) TimerEvent: {}
+[28.633311] (arm_msg) StdoutLine: {'line': b'running egg_info\n'}
+[28.641116] (arm_msg) StdoutLine: {'line': b'creating arm_msg.egg-info\n'}
+[28.721953] (-) TimerEvent: {}
+[28.777634] (arm_msg) StdoutLine: {'line': b'writing arm_msg.egg-info/PKG-INFO\n'}
+[28.783108] (arm_msg) StdoutLine: {'line': b'writing dependency_links to arm_msg.egg-info/dependency_links.txt\n'}
+[28.783481] (arm_msg) StdoutLine: {'line': b'writing top-level names to arm_msg.egg-info/top_level.txt\n'}
+[28.786478] (arm_msg) StdoutLine: {'line': b"writing manifest file 'arm_msg.egg-info/SOURCES.txt'\n"}
+[28.822556] (-) TimerEvent: {}
+[28.924102] (-) TimerEvent: {}
+[29.024789] (-) TimerEvent: {}
+[29.121479] (arm_msg) StdoutLine: {'line': b"reading manifest file 'arm_msg.egg-info/SOURCES.txt'\n"}
+[29.127437] (arm_msg) StdoutLine: {'line': b"writing manifest file 'arm_msg.egg-info/SOURCES.txt'\n"}
+[29.127852] (-) TimerEvent: {}
+[29.230544] (-) TimerEvent: {}
+[29.331756] (arm_msg) StdoutLine: {'line': b'[ 20%] Built target ament_cmake_python_build_arm_msg_egg\n'}
+[29.332199] (-) TimerEvent: {}
+[29.429847] (arm_msg) StdoutLine: {'line': b'[ 23%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[29.433145] (-) TimerEvent: {}
+[29.538434] (-) TimerEvent: {}
+[29.641388] (-) TimerEvent: {}
+[29.742353] (-) TimerEvent: {}
+[29.844494] (-) TimerEvent: {}
+[29.946753] (-) TimerEvent: {}
+[30.047884] (-) TimerEvent: {}
+[30.149713] (-) TimerEvent: {}
+[30.250895] (-) TimerEvent: {}
+[30.351822] (-) TimerEvent: {}
+[30.453097] (-) TimerEvent: {}
+[30.555219] (-) TimerEvent: {}
+[30.667540] (-) TimerEvent: {}
+[30.775245] (-) TimerEvent: {}
+[30.877467] (-) TimerEvent: {}
+[30.986353] (-) TimerEvent: {}
+[31.081359] (arm_msg) StdoutLine: {'line': b'[ 26%] \x1b[32mBuilding CXX object CMakeFiles/arm_msg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/arm_msg/msg/detail/arm_joint_angles__type_support.cpp.o\x1b[0m\n'}
+[31.089804] (-) TimerEvent: {}
+[31.192704] (-) TimerEvent: {}
+[31.294991] (-) TimerEvent: {}
+[31.406565] (-) TimerEvent: {}
+[31.516751] (-) TimerEvent: {}
+[31.625410] (-) TimerEvent: {}
+[31.727487] (-) TimerEvent: {}
+[31.834353] (-) TimerEvent: {}
+[31.938039] (-) TimerEvent: {}
+[32.042662] (-) TimerEvent: {}
+[32.148148] (-) TimerEvent: {}
+[32.251862] (-) TimerEvent: {}
+[32.355189] (-) TimerEvent: {}
+[32.458187] (-) TimerEvent: {}
+[32.561498] (-) TimerEvent: {}
+[32.662171] (-) TimerEvent: {}
+[32.764049] (-) TimerEvent: {}
+[32.866130] (-) TimerEvent: {}
+[32.966910] (-) TimerEvent: {}
+[33.070002] (-) TimerEvent: {}
+[33.171264] (-) TimerEvent: {}
+[33.283497] (-) TimerEvent: {}
+[33.385596] (-) TimerEvent: {}
+[33.460966] (arm_msg) StdoutLine: {'line': b'[ 29%] \x1b[32m\x1b[1mLinking CXX shared library libarm_msg__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[33.486077] (-) TimerEvent: {}
+[33.588438] (-) TimerEvent: {}
+[33.692092] (-) TimerEvent: {}
+[33.745123] (arm_msg) StdoutLine: {'line': b'[ 29%] Built target arm_msg__rosidl_typesupport_introspection_cpp\n'}
+[33.792259] (-) TimerEvent: {}
+[33.802868] (arm_msg) StdoutLine: {'line': b'[ 32%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[33.892467] (-) TimerEvent: {}
+[33.993724] (-) TimerEvent: {}
+[34.095394] (-) TimerEvent: {}
+[34.198002] (-) TimerEvent: {}
+[34.300175] (-) TimerEvent: {}
+[34.402729] (-) TimerEvent: {}
+[34.504578] (-) TimerEvent: {}
+[34.606973] (-) TimerEvent: {}
+[34.709478] (-) TimerEvent: {}
+[34.811126] (-) TimerEvent: {}
+[34.913481] (-) TimerEvent: {}
+[34.991543] (arm_msg) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding CXX object CMakeFiles/arm_msg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/arm_msg/msg/detail/arm_joint_angles__type_support_c.cpp.o\x1b[0m\n'}
+[35.013992] (-) TimerEvent: {}
+[35.116484] (-) TimerEvent: {}
+[35.218014] (-) TimerEvent: {}
+[35.319041] (-) TimerEvent: {}
+[35.421180] (-) TimerEvent: {}
+[35.525352] (-) TimerEvent: {}
+[35.633199] (-) TimerEvent: {}
+[35.739774] (-) TimerEvent: {}
+[35.841149] (-) TimerEvent: {}
+[35.944096] (-) TimerEvent: {}
+[36.046981] (-) TimerEvent: {}
+[36.148331] (-) TimerEvent: {}
+[36.251154] (-) TimerEvent: {}
+[36.355127] (-) TimerEvent: {}
+[36.458672] (-) TimerEvent: {}
+[36.560770] (-) TimerEvent: {}
+[36.662999] (-) TimerEvent: {}
+[36.766012] (-) TimerEvent: {}
+[36.868137] (-) TimerEvent: {}
+[36.972241] (-) TimerEvent: {}
+[37.074495] (-) TimerEvent: {}
+[37.176745] (-) TimerEvent: {}
+[37.278791] (-) TimerEvent: {}
+[37.380313] (-) TimerEvent: {}
+[37.483116] (-) TimerEvent: {}
+[37.584352] (-) TimerEvent: {}
+[37.686111] (-) TimerEvent: {}
+[37.788695] (-) TimerEvent: {}
+[37.840350] (arm_msg) StdoutLine: {'line': b'[ 38%] \x1b[32m\x1b[1mLinking CXX shared library libarm_msg__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[37.890007] (-) TimerEvent: {}
+[37.994701] (-) TimerEvent: {}
+[38.099542] (-) TimerEvent: {}
+[38.201420] (-) TimerEvent: {}
+[38.266167] (arm_msg) StdoutLine: {'line': b'[ 38%] Built target arm_msg__rosidl_typesupport_fastrtps_c\n'}
+[38.303183] (-) TimerEvent: {}
+[38.360715] (arm_msg) StdoutLine: {'line': b'[ 41%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[38.404449] (-) TimerEvent: {}
+[38.506863] (-) TimerEvent: {}
+[38.610291] (-) TimerEvent: {}
+[38.713169] (-) TimerEvent: {}
+[38.814469] (-) TimerEvent: {}
+[38.916143] (-) TimerEvent: {}
+[39.018505] (-) TimerEvent: {}
+[39.120319] (-) TimerEvent: {}
+[39.222247] (-) TimerEvent: {}
+[39.324776] (-) TimerEvent: {}
+[39.427411] (-) TimerEvent: {}
+[39.530988] (-) TimerEvent: {}
+[39.638136] (-) TimerEvent: {}
+[39.663005] (arm_msg) StdoutLine: {'line': b'[ 44%] \x1b[32mBuilding C object CMakeFiles/arm_msg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/arm_msg/msg/detail/arm_joint_angles__type_support.c.o\x1b[0m\n'}
+[39.738838] (-) TimerEvent: {}
+[39.846742] (-) TimerEvent: {}
+[39.873052] (arm_msg) StdoutLine: {'line': b'[ 47%] \x1b[32m\x1b[1mLinking C shared library libarm_msg__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[39.947500] (-) TimerEvent: {}
+[40.053838] (-) TimerEvent: {}
+[40.157889] (-) TimerEvent: {}
+[40.195730] (arm_msg) StdoutLine: {'line': b'[ 47%] Built target arm_msg__rosidl_typesupport_introspection_c\n'}
+[40.259889] (-) TimerEvent: {}
+[40.305134] (arm_msg) StdoutLine: {'line': b'[ 50%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[40.362198] (-) TimerEvent: {}
+[40.463647] (-) TimerEvent: {}
+[40.565852] (-) TimerEvent: {}
+[40.666664] (-) TimerEvent: {}
+[40.769195] (-) TimerEvent: {}
+[40.872873] (-) TimerEvent: {}
+[40.973752] (-) TimerEvent: {}
+[41.075961] (-) TimerEvent: {}
+[41.179738] (-) TimerEvent: {}
+[41.281178] (-) TimerEvent: {}
+[41.288450] (arm_msg) StdoutLine: {'line': b'[ 52%] \x1b[32mBuilding CXX object CMakeFiles/arm_msg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/arm_msg/msg/arm_joint_angles__type_support.cpp.o\x1b[0m\n'}
+[41.381878] (-) TimerEvent: {}
+[41.483022] (-) TimerEvent: {}
+[41.584663] (-) TimerEvent: {}
+[41.688625] (-) TimerEvent: {}
+[41.790558] (-) TimerEvent: {}
+[41.892578] (-) TimerEvent: {}
+[41.993541] (-) TimerEvent: {}
+[42.096486] (-) TimerEvent: {}
+[42.198260] (-) TimerEvent: {}
+[42.301079] (-) TimerEvent: {}
+[42.403187] (-) TimerEvent: {}
+[42.507186] (-) TimerEvent: {}
+[42.610227] (-) TimerEvent: {}
+[42.711585] (-) TimerEvent: {}
+[42.816544] (-) TimerEvent: {}
+[42.919206] (-) TimerEvent: {}
+[43.023677] (-) TimerEvent: {}
+[43.129403] (-) TimerEvent: {}
+[43.232768] (-) TimerEvent: {}
+[43.278545] (arm_msg) StdoutLine: {'line': b'[ 55%] \x1b[32m\x1b[1mLinking CXX shared library libarm_msg__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[43.335241] (-) TimerEvent: {}
+[43.436775] (-) TimerEvent: {}
+[43.525532] (arm_msg) StdoutLine: {'line': b'[ 55%] Built target arm_msg__rosidl_typesupport_cpp\n'}
+[43.538296] (-) TimerEvent: {}
+[43.610024] (arm_msg) StdoutLine: {'line': b'[ 58%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[43.638564] (-) TimerEvent: {}
+[43.742133] (-) TimerEvent: {}
+[43.842994] (-) TimerEvent: {}
+[43.945431] (-) TimerEvent: {}
+[44.049292] (-) TimerEvent: {}
+[44.150101] (-) TimerEvent: {}
+[44.250691] (-) TimerEvent: {}
+[44.351266] (-) TimerEvent: {}
+[44.452123] (-) TimerEvent: {}
+[44.556170] (-) TimerEvent: {}
+[44.591758] (arm_msg) StdoutLine: {'line': b'[ 61%] \x1b[32mBuilding CXX object CMakeFiles/arm_msg__rosidl_typesupport_c.dir/rosidl_typesupport_c/arm_msg/msg/arm_joint_angles__type_support.cpp.o\x1b[0m\n'}
+[44.656910] (-) TimerEvent: {}
+[44.763652] (-) TimerEvent: {}
+[44.866399] (-) TimerEvent: {}
+[44.882313] (arm_msg) StdoutLine: {'line': b'[ 64%] \x1b[32m\x1b[1mLinking CXX shared library libarm_msg__rosidl_typesupport_c.so\x1b[0m\n'}
+[44.967593] (-) TimerEvent: {}
+[45.073814] (-) TimerEvent: {}
+[45.175183] (-) TimerEvent: {}
+[45.196563] (arm_msg) StdoutLine: {'line': b'[ 64%] Built target arm_msg__rosidl_typesupport_c\n'}
+[45.254411] (arm_msg) StdoutLine: {'line': b'[ 67%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[45.276582] (-) TimerEvent: {}
+[45.378383] (-) TimerEvent: {}
+[45.480917] (-) TimerEvent: {}
+[45.581787] (-) TimerEvent: {}
+[45.684814] (-) TimerEvent: {}
+[45.787124] (-) TimerEvent: {}
+[45.888871] (-) TimerEvent: {}
+[45.996542] (-) TimerEvent: {}
+[46.100772] (-) TimerEvent: {}
+[46.203096] (-) TimerEvent: {}
+[46.305342] (-) TimerEvent: {}
+[46.408602] (-) TimerEvent: {}
+[46.510537] (-) TimerEvent: {}
+[46.613775] (-) TimerEvent: {}
+[46.717058] (-) TimerEvent: {}
+[46.821795] (-) TimerEvent: {}
+[46.892931] (arm_msg) StdoutLine: {'line': b'[ 70%] \x1b[32mBuilding CXX object CMakeFiles/arm_msg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/arm_msg/msg/detail/dds_fastrtps/arm_joint_angles__type_support.cpp.o\x1b[0m\n'}
+[46.923298] (-) TimerEvent: {}
+[47.025913] (-) TimerEvent: {}
+[47.131209] (-) TimerEvent: {}
+[47.233086] (-) TimerEvent: {}
+[47.336187] (-) TimerEvent: {}
+[47.438994] (-) TimerEvent: {}
+[47.541470] (-) TimerEvent: {}
+[47.644989] (-) TimerEvent: {}
+[47.748114] (-) TimerEvent: {}
+[47.851503] (-) TimerEvent: {}
+[47.952925] (-) TimerEvent: {}
+[48.055242] (-) TimerEvent: {}
+[48.157758] (-) TimerEvent: {}
+[48.262283] (-) TimerEvent: {}
+[48.364898] (-) TimerEvent: {}
+[48.467477] (-) TimerEvent: {}
+[48.573941] (-) TimerEvent: {}
+[48.677872] (-) TimerEvent: {}
+[48.780181] (-) TimerEvent: {}
+[48.881818] (-) TimerEvent: {}
+[48.984265] (-) TimerEvent: {}
+[49.086290] (-) TimerEvent: {}
+[49.188786] (-) TimerEvent: {}
+[49.291029] (-) TimerEvent: {}
+[49.395318] (-) TimerEvent: {}
+[49.499707] (-) TimerEvent: {}
+[49.602682] (-) TimerEvent: {}
+[49.703743] (-) TimerEvent: {}
+[49.737231] (arm_msg) StdoutLine: {'line': b'[ 73%] \x1b[32m\x1b[1mLinking CXX shared library libarm_msg__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[49.804129] (-) TimerEvent: {}
+[49.906871] (-) TimerEvent: {}
+[50.009175] (-) TimerEvent: {}
+[50.111151] (-) TimerEvent: {}
+[50.141912] (arm_msg) StdoutLine: {'line': b'[ 73%] Built target arm_msg__rosidl_typesupport_fastrtps_cpp\n'}
+[50.211711] (-) TimerEvent: {}
+[50.271706] (arm_msg) StdoutLine: {'line': b'[ 73%] Built target arm_msg\n'}
+[50.312117] (-) TimerEvent: {}
+[50.386468] (arm_msg) StdoutLine: {'line': b'[ 76%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[50.412430] (-) TimerEvent: {}
+[50.514040] (-) TimerEvent: {}
+[50.616419] (-) TimerEvent: {}
+[50.719294] (-) TimerEvent: {}
+[50.820129] (-) TimerEvent: {}
+[50.922681] (-) TimerEvent: {}
+[51.024324] (-) TimerEvent: {}
+[51.128413] (-) TimerEvent: {}
+[51.234128] (-) TimerEvent: {}
+[51.337599] (-) TimerEvent: {}
+[51.441454] (-) TimerEvent: {}
+[51.544742] (-) TimerEvent: {}
+[51.646726] (-) TimerEvent: {}
+[51.748633] (-) TimerEvent: {}
+[51.808208] (arm_msg) StdoutLine: {'line': b'[ 76%] Built target arm_msg__py\n'}
+[51.849932] (-) TimerEvent: {}
+[51.952974] (-) TimerEvent: {}
+[51.956191] (arm_msg) StdoutLine: {'line': b'[ 79%] \x1b[32mBuilding C object CMakeFiles/arm_msg__rosidl_generator_py.dir/rosidl_generator_py/arm_msg/msg/_arm_joint_angles_s.c.o\x1b[0m\n'}
+[52.053641] (-) TimerEvent: {}
+[52.155670] (-) TimerEvent: {}
+[52.257181] (-) TimerEvent: {}
+[52.360197] (-) TimerEvent: {}
+[52.461457] (-) TimerEvent: {}
+[52.563090] (-) TimerEvent: {}
+[52.663878] (-) TimerEvent: {}
+[52.767433] (-) TimerEvent: {}
+[52.870074] (-) TimerEvent: {}
+[52.974844] (-) TimerEvent: {}
+[53.066885] (arm_msg) StdoutLine: {'line': b'[ 82%] \x1b[32m\x1b[1mLinking C shared library libarm_msg__rosidl_generator_py.so\x1b[0m\n'}
+[53.075164] (-) TimerEvent: {}
+[53.175844] (-) TimerEvent: {}
+[53.278047] (-) TimerEvent: {}
+[53.302719] (arm_msg) StdoutLine: {'line': b'[ 82%] Built target arm_msg__rosidl_generator_py\n'}
+[53.378201] (-) TimerEvent: {}
+[53.481225] (-) TimerEvent: {}
+[53.485539] (arm_msg) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding C object CMakeFiles/arm_msg_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/arm_msg/_arm_msg_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[53.581820] (-) TimerEvent: {}
+[53.683465] (-) TimerEvent: {}
+[53.784359] (-) TimerEvent: {}
+[53.886420] (-) TimerEvent: {}
+[53.973011] (arm_msg) StdoutLine: {'line': b'[ 88%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/arm_msg/arm_msg_s__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[53.986903] (-) TimerEvent: {}
+[54.088888] (-) TimerEvent: {}
+[54.185015] (arm_msg) StdoutLine: {'line': b'[ 88%] Built target arm_msg_s__rosidl_typesupport_fastrtps_c\n'}
+[54.189692] (-) TimerEvent: {}
+[54.292647] (-) TimerEvent: {}
+[54.308003] (arm_msg) StdoutLine: {'line': b'[ 91%] \x1b[32mBuilding C object CMakeFiles/arm_msg_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/arm_msg/_arm_msg_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[54.394034] (-) TimerEvent: {}
+[54.495063] (-) TimerEvent: {}
+[54.597823] (-) TimerEvent: {}
+[54.698666] (-) TimerEvent: {}
+[54.715667] (arm_msg) StdoutLine: {'line': b'[ 94%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/arm_msg/arm_msg_s__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[54.799106] (-) TimerEvent: {}
+[54.900638] (-) TimerEvent: {}
+[54.918505] (arm_msg) StdoutLine: {'line': b'[ 94%] Built target arm_msg_s__rosidl_typesupport_introspection_c\n'}
+[55.000943] (-) TimerEvent: {}
+[55.100766] (arm_msg) StdoutLine: {'line': b'[ 97%] \x1b[32mBuilding C object CMakeFiles/arm_msg_s__rosidl_typesupport_c.dir/rosidl_generator_py/arm_msg/_arm_msg_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[55.101292] (-) TimerEvent: {}
+[55.210001] (-) TimerEvent: {}
+[55.310739] (-) TimerEvent: {}
+[55.413659] (-) TimerEvent: {}
+[55.516184] (-) TimerEvent: {}
+[55.617509] (-) TimerEvent: {}
+[55.719797] (-) TimerEvent: {}
+[55.821234] (-) TimerEvent: {}
+[55.884665] (arm_msg) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/arm_msg/arm_msg_s__rosidl_typesupport_c.so\x1b[0m\n'}
+[55.921830] (-) TimerEvent: {}
+[56.018360] (arm_msg) StdoutLine: {'line': b'[100%] Built target arm_msg_s__rosidl_typesupport_c\n'}
+[56.022779] (-) TimerEvent: {}
+[56.075515] (arm_msg) CommandEnded: {'returncode': 0}
+[56.076750] (arm_msg) JobProgress: {'identifier': 'arm_msg', 'progress': 'install'}
+[56.120042] (arm_msg) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/itheima/dev_ws/build/arm_msg'], 'cwd': '/home/itheima/dev_ws/build/arm_msg', 'env': OrderedDict({'PYTHON_BASIC_REPL': '1', 'SERVER_SCRIPT_PRODUCT': '/home/itheima/.trae-server/bin/stable-91f22ddb51011710299a69e1fd5594a71b47fabf-debian10/product.json', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'ARCH': 'x86_64', 'SERVER_PACKAGE_NAME': 'Trae-linux-x64-1108025242626_19.tar.gz', 'AI_AGENT': 'TRAE', 'USER': 'itheima', 'SSH_CLIENT': '192.168.67.1 7748 22', 'DISTRO_COMMIT': '91f22ddb51011710299a69e1fd5594a71b47fabf', 'XDG_SESSION_TYPE': 'tty', 'GIT_ASKPASS': '/home/itheima/.trae-server/bin/stable-91f22ddb51011710299a69e1fd5594a71b47fabf-debian10/extensions/git/dist/askpass.sh', 'SERVER_LISTEN_FLAG': '--port=0', 'MANAGER_LOGS_DIR': '/home/itheima/.trae-server/manager-logs/1770282029893_269504', 'SCRIPT_ID': 'e956ee912ea3eca452df708e', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'BROWSER': '/home/itheima/.trae-server/bin/stable-91f22ddb51011710299a69e1fd5594a71b47fabf-debian10/bin/helpers/browser.sh', 'HOME': '/home/itheima', 'OLDPWD': '/home/itheima/dev_ws/src', 'TERM_PROGRAM_VERSION': '1.107.1', 'SERVER_APP_NAME': 'Trae', 'VSCODE_IPC_HOOK_CLI': '/run/user/1000/vscode-ipc-600cae28-43e5-4b86-a50c-1b735d31ae86.sock', 'OS_RELEASE_ID': 'ubuntu', 'TRAE_SANDBOX_CLI_PATH': '/home/itheima/.trae-server/bin/stable-91f22ddb51011710299a69e1fd5594a71b47fabf-debian10/modules/sandbox/trae-sandbox', 'ROS_PYTHON_VERSION': '3', 'TRAE_RESOLVE_TYPE': 'ssh', 'PAGER': '', 'VSCODE_GIT_ASKPASS_MAIN': '/home/itheima/.trae-server/bin/stable-91f22ddb51011710299a69e1fd5594a71b47fabf-debian10/extensions/git/dist/askpass-main.js', 'SERVER_DOWNLOAD_PREFIX': 'https://lf-cdn.trae.com.cn/obj/trae-com-cn/pkg/server/releases/stable/91f22ddb51011710299a69e1fd5594a71b47fabf/linux-debian10/', 'PS1': '\\n(TraeAI-5) \\w [$?] $', 'VSCODE_GIT_ASKPASS_NODE': '/home/itheima/.trae-server/bin/stable-91f22ddb51011710299a69e1fd5594a71b47fabf-debian10/node', 'TRAE_AI_SHELL_ID': '5', 'NO_USE_FETCH': '', 'TRAE_SANDBOX_SOURCE_FLAG_PATH': '/tmp/sandbox-source-flag-73619b49-6d13-4a86-8e8a-765c87ab1081', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'BUNDLED_DEBUGPY_PATH': '/home/itheima/.trae-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/libs/debugpy', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'SERVER_DIR': '/home/itheima/.trae-server/bin/stable-91f22ddb51011710299a69e1fd5594a71b47fabf-debian10', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'TRAE_SANDBOX_STORAGE_PATH': '/home/itheima/.trae-server/ai-agent/sandbox', 'SAFE_RM_AUTO_ADD_TEMP': '1', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'itheima', 'SAFE_RM_DENIED_PATH': '/home/itheima/dev_ws/.vscode:/home/itheima/dev_ws/.vscode:/home/itheima/dev_ws/.trae:/home/itheima/dev_ws/.trae:/home/itheima/dev_ws/.git:/home/itheima/dev_ws/.git', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TRAE_REMOTE_SKIP_REMOTE_CHECK': '', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'DISTRO_VERSION': '1.107.1', 'XDG_SESSION_ID': '46', 'SERVER_INITIAL_EXTENSIONS': '', 'TRAE_SANDBOX_LOG_DIR': '/home/itheima/.trae-server/manager-logs/1770282029893_269504/Modular', 'EXTRACT_RETRY_COUNT': '0', 'TRAE_DETECT_COUNTRY_CODE': '', 'AHA_RUNTIME_DIR': '/home/itheima/.trae-server/socks/57952/91f22dd', 'HISTCONTROL': 'ignorespace', 'vscode_base_dir': '/home/itheima/.trae-server', 'PATH': '\\home\\itheima/.trae-server/tools/trae-gopls/current:\\home\\itheima/.trae-server/sdks/workspaces/ace97eb0/versions/node/current:\\home\\itheima/.trae-server/sdks/versions/node/current:\\home\\itheima/.trae-server/tools/trae-gopls/current:\\home\\itheima/.trae-server/sdks/workspaces/ace97eb0/versions/node/current:\\home\\itheima/.trae-server/sdks/versions/node/current:/home/itheima/.trae-server/bin/stable-91f22ddb51011710299a69e1fd5594a71b47fabf-debian10/bin/remote-cli:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/itheima/.trae-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/scripts/noConfigScripts', 'PLATFORM': 'linux', 'DISTRO_QUALITY': 'stable', 'XDG_RUNTIME_DIR': '/run/user/1000', 'SERVER_SCRIPT': '/home/itheima/.trae-server/bin/stable-91f22ddb51011710299a69e1fd5594a71b47fabf-debian10/index_trae.js', 'FILESYSTEM_CASE_SENSITIVE': 'true', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/home/itheima/.trae-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-f1d63b5d414e3bdf.txt', 'LANG': 'zh_CN.UTF-8', 'PYTHONSTARTUP': '/home/itheima/.trae-server/data/User/workspaceStorage/ace97eb09d01d6ba12e8fe713876833b/ms-python.python/pythonrc.py', 'SERVER_PIDFILE': '/home/itheima/.trae-server/.stable-91f22ddb51011710299a69e1fd5594a71b47fabf.pid', 'TRAE_SANDBOX_CONFIG_NAME': '697e0036efc9b5849a769e73', 'SERVER_LOGS_DIR': '/home/itheima/.trae-server/logs', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'DOWNLOAD_RETRY_COUNT': '0', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-7f837b2386.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', '__trae_PS1': '\\n(TraeAI-5) \\w [$?] $', 'SERVER_HOST': '127.0.0.1', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'SERVER_LOGFILE': '/home/itheima/.trae-server/.stable-91f22ddb51011710299a69e1fd5594a71b47fabf.log', 'TRAE_SANDBOX_TRACE_FILE': '/tmp/trae_sandbox_trace_e2e5a66b-8b66-413a-9d8f-d1cd5ada8b00.jsonl', 'TRAE_STORE_REGION': 'SG', 'DISTRO_VSCODIUM_RELEASE': '', 'TMP_DIR': '/run/user/1000', 'SERVER_TOKENFILE': '/home/itheima/.trae-server/.stable-91f22ddb51011710299a69e1fd5594a71b47fabf.token', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'GIT_PAGER': '', 'TRAE_REMOTE_EXTENSION_REGION': 'cn', 'SERVER_EXTENSIONS_DIR': '/home/itheima/.trae-server/extensions', 'PWD': '/home/itheima/dev_ws/build/arm_msg', 'SAFE_RM_ALLOWED_PATH': '/home/itheima/dev_ws:/home/itheima/dev_ws', 'SERVER_APP_VERSION': '', 'TERM_PRODUCT': 'Trae', 'SSH_CONNECTION': '192.168.67.1 7748 192.168.67.136 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'SERVER_ARCH': 'x64', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'SAFE_RM_PROTECTION_FLAG': '/tmp/safe-rm-protection-flag-54676925-56c9-424a-a32f-9f6c7facc74a', 'TRAE_DETECT_REGION': 'CN', 'COLCON': '1', 'SAFE_RM_SOURCE_FLAG': '/tmp/safe-rm-source-flag-f1a2d1f1-a2ca-42de-ae17-3196aad62378', 'SERVER_APP_QUALITY': 'stable', 'SERVER_DATA_DIR': '/home/itheima/.trae-server', 'REMOTE_VERSION': '1108025242626_19', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[56.122822] (-) TimerEvent: {}
+[56.166420] (arm_msg) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[56.167978] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/share/ament_index/resource_index/rosidl_interfaces/arm_msg\n'}
+[56.169110] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/msg/ArmJointAngles.json\n'}
+[56.169705] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg\n'}
+[56.170002] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg\n'}
+[56.172125] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/rosidl_generator_c__visibility_control.h\n'}
+[56.172252] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/arm_joint_angles.h\n'}
+[56.172361] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/detail\n'}
+[56.173748] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/detail/arm_joint_angles__struct.h\n'}
+[56.174009] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/detail/arm_joint_angles__type_support.c\n'}
+[56.174272] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/detail/arm_joint_angles__functions.c\n'}
+[56.174509] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/detail/arm_joint_angles__functions.h\n'}
+[56.175650] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/detail/arm_joint_angles__type_support.h\n'}
+[56.175765] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/detail/arm_joint_angles__description.c\n'}
+[56.176011] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/environment/library_path.sh\n'}
+[56.177427] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/environment/library_path.dsv\n'}
+[56.178532] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/lib/libarm_msg__rosidl_generator_c.so\n'}
+[56.179349] (arm_msg) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/itheima/dev_ws/install/arm_msg/lib/libarm_msg__rosidl_generator_c.so" to ""\n'}
+[56.179627] (arm_msg) StdoutLine: {'line': b'-- Up-to-date: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg\n'}
+[56.181142] (arm_msg) StdoutLine: {'line': b'-- Up-to-date: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg\n'}
+[56.183773] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[56.183974] (arm_msg) StdoutLine: {'line': b'-- Up-to-date: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/detail\n'}
+[56.185259] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/detail/arm_joint_angles__rosidl_typesupport_fastrtps_c.h\n'}
+[56.185376] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/lib/libarm_msg__rosidl_typesupport_fastrtps_c.so\n'}
+[56.185473] (arm_msg) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/itheima/dev_ws/install/arm_msg/lib/libarm_msg__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[56.185580] (arm_msg) StdoutLine: {'line': b'-- Up-to-date: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg\n'}
+[56.185679] (arm_msg) StdoutLine: {'line': b'-- Up-to-date: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg\n'}
+[56.185779] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[56.185874] (arm_msg) StdoutLine: {'line': b'-- Up-to-date: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/detail\n'}
+[56.185970] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/detail/arm_joint_angles__type_support.c\n'}
+[56.186066] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/detail/arm_joint_angles__rosidl_typesupport_introspection_c.h\n'}
+[56.188386] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/lib/libarm_msg__rosidl_typesupport_introspection_c.so\n'}
+[56.188640] (arm_msg) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/itheima/dev_ws/install/arm_msg/lib/libarm_msg__rosidl_typesupport_introspection_c.so" to ""\n'}
+[56.188882] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/lib/libarm_msg__rosidl_typesupport_c.so\n'}
+[56.189142] (arm_msg) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/itheima/dev_ws/install/arm_msg/lib/libarm_msg__rosidl_typesupport_c.so" to ""\n'}
+[56.189369] (arm_msg) StdoutLine: {'line': b'-- Up-to-date: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg\n'}
+[56.193447] (arm_msg) StdoutLine: {'line': b'-- Up-to-date: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg\n'}
+[56.193763] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[56.193901] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/arm_joint_angles.hpp\n'}
+[56.194002] (arm_msg) StdoutLine: {'line': b'-- Up-to-date: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/detail\n'}
+[56.196645] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/detail/arm_joint_angles__traits.hpp\n'}
+[56.197113] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/detail/arm_joint_angles__builder.hpp\n'}
+[56.197551] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/detail/arm_joint_angles__type_support.hpp\n'}
+[56.197826] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/detail/arm_joint_angles__struct.hpp\n'}
+[56.200149] (arm_msg) StdoutLine: {'line': b'-- Up-to-date: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg\n'}
+[56.200513] (arm_msg) StdoutLine: {'line': b'-- Up-to-date: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg\n'}
+[56.200723] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[56.200845] (arm_msg) StdoutLine: {'line': b'-- Up-to-date: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/detail\n'}
+[56.201018] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/detail/dds_fastrtps\n'}
+[56.204785] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/detail/arm_joint_angles__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[56.204940] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/lib/libarm_msg__rosidl_typesupport_fastrtps_cpp.so\n'}
+[56.205069] (arm_msg) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/itheima/dev_ws/install/arm_msg/lib/libarm_msg__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[56.205171] (arm_msg) StdoutLine: {'line': b'-- Up-to-date: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg\n'}
+[56.205271] (arm_msg) StdoutLine: {'line': b'-- Up-to-date: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg\n'}
+[56.205432] (arm_msg) StdoutLine: {'line': b'-- Up-to-date: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/detail\n'}
+[56.205559] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/detail/arm_joint_angles__rosidl_typesupport_introspection_cpp.hpp\n'}
+[56.205682] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/detail/arm_joint_angles__type_support.cpp\n'}
+[56.205803] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/lib/libarm_msg__rosidl_typesupport_introspection_cpp.so\n'}
+[56.205923] (arm_msg) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/itheima/dev_ws/install/arm_msg/lib/libarm_msg__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[56.206046] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/lib/libarm_msg__rosidl_typesupport_cpp.so\n'}
+[56.210292] (arm_msg) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/itheima/dev_ws/install/arm_msg/lib/libarm_msg__rosidl_typesupport_cpp.so" to ""\n'}
+[56.210445] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/environment/pythonpath.sh\n'}
+[56.210768] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/environment/pythonpath.dsv\n'}
+[56.210938] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg-0.0.0-py3.12.egg-info\n'}
+[56.211206] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg-0.0.0-py3.12.egg-info/SOURCES.txt\n'}
+[56.213893] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg-0.0.0-py3.12.egg-info/PKG-INFO\n'}
+[56.214245] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg-0.0.0-py3.12.egg-info/dependency_links.txt\n'}
+[56.214482] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg-0.0.0-py3.12.egg-info/top_level.txt\n'}
+[56.217013] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg\n'}
+[56.217263] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg/_arm_msg_s.ep.rosidl_typesupport_c.c\n'}
+[56.217386] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg/arm_msg_s__rosidl_typesupport_fastrtps_c.so\n'}
+[56.217488] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg/_arm_msg_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[56.217587] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg/msg\n'}
+[56.217684] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg/msg/_arm_joint_angles_s.c\n'}
+[56.217780] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg/msg/_arm_joint_angles.py\n'}
+[56.220669] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg/msg/__init__.py\n'}
+[56.222042] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg/arm_msg_s__rosidl_typesupport_c.so\n'}
+[56.222264] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg/arm_msg_s__rosidl_typesupport_introspection_c.so\n'}
+[56.223482] (-) TimerEvent: {}
+[56.226305] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg/__init__.py\n'}
+[56.227365] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg/_arm_msg_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[56.325461] (-) TimerEvent: {}
+[56.390262] (arm_msg) StdoutLine: {'line': b"Listing '/home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg'...\n"}
+[56.390603] (arm_msg) StdoutLine: {'line': b"Compiling '/home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg/__init__.py'...\n"}
+[56.390726] (arm_msg) StdoutLine: {'line': b"Listing '/home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg/msg'...\n"}
+[56.390836] (arm_msg) StdoutLine: {'line': b"Compiling '/home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg/msg/__init__.py'...\n"}
+[56.390942] (arm_msg) StdoutLine: {'line': b"Compiling '/home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg/msg/_arm_joint_angles.py'...\n"}
+[56.435694] (-) TimerEvent: {}
+[56.441145] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg/arm_msg_s__rosidl_typesupport_fastrtps_c.so\n'}
+[56.441452] (arm_msg) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg/arm_msg_s__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[56.441597] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg/arm_msg_s__rosidl_typesupport_introspection_c.so\n'}
+[56.447354] (arm_msg) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg/arm_msg_s__rosidl_typesupport_introspection_c.so" to ""\n'}
+[56.448135] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg/arm_msg_s__rosidl_typesupport_c.so\n'}
+[56.452500] (arm_msg) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg/arm_msg_s__rosidl_typesupport_c.so" to ""\n'}
+[56.455145] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/lib/libarm_msg__rosidl_generator_py.so\n'}
+[56.455314] (arm_msg) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/itheima/dev_ws/install/arm_msg/lib/libarm_msg__rosidl_generator_py.so" to ""\n'}
+[56.455490] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/msg/ArmJointAngles.idl\n'}
+[56.455603] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/msg/ArmJointAngles.msg\n'}
+[56.455709] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/share/ament_index/resource_index/package_run_dependencies/arm_msg\n'}
+[56.455816] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/share/ament_index/resource_index/parent_prefix_path/arm_msg\n'}
+[56.455919] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/environment/ament_prefix_path.sh\n'}
+[56.458473] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/environment/ament_prefix_path.dsv\n'}
+[56.458714] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/environment/path.sh\n'}
+[56.462808] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/environment/path.dsv\n'}
+[56.468979] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/local_setup.bash\n'}
+[56.469224] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/local_setup.sh\n'}
+[56.469378] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/local_setup.zsh\n'}
+[56.475256] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/local_setup.dsv\n'}
+[56.475519] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/package.dsv\n'}
+[56.477652] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/share/ament_index/resource_index/packages/arm_msg\n'}
+[56.478776] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/export_arm_msg__rosidl_generator_cExport.cmake\n'}
+[56.479036] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/export_arm_msg__rosidl_generator_cExport-noconfig.cmake\n'}
+[56.479165] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/export_arm_msg__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[56.479280] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/export_arm_msg__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[56.479385] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/arm_msg__rosidl_typesupport_introspection_cExport.cmake\n'}
+[56.479484] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/arm_msg__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[56.479582] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/arm_msg__rosidl_typesupport_cExport.cmake\n'}
+[56.479697] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/arm_msg__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[56.479850] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/export_arm_msg__rosidl_generator_cppExport.cmake\n'}
+[56.489440] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/export_arm_msg__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[56.489772] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/export_arm_msg__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[56.492568] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/arm_msg__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[56.493638] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/arm_msg__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[56.493833] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/arm_msg__rosidl_typesupport_cppExport.cmake\n'}
+[56.493945] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/arm_msg__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[56.494067] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/export_arm_msg__rosidl_generator_pyExport.cmake\n'}
+[56.494167] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/export_arm_msg__rosidl_generator_pyExport-noconfig.cmake\n'}
+[56.494261] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/rosidl_cmake-extras.cmake\n'}
+[56.494532] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[56.494645] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[56.494742] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[56.496920] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[56.497984] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[56.498121] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[56.498232] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/arm_msgConfig.cmake\n'}
+[56.499655] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/arm_msgConfig-version.cmake\n'}
+[56.499767] (arm_msg) StdoutLine: {'line': b'-- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/package.xml\n'}
+[56.507866] (arm_msg) CommandEnded: {'returncode': 0}
+[56.530709] (-) TimerEvent: {}
+[56.636258] (-) TimerEvent: {}
+[56.695459] (arm_msg) JobEnded: {'identifier': 'arm_msg', 'rc': 0}
+[56.697007] (arm_pkg) JobStarted: {'identifier': 'arm_pkg'}
+[56.736621] (-) TimerEvent: {}
+[56.839165] (-) TimerEvent: {}
+[56.947585] (-) TimerEvent: {}
+[57.050773] (-) TimerEvent: {}
+[57.154459] (-) TimerEvent: {}
+[57.259389] (-) TimerEvent: {}
+[57.360172] (-) TimerEvent: {}
+[57.461661] (-) TimerEvent: {}
+[57.562977] (-) TimerEvent: {}
+[57.667853] (-) TimerEvent: {}
+[57.770794] (-) TimerEvent: {}
+[57.871733] (-) TimerEvent: {}
+[57.973794] (-) TimerEvent: {}
+[58.077874] (-) TimerEvent: {}
+[58.179754] (-) TimerEvent: {}
+[58.281458] (-) TimerEvent: {}
+[58.384598] (-) TimerEvent: {}
+[58.486606] (-) TimerEvent: {}
+[58.588899] (-) TimerEvent: {}
+[58.689685] (-) TimerEvent: {}
+[58.792192] (-) TimerEvent: {}
+[58.893026] (-) TimerEvent: {}
+[58.995028] (-) TimerEvent: {}
+[59.097111] (-) TimerEvent: {}
+[59.197649] (-) TimerEvent: {}
+[59.298557] (-) TimerEvent: {}
+[59.402816] (-) TimerEvent: {}
+[59.503832] (-) TimerEvent: {}
+[59.605642] (-) TimerEvent: {}
+[59.708605] (-) TimerEvent: {}
+[59.809752] (-) TimerEvent: {}
+[59.910669] (-) TimerEvent: {}
+[60.011739] (-) TimerEvent: {}
+[60.115173] (-) TimerEvent: {}
+[60.217685] (-) TimerEvent: {}
+[60.320242] (-) TimerEvent: {}
+[60.422157] (-) TimerEvent: {}
+[60.525622] (-) TimerEvent: {}
+[60.630055] (-) TimerEvent: {}
+[60.737871] (-) TimerEvent: {}
+[60.840692] (-) TimerEvent: {}
+[60.946054] (-) TimerEvent: {}
+[61.051386] (-) TimerEvent: {}
+[61.154028] (-) TimerEvent: {}
+[61.254901] (-) TimerEvent: {}
+[61.357386] (-) TimerEvent: {}
+[61.462529] (-) TimerEvent: {}
+[61.563497] (-) TimerEvent: {}
+[61.626881] (arm_pkg) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/arm_pkg', 'build', '--build-base', '/home/itheima/dev_ws/build/arm_pkg/build', 'install', '--record', '/home/itheima/dev_ws/build/arm_pkg/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/itheima/dev_ws/src/arm_pkg', 'env': {'PYTHON_BASIC_REPL': '1', 'SERVER_SCRIPT_PRODUCT': '/home/itheima/.trae-server/bin/stable-91f22ddb51011710299a69e1fd5594a71b47fabf-debian10/product.json', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'ARCH': 'x86_64', 'SERVER_PACKAGE_NAME': 'Trae-linux-x64-1108025242626_19.tar.gz', 'AI_AGENT': 'TRAE', 'USER': 'itheima', 'SSH_CLIENT': '192.168.67.1 7748 22', 'DISTRO_COMMIT': '91f22ddb51011710299a69e1fd5594a71b47fabf', 'XDG_SESSION_TYPE': 'tty', 'GIT_ASKPASS': '/home/itheima/.trae-server/bin/stable-91f22ddb51011710299a69e1fd5594a71b47fabf-debian10/extensions/git/dist/askpass.sh', 'SERVER_LISTEN_FLAG': '--port=0', 'MANAGER_LOGS_DIR': '/home/itheima/.trae-server/manager-logs/1770282029893_269504', 'SCRIPT_ID': 'e956ee912ea3eca452df708e', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/home/itheima/dev_ws/install/arm_msg/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'BROWSER': '/home/itheima/.trae-server/bin/stable-91f22ddb51011710299a69e1fd5594a71b47fabf-debian10/bin/helpers/browser.sh', 'HOME': '/home/itheima', 'OLDPWD': '/home/itheima/dev_ws/src', 'TERM_PROGRAM_VERSION': '1.107.1', 'SERVER_APP_NAME': 'Trae', 'VSCODE_IPC_HOOK_CLI': '/run/user/1000/vscode-ipc-600cae28-43e5-4b86-a50c-1b735d31ae86.sock', 'OS_RELEASE_ID': 'ubuntu', 'TRAE_SANDBOX_CLI_PATH': '/home/itheima/.trae-server/bin/stable-91f22ddb51011710299a69e1fd5594a71b47fabf-debian10/modules/sandbox/trae-sandbox', 'ROS_PYTHON_VERSION': '3', 'TRAE_RESOLVE_TYPE': 'ssh', 'PAGER': '', 'VSCODE_GIT_ASKPASS_MAIN': '/home/itheima/.trae-server/bin/stable-91f22ddb51011710299a69e1fd5594a71b47fabf-debian10/extensions/git/dist/askpass-main.js', 'SERVER_DOWNLOAD_PREFIX': 'https://lf-cdn.trae.com.cn/obj/trae-com-cn/pkg/server/releases/stable/91f22ddb51011710299a69e1fd5594a71b47fabf/linux-debian10/', 'PS1': '\\n(TraeAI-5) \\w [$?] $', 'VSCODE_GIT_ASKPASS_NODE': '/home/itheima/.trae-server/bin/stable-91f22ddb51011710299a69e1fd5594a71b47fabf-debian10/node', 'TRAE_AI_SHELL_ID': '5', 'NO_USE_FETCH': '', 'TRAE_SANDBOX_SOURCE_FLAG_PATH': '/tmp/sandbox-source-flag-73619b49-6d13-4a86-8e8a-765c87ab1081', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'BUNDLED_DEBUGPY_PATH': '/home/itheima/.trae-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/libs/debugpy', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'SERVER_DIR': '/home/itheima/.trae-server/bin/stable-91f22ddb51011710299a69e1fd5594a71b47fabf-debian10', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'TRAE_SANDBOX_STORAGE_PATH': '/home/itheima/.trae-server/ai-agent/sandbox', 'SAFE_RM_AUTO_ADD_TEMP': '1', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'itheima', 'SAFE_RM_DENIED_PATH': '/home/itheima/dev_ws/.vscode:/home/itheima/dev_ws/.vscode:/home/itheima/dev_ws/.trae:/home/itheima/dev_ws/.trae:/home/itheima/dev_ws/.git:/home/itheima/dev_ws/.git', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TRAE_REMOTE_SKIP_REMOTE_CHECK': '', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'DISTRO_VERSION': '1.107.1', 'XDG_SESSION_ID': '46', 'SERVER_INITIAL_EXTENSIONS': '', 'TRAE_SANDBOX_LOG_DIR': '/home/itheima/.trae-server/manager-logs/1770282029893_269504/Modular', 'EXTRACT_RETRY_COUNT': '0', 'TRAE_DETECT_COUNTRY_CODE': '', 'AHA_RUNTIME_DIR': '/home/itheima/.trae-server/socks/57952/91f22dd', 'HISTCONTROL': 'ignorespace', 'vscode_base_dir': '/home/itheima/.trae-server', 'PATH': '\\home\\itheima/.trae-server/tools/trae-gopls/current:\\home\\itheima/.trae-server/sdks/workspaces/ace97eb0/versions/node/current:\\home\\itheima/.trae-server/sdks/versions/node/current:\\home\\itheima/.trae-server/tools/trae-gopls/current:\\home\\itheima/.trae-server/sdks/workspaces/ace97eb0/versions/node/current:\\home\\itheima/.trae-server/sdks/versions/node/current:/home/itheima/.trae-server/bin/stable-91f22ddb51011710299a69e1fd5594a71b47fabf-debian10/bin/remote-cli:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/itheima/.trae-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/scripts/noConfigScripts', 'PLATFORM': 'linux', 'DISTRO_QUALITY': 'stable', 'XDG_RUNTIME_DIR': '/run/user/1000', 'SERVER_SCRIPT': '/home/itheima/.trae-server/bin/stable-91f22ddb51011710299a69e1fd5594a71b47fabf-debian10/index_trae.js', 'FILESYSTEM_CASE_SENSITIVE': 'true', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/home/itheima/.trae-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-f1d63b5d414e3bdf.txt', 'LANG': 'zh_CN.UTF-8', 'PYTHONSTARTUP': '/home/itheima/.trae-server/data/User/workspaceStorage/ace97eb09d01d6ba12e8fe713876833b/ms-python.python/pythonrc.py', 'SERVER_PIDFILE': '/home/itheima/.trae-server/.stable-91f22ddb51011710299a69e1fd5594a71b47fabf.pid', 'TRAE_SANDBOX_CONFIG_NAME': '697e0036efc9b5849a769e73', 'SERVER_LOGS_DIR': '/home/itheima/.trae-server/logs', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'DOWNLOAD_RETRY_COUNT': '0', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-7f837b2386.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/home/itheima/dev_ws/install/arm_msg:/opt/ros/jazzy', 'SHELL': '/bin/bash', '__trae_PS1': '\\n(TraeAI-5) \\w [$?] $', 'SERVER_HOST': '127.0.0.1', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'SERVER_LOGFILE': '/home/itheima/.trae-server/.stable-91f22ddb51011710299a69e1fd5594a71b47fabf.log', 'TRAE_SANDBOX_TRACE_FILE': '/tmp/trae_sandbox_trace_e2e5a66b-8b66-413a-9d8f-d1cd5ada8b00.jsonl', 'TRAE_STORE_REGION': 'SG', 'DISTRO_VSCODIUM_RELEASE': '', 'TMP_DIR': '/run/user/1000', 'SERVER_TOKENFILE': '/home/itheima/.trae-server/.stable-91f22ddb51011710299a69e1fd5594a71b47fabf.token', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'GIT_PAGER': '', 'TRAE_REMOTE_EXTENSION_REGION': 'cn', 'SERVER_EXTENSIONS_DIR': '/home/itheima/.trae-server/extensions', 'PWD': '/home/itheima/dev_ws/build/arm_pkg', 'SAFE_RM_ALLOWED_PATH': '/home/itheima/dev_ws:/home/itheima/dev_ws', 'SERVER_APP_VERSION': '', 'TERM_PRODUCT': 'Trae', 'SSH_CONNECTION': '192.168.67.1 7748 192.168.67.136 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'SERVER_ARCH': 'x64', 'PYTHONPATH': '/home/itheima/dev_ws/build/arm_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/itheima/dev_ws/install/arm_pkg/lib/python3.12/site-packages:/home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'SAFE_RM_PROTECTION_FLAG': '/tmp/safe-rm-protection-flag-54676925-56c9-424a-a32f-9f6c7facc74a', 'TRAE_DETECT_REGION': 'CN', 'COLCON': '1', 'SAFE_RM_SOURCE_FLAG': '/tmp/safe-rm-source-flag-f1a2d1f1-a2ca-42de-ae17-3196aad62378', 'SERVER_APP_QUALITY': 'stable', 'SERVER_DATA_DIR': '/home/itheima/.trae-server', 'REMOTE_VERSION': '1108025242626_19', 'CMAKE_PREFIX_PATH': '/home/itheima/dev_ws/install/arm_msg:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[61.664055] (-) TimerEvent: {}
+[61.767327] (-) TimerEvent: {}
+[61.870765] (-) TimerEvent: {}
+[61.974054] (-) TimerEvent: {}
+[62.075797] (-) TimerEvent: {}
+[62.176479] (-) TimerEvent: {}
+[62.277013] (-) TimerEvent: {}
+[62.378864] (-) TimerEvent: {}
+[62.482222] (-) TimerEvent: {}
+[62.583463] (-) TimerEvent: {}
+[62.686286] (-) TimerEvent: {}
+[62.788116] (-) TimerEvent: {}
+[62.891560] (-) TimerEvent: {}
+[62.993094] (-) TimerEvent: {}
+[63.094200] (-) TimerEvent: {}
+[63.197066] (-) TimerEvent: {}
+[63.223463] (arm_pkg) StdoutLine: {'line': b'running egg_info\n'}
+[63.297918] (-) TimerEvent: {}
+[63.335606] (arm_pkg) StdoutLine: {'line': b'writing ../../build/arm_pkg/arm_pkg.egg-info/PKG-INFO\n'}
+[63.338427] (arm_pkg) StdoutLine: {'line': b'writing dependency_links to ../../build/arm_pkg/arm_pkg.egg-info/dependency_links.txt\n'}
+[63.341044] (arm_pkg) StdoutLine: {'line': b'writing entry points to ../../build/arm_pkg/arm_pkg.egg-info/entry_points.txt\n'}
+[63.341980] (arm_pkg) StdoutLine: {'line': b'writing requirements to ../../build/arm_pkg/arm_pkg.egg-info/requires.txt\n'}
+[63.347430] (arm_pkg) StdoutLine: {'line': b'writing top-level names to ../../build/arm_pkg/arm_pkg.egg-info/top_level.txt\n'}
+[63.398225] (-) TimerEvent: {}
+[63.499222] (-) TimerEvent: {}
+[63.601784] (-) TimerEvent: {}
+[63.703236] (-) TimerEvent: {}
+[63.709755] (arm_pkg) StdoutLine: {'line': b"reading manifest file '../../build/arm_pkg/arm_pkg.egg-info/SOURCES.txt'\n"}
+[63.713258] (arm_pkg) StdoutLine: {'line': b"writing manifest file '../../build/arm_pkg/arm_pkg.egg-info/SOURCES.txt'\n"}
+[63.714574] (arm_pkg) StdoutLine: {'line': b'running build\n'}
+[63.714913] (arm_pkg) StdoutLine: {'line': b'running build_py\n'}
+[63.715127] (arm_pkg) StdoutLine: {'line': b'copying arm_pkg/arm_joint_node.py -> /home/itheima/dev_ws/build/arm_pkg/build/lib/arm_pkg\n'}
+[63.720561] (arm_pkg) StdoutLine: {'line': b'running install\n'}
+[63.760726] (arm_pkg) StdoutLine: {'line': b'running install_lib\n'}
+[63.803727] (-) TimerEvent: {}
+[63.847324] (arm_pkg) StdoutLine: {'line': b'copying /home/itheima/dev_ws/build/arm_pkg/build/lib/arm_pkg/arm_joint_node.py -> /home/itheima/dev_ws/install/arm_pkg/lib/python3.12/site-packages/arm_pkg\n'}
+[63.854278] (arm_pkg) StdoutLine: {'line': b'byte-compiling /home/itheima/dev_ws/install/arm_pkg/lib/python3.12/site-packages/arm_pkg/arm_joint_node.py to arm_joint_node.cpython-312.pyc\n'}
+[63.862949] (arm_pkg) StdoutLine: {'line': b'running install_data\n'}
+[63.864741] (arm_pkg) StdoutLine: {'line': b'copying package.xml -> /home/itheima/dev_ws/install/arm_pkg/share/arm_pkg\n'}
+[63.866546] (arm_pkg) StdoutLine: {'line': b'running install_egg_info\n'}
+[63.903900] (-) TimerEvent: {}
+[63.981744] (arm_pkg) StdoutLine: {'line': b"removing '/home/itheima/dev_ws/install/arm_pkg/lib/python3.12/site-packages/arm_pkg-0.0.0-py3.12.egg-info' (and everything under it)\n"}
+[63.987173] (arm_pkg) StdoutLine: {'line': b'Copying ../../build/arm_pkg/arm_pkg.egg-info to /home/itheima/dev_ws/install/arm_pkg/lib/python3.12/site-packages/arm_pkg-0.0.0-py3.12.egg-info\n'}
+[63.994181] (arm_pkg) StdoutLine: {'line': b'running install_scripts\n'}
+[64.004276] (-) TimerEvent: {}
+[64.108387] (-) TimerEvent: {}
+[64.210256] (-) TimerEvent: {}
+[64.316421] (-) TimerEvent: {}
+[64.421086] (-) TimerEvent: {}
+[64.521897] (-) TimerEvent: {}
+[64.623238] (-) TimerEvent: {}
+[64.737099] (-) TimerEvent: {}
+[64.843823] (-) TimerEvent: {}
+[64.957244] (-) TimerEvent: {}
+[65.064277] (-) TimerEvent: {}
+[65.156976] (arm_pkg) StdoutLine: {'line': b'Installing arm_joint_node script to /home/itheima/dev_ws/install/arm_pkg/lib/arm_pkg\n'}
+[65.163765] (arm_pkg) StdoutLine: {'line': b"writing list of installed files to '/home/itheima/dev_ws/build/arm_pkg/install.log'\n"}
+[65.165348] (-) TimerEvent: {}
+[65.267886] (-) TimerEvent: {}
+[65.373192] (-) TimerEvent: {}
+[65.475811] (-) TimerEvent: {}
+[65.503802] (arm_pkg) CommandEnded: {'returncode': 0}
+[65.564114] (arm_pkg) JobEnded: {'identifier': 'arm_pkg', 'rc': 0}
+[65.567954] (-) EventReactorShutdown: {}

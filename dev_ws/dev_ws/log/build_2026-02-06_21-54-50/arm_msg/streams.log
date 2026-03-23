@@ -1,0 +1,270 @@
+[0.079s] Invoking command in '/home/itheima/dev_ws/build/arm_msg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=\n(TraeAI-5) \w [$?] $ __trae_PS1=\n(TraeAI-5) \w [$?] $ /usr/bin/cmake --build /home/itheima/dev_ws/build/arm_msg -- -j2 -l2
+[0.270s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.372s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.873s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[0.891s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.076s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.198s] -- Found rosidl_adapter: 4.6.7 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[2.373s] -- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[2.759s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.278s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.287s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[4.299s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[4.377s] -- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[4.504s] -- Added test 'lint_cmake' to check CMake code style
+[4.521s] -- Added test 'xmllint' to check XML markup files
+[4.562s] -- Configuring done (4.3s)
+[4.933s] -- Generating done (0.3s)
+[5.094s] -- Build files have been written to: /home/itheima/dev_ws/build/arm_msg
+[5.315s] [  2%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[5.967s] [  2%] Built target arm_msg__rosidl_generator_type_description
+[6.097s] [  2%] Built target ament_cmake_python_copy_arm_msg
+[6.194s] [  4%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[7.629s] [  4%] Built target arm_msg__cpp
+[7.682s] [  6%] [34m[1mGenerating C code for ROS interfaces[0m
+[9.536s] [  9%] [32mBuilding C object CMakeFiles/arm_msg__rosidl_generator_c.dir/rosidl_generator_c/arm_msg/msg/detail/arm_joint_angles__description.c.o[0m
+[9.947s] [ 11%] [32mBuilding C object CMakeFiles/arm_msg__rosidl_generator_c.dir/rosidl_generator_c/arm_msg/msg/detail/arm_joint_angles__functions.c.o[0m
+[10.340s] [ 13%] [32mBuilding C object CMakeFiles/arm_msg__rosidl_generator_c.dir/rosidl_generator_c/arm_msg/msg/detail/arm_joint_angles__type_support.c.o[0m
+[10.566s] [ 15%] [32mBuilding C object CMakeFiles/arm_msg__rosidl_generator_c.dir/rosidl_generator_c/arm_msg/srv/detail/record_control__description.c.o[0m
+[10.793s] [ 18%] [32mBuilding C object CMakeFiles/arm_msg__rosidl_generator_c.dir/rosidl_generator_c/arm_msg/srv/detail/record_control__functions.c.o[0m
+[11.115s] [ 20%] [32mBuilding C object CMakeFiles/arm_msg__rosidl_generator_c.dir/rosidl_generator_c/arm_msg/srv/detail/record_control__type_support.c.o[0m
+[11.288s] [ 22%] [32m[1mLinking C shared library libarm_msg__rosidl_generator_c.so[0m
+[11.537s] [ 22%] Built target arm_msg__rosidl_generator_c
+[12.326s] running egg_info
+[12.382s] writing arm_msg.egg-info/PKG-INFO
+[12.384s] writing dependency_links to arm_msg.egg-info/dependency_links.txt
+[12.385s] writing top-level names to arm_msg.egg-info/top_level.txt
+[12.574s] reading manifest file 'arm_msg.egg-info/SOURCES.txt'
+[12.578s] writing manifest file 'arm_msg.egg-info/SOURCES.txt'
+[12.687s] [ 22%] Built target ament_cmake_python_build_arm_msg_egg
+[12.729s] [ 25%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[13.836s] [ 27%] [32mBuilding CXX object CMakeFiles/arm_msg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/arm_msg/msg/detail/dds_fastrtps/arm_joint_angles__type_support.cpp.o[0m
+[16.326s] [ 29%] [32mBuilding CXX object CMakeFiles/arm_msg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/arm_msg/srv/detail/dds_fastrtps/record_control__type_support.cpp.o[0m
+[19.486s] [ 31%] [32m[1mLinking CXX shared library libarm_msg__rosidl_typesupport_fastrtps_cpp.so[0m
+[19.809s] [ 31%] Built target arm_msg__rosidl_typesupport_fastrtps_cpp
+[19.870s] [ 34%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[21.119s] [ 36%] [32mBuilding CXX object CMakeFiles/arm_msg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/arm_msg/msg/detail/arm_joint_angles__type_support.cpp.o[0m
+[22.215s] [ 38%] [32mBuilding CXX object CMakeFiles/arm_msg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/arm_msg/srv/detail/record_control__type_support.cpp.o[0m
+[23.790s] [ 40%] [32m[1mLinking CXX shared library libarm_msg__rosidl_typesupport_introspection_cpp.so[0m
+[24.095s] [ 40%] Built target arm_msg__rosidl_typesupport_introspection_cpp
+[24.137s] [ 43%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[25.100s] [ 45%] [32mBuilding CXX object CMakeFiles/arm_msg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/arm_msg/msg/arm_joint_angles__type_support.cpp.o[0m
+[26.382s] [ 47%] [32mBuilding CXX object CMakeFiles/arm_msg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/arm_msg/srv/record_control__type_support.cpp.o[0m
+[27.752s] [ 50%] [32m[1mLinking CXX shared library libarm_msg__rosidl_typesupport_cpp.so[0m
+[28.096s] [ 50%] Built target arm_msg__rosidl_typesupport_cpp
+[28.147s] [ 52%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[29.616s] [ 54%] [32mBuilding CXX object CMakeFiles/arm_msg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/arm_msg/msg/detail/arm_joint_angles__type_support_c.cpp.o[0m
+[31.653s] [ 56%] [32mBuilding CXX object CMakeFiles/arm_msg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/arm_msg/srv/detail/record_control__type_support_c.cpp.o[0m
+[33.617s] [ 59%] [32m[1mLinking CXX shared library libarm_msg__rosidl_typesupport_fastrtps_c.so[0m
+[33.966s] [ 59%] Built target arm_msg__rosidl_typesupport_fastrtps_c
+[34.020s] [ 61%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[35.187s] [ 63%] [32mBuilding C object CMakeFiles/arm_msg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/arm_msg/msg/detail/arm_joint_angles__type_support.c.o[0m
+[35.346s] [ 65%] [32mBuilding C object CMakeFiles/arm_msg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/arm_msg/srv/detail/record_control__type_support.c.o[0m
+[35.521s] [ 68%] [32m[1mLinking C shared library libarm_msg__rosidl_typesupport_introspection_c.so[0m
+[35.684s] [ 68%] Built target arm_msg__rosidl_typesupport_introspection_c
+[35.726s] [ 70%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[36.715s] [ 72%] [32mBuilding CXX object CMakeFiles/arm_msg__rosidl_typesupport_c.dir/rosidl_typesupport_c/arm_msg/msg/arm_joint_angles__type_support.cpp.o[0m
+[36.927s] [ 75%] [32mBuilding CXX object CMakeFiles/arm_msg__rosidl_typesupport_c.dir/rosidl_typesupport_c/arm_msg/srv/record_control__type_support.cpp.o[0m
+[37.102s] [ 77%] [32m[1mLinking CXX shared library libarm_msg__rosidl_typesupport_c.so[0m
+[37.278s] [ 77%] Built target arm_msg__rosidl_typesupport_c
+[37.382s] [ 77%] Built target arm_msg
+[37.471s] [ 79%] [34m[1mGenerating Python code for ROS interfaces[0m
+[39.595s] [ 79%] Built target arm_msg__py
+[39.891s] [ 81%] [32mBuilding C object CMakeFiles/arm_msg__rosidl_generator_py.dir/rosidl_generator_py/arm_msg/msg/_arm_joint_angles_s.c.o[0m
+[41.216s] [ 84%] [32mBuilding C object CMakeFiles/arm_msg__rosidl_generator_py.dir/rosidl_generator_py/arm_msg/srv/_record_control_s.c.o[0m
+[42.508s] [ 86%] [32m[1mLinking C shared library libarm_msg__rosidl_generator_py.so[0m
+[42.922s] [ 86%] Built target arm_msg__rosidl_generator_py
+[43.400s] [ 88%] [32mBuilding C object CMakeFiles/arm_msg_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/arm_msg/_arm_msg_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[44.086s] [ 90%] [32m[1mLinking C shared module rosidl_generator_py/arm_msg/arm_msg_s__rosidl_typesupport_fastrtps_c.so[0m
+[44.252s] [ 90%] Built target arm_msg_s__rosidl_typesupport_fastrtps_c
+[44.433s] [ 93%] [32mBuilding C object CMakeFiles/arm_msg_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/arm_msg/_arm_msg_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[45.942s] [ 95%] [32m[1mLinking C shared module rosidl_generator_py/arm_msg/arm_msg_s__rosidl_typesupport_introspection_c.so[0m
+[46.222s] [ 95%] Built target arm_msg_s__rosidl_typesupport_introspection_c
+[46.559s] [ 97%] [32mBuilding C object CMakeFiles/arm_msg_s__rosidl_typesupport_c.dir/rosidl_generator_py/arm_msg/_arm_msg_s.ep.rosidl_typesupport_c.c.o[0m
+[48.199s] [100%] [32m[1mLinking C shared module rosidl_generator_py/arm_msg/arm_msg_s__rosidl_typesupport_c.so[0m
+[48.474s] [100%] Built target arm_msg_s__rosidl_typesupport_c
+[48.601s] Invoked command in '/home/itheima/dev_ws/build/arm_msg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=\n(TraeAI-5) \w [$?] $ __trae_PS1=\n(TraeAI-5) \w [$?] $ /usr/bin/cmake --build /home/itheima/dev_ws/build/arm_msg -- -j2 -l2
+[48.661s] Invoking command in '/home/itheima/dev_ws/build/arm_msg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=\n(TraeAI-5) \w [$?] $ __trae_PS1=\n(TraeAI-5) \w [$?] $ /usr/bin/cmake --install /home/itheima/dev_ws/build/arm_msg
+[48.711s] -- Install configuration: ""
+[48.715s] -- Installing: /home/itheima/dev_ws/install/arm_msg/share/ament_index/resource_index/rosidl_interfaces/arm_msg
+[48.716s] -- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/msg/ArmJointAngles.json
+[48.720s] -- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/srv/RecordControl.json
+[48.723s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg
+[48.727s] -- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/srv
+[48.732s] -- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/srv/record_control.h
+[48.732s] -- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/srv/detail
+[48.732s] -- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/srv/detail/record_control__functions.c
+[48.732s] -- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/srv/detail/record_control__type_support.h
+[48.732s] -- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/srv/detail/record_control__functions.h
+[48.739s] -- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/srv/detail/record_control__type_support.c
+[48.741s] -- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/srv/detail/record_control__struct.h
+[48.741s] -- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/srv/detail/record_control__description.c
+[48.746s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg
+[48.746s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/rosidl_generator_c__visibility_control.h
+[48.746s] -- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/arm_joint_angles.h
+[48.750s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/detail
+[48.750s] -- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/detail/arm_joint_angles__struct.h
+[48.750s] -- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/detail/arm_joint_angles__type_support.c
+[48.760s] -- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/detail/arm_joint_angles__functions.c
+[48.760s] -- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/detail/arm_joint_angles__functions.h
+[48.760s] -- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/detail/arm_joint_angles__type_support.h
+[48.764s] -- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/detail/arm_joint_angles__description.c
+[48.764s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/environment/library_path.sh
+[48.764s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/environment/library_path.dsv
+[48.769s] -- Installing: /home/itheima/dev_ws/install/arm_msg/lib/libarm_msg__rosidl_generator_c.so
+[48.774s] -- Set non-toolchain portion of runtime path of "/home/itheima/dev_ws/install/arm_msg/lib/libarm_msg__rosidl_generator_c.so" to ""
+[48.777s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg
+[48.781s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/srv
+[48.781s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/srv/detail
+[48.781s] -- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/srv/detail/record_control__rosidl_typesupport_fastrtps_c.h
+[48.782s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg
+[48.785s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[48.787s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/detail
+[48.788s] -- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/detail/arm_joint_angles__rosidl_typesupport_fastrtps_c.h
+[48.794s] -- Installing: /home/itheima/dev_ws/install/arm_msg/lib/libarm_msg__rosidl_typesupport_fastrtps_c.so
+[48.794s] -- Set non-toolchain portion of runtime path of "/home/itheima/dev_ws/install/arm_msg/lib/libarm_msg__rosidl_typesupport_fastrtps_c.so" to ""
+[48.796s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg
+[48.797s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/srv
+[48.800s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/srv/detail
+[48.800s] -- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/srv/detail/record_control__rosidl_typesupport_introspection_c.h
+[48.800s] -- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/srv/detail/record_control__type_support.c
+[48.804s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg
+[48.806s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[48.806s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/detail
+[48.806s] -- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/detail/arm_joint_angles__type_support.c
+[48.806s] -- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/detail/arm_joint_angles__rosidl_typesupport_introspection_c.h
+[48.813s] -- Installing: /home/itheima/dev_ws/install/arm_msg/lib/libarm_msg__rosidl_typesupport_introspection_c.so
+[48.815s] -- Set non-toolchain portion of runtime path of "/home/itheima/dev_ws/install/arm_msg/lib/libarm_msg__rosidl_typesupport_introspection_c.so" to ""
+[48.823s] -- Installing: /home/itheima/dev_ws/install/arm_msg/lib/libarm_msg__rosidl_typesupport_c.so
+[48.833s] -- Set non-toolchain portion of runtime path of "/home/itheima/dev_ws/install/arm_msg/lib/libarm_msg__rosidl_typesupport_c.so" to ""
+[48.834s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg
+[48.834s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/srv
+[48.837s] -- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/srv/record_control.hpp
+[48.843s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/srv/detail
+[48.843s] -- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/srv/detail/record_control__struct.hpp
+[48.849s] -- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/srv/detail/record_control__traits.hpp
+[48.853s] -- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/srv/detail/record_control__type_support.hpp
+[48.856s] -- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/srv/detail/record_control__builder.hpp
+[48.862s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg
+[48.867s] -- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/rosidl_generator_cpp__visibility_control.hpp
+[48.868s] -- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/arm_joint_angles.hpp
+[48.875s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/detail
+[48.875s] -- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/detail/arm_joint_angles__traits.hpp
+[48.881s] -- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/detail/arm_joint_angles__builder.hpp
+[48.896s] -- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/detail/arm_joint_angles__type_support.hpp
+[48.897s] -- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/detail/arm_joint_angles__struct.hpp
+[48.898s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg
+[48.899s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/srv
+[48.899s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/srv/detail
+[48.913s] -- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/srv/detail/dds_fastrtps
+[48.923s] -- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/srv/detail/record_control__rosidl_typesupport_fastrtps_cpp.hpp
+[48.924s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg
+[48.924s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[48.924s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/detail
+[48.924s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/detail/dds_fastrtps
+[48.935s] -- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/detail/arm_joint_angles__rosidl_typesupport_fastrtps_cpp.hpp
+[48.937s] -- Installing: /home/itheima/dev_ws/install/arm_msg/lib/libarm_msg__rosidl_typesupport_fastrtps_cpp.so
+[48.937s] -- Set non-toolchain portion of runtime path of "/home/itheima/dev_ws/install/arm_msg/lib/libarm_msg__rosidl_typesupport_fastrtps_cpp.so" to ""
+[48.947s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg
+[48.947s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/srv
+[48.947s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/srv/detail
+[48.947s] -- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/srv/detail/record_control__type_support.cpp
+[48.947s] -- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/srv/detail/record_control__rosidl_typesupport_introspection_cpp.hpp
+[48.947s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg
+[48.947s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/detail
+[48.947s] -- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/detail/arm_joint_angles__rosidl_typesupport_introspection_cpp.hpp
+[48.954s] -- Installing: /home/itheima/dev_ws/install/arm_msg/include/arm_msg/arm_msg/msg/detail/arm_joint_angles__type_support.cpp
+[48.962s] -- Installing: /home/itheima/dev_ws/install/arm_msg/lib/libarm_msg__rosidl_typesupport_introspection_cpp.so
+[48.971s] -- Set non-toolchain portion of runtime path of "/home/itheima/dev_ws/install/arm_msg/lib/libarm_msg__rosidl_typesupport_introspection_cpp.so" to ""
+[48.974s] -- Installing: /home/itheima/dev_ws/install/arm_msg/lib/libarm_msg__rosidl_typesupport_cpp.so
+[48.983s] -- Set non-toolchain portion of runtime path of "/home/itheima/dev_ws/install/arm_msg/lib/libarm_msg__rosidl_typesupport_cpp.so" to ""
+[48.987s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/environment/pythonpath.sh
+[48.992s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/environment/pythonpath.dsv
+[48.994s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg-0.0.0-py3.12.egg-info
+[48.996s] -- Installing: /home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg-0.0.0-py3.12.egg-info/SOURCES.txt
+[48.997s] -- Installing: /home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg-0.0.0-py3.12.egg-info/PKG-INFO
+[48.997s] -- Installing: /home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg-0.0.0-py3.12.egg-info/dependency_links.txt
+[49.001s] -- Installing: /home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg-0.0.0-py3.12.egg-info/top_level.txt
+[49.005s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg
+[49.005s] -- Installing: /home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg/srv
+[49.008s] -- Installing: /home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg/srv/_record_control_s.c
+[49.011s] -- Installing: /home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg/srv/_record_control.py
+[49.018s] -- Installing: /home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg/srv/__init__.py
+[49.018s] -- Installing: /home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg/_arm_msg_s.ep.rosidl_typesupport_c.c
+[49.029s] -- Installing: /home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg/arm_msg_s__rosidl_typesupport_fastrtps_c.so
+[49.029s] -- Installing: /home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg/_arm_msg_s.ep.rosidl_typesupport_fastrtps_c.c
+[49.030s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg/msg
+[49.030s] -- Installing: /home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg/msg/_arm_joint_angles_s.c
+[49.042s] -- Installing: /home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg/msg/_arm_joint_angles.py
+[49.047s] -- Installing: /home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg/msg/__init__.py
+[49.047s] -- Installing: /home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg/arm_msg_s__rosidl_typesupport_c.so
+[49.047s] -- Installing: /home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg/arm_msg_s__rosidl_typesupport_introspection_c.so
+[49.059s] -- Installing: /home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg/__init__.py
+[49.059s] -- Installing: /home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg/_arm_msg_s.ep.rosidl_typesupport_introspection_c.c
+[49.370s] Listing '/home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg'...
+[49.377s] Compiling '/home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg/__init__.py'...
+[49.377s] Listing '/home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg/msg'...
+[49.377s] Compiling '/home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg/msg/__init__.py'...
+[49.377s] Compiling '/home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg/msg/_arm_joint_angles.py'...
+[49.377s] Listing '/home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg/srv'...
+[49.377s] Compiling '/home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg/srv/__init__.py'...
+[49.377s] Compiling '/home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg/srv/_record_control.py'...
+[49.430s] -- Installing: /home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg/arm_msg_s__rosidl_typesupport_fastrtps_c.so
+[49.434s] -- Set non-toolchain portion of runtime path of "/home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg/arm_msg_s__rosidl_typesupport_fastrtps_c.so" to ""
+[49.437s] -- Installing: /home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg/arm_msg_s__rosidl_typesupport_introspection_c.so
+[49.444s] -- Set non-toolchain portion of runtime path of "/home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg/arm_msg_s__rosidl_typesupport_introspection_c.so" to ""
+[49.452s] -- Installing: /home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg/arm_msg_s__rosidl_typesupport_c.so
+[49.462s] -- Set non-toolchain portion of runtime path of "/home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages/arm_msg/arm_msg_s__rosidl_typesupport_c.so" to ""
+[49.471s] -- Installing: /home/itheima/dev_ws/install/arm_msg/lib/libarm_msg__rosidl_generator_py.so
+[49.474s] -- Set non-toolchain portion of runtime path of "/home/itheima/dev_ws/install/arm_msg/lib/libarm_msg__rosidl_generator_py.so" to ""
+[49.476s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/msg/ArmJointAngles.idl
+[49.476s] -- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/srv/RecordControl.idl
+[49.476s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/msg/ArmJointAngles.msg
+[49.479s] -- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/srv/RecordControl.srv
+[49.479s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/share/ament_index/resource_index/package_run_dependencies/arm_msg
+[49.479s] -- Installing: /home/itheima/dev_ws/install/arm_msg/share/ament_index/resource_index/parent_prefix_path/arm_msg
+[49.484s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/environment/ament_prefix_path.sh
+[49.484s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/environment/ament_prefix_path.dsv
+[49.484s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/environment/path.sh
+[49.490s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/environment/path.dsv
+[49.495s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/local_setup.bash
+[49.504s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/local_setup.sh
+[49.504s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/local_setup.zsh
+[49.504s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/local_setup.dsv
+[49.507s] -- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/package.dsv
+[49.507s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/share/ament_index/resource_index/packages/arm_msg
+[49.507s] -- Old export file "/home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/export_arm_msg__rosidl_generator_cExport.cmake" will be replaced.  Removing files [/home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/export_arm_msg__rosidl_generator_cExport-noconfig.cmake].
+[49.507s] -- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/export_arm_msg__rosidl_generator_cExport.cmake
+[49.507s] -- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/export_arm_msg__rosidl_generator_cExport-noconfig.cmake
+[49.511s] -- Old export file "/home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/export_arm_msg__rosidl_typesupport_fastrtps_cExport.cmake" will be replaced.  Removing files [/home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/export_arm_msg__rosidl_typesupport_fastrtps_cExport-noconfig.cmake].
+[49.511s] -- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/export_arm_msg__rosidl_typesupport_fastrtps_cExport.cmake
+[49.511s] -- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/export_arm_msg__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[49.511s] -- Old export file "/home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/arm_msg__rosidl_typesupport_introspection_cExport.cmake" will be replaced.  Removing files [/home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/arm_msg__rosidl_typesupport_introspection_cExport-noconfig.cmake].
+[49.512s] -- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/arm_msg__rosidl_typesupport_introspection_cExport.cmake
+[49.526s] -- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/arm_msg__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[49.527s] -- Old export file "/home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/arm_msg__rosidl_typesupport_cExport.cmake" will be replaced.  Removing files [/home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/arm_msg__rosidl_typesupport_cExport-noconfig.cmake].
+[49.527s] -- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/arm_msg__rosidl_typesupport_cExport.cmake
+[49.533s] -- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/arm_msg__rosidl_typesupport_cExport-noconfig.cmake
+[49.533s] -- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/export_arm_msg__rosidl_generator_cppExport.cmake
+[49.541s] -- Old export file "/home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/export_arm_msg__rosidl_typesupport_fastrtps_cppExport.cmake" will be replaced.  Removing files [/home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/export_arm_msg__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake].
+[49.542s] -- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/export_arm_msg__rosidl_typesupport_fastrtps_cppExport.cmake
+[49.552s] -- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/export_arm_msg__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[49.564s] -- Old export file "/home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/arm_msg__rosidl_typesupport_introspection_cppExport.cmake" will be replaced.  Removing files [/home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/arm_msg__rosidl_typesupport_introspection_cppExport-noconfig.cmake].
+[49.577s] -- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/arm_msg__rosidl_typesupport_introspection_cppExport.cmake
+[49.580s] -- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/arm_msg__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[49.580s] -- Old export file "/home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/arm_msg__rosidl_typesupport_cppExport.cmake" will be replaced.  Removing files [/home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/arm_msg__rosidl_typesupport_cppExport-noconfig.cmake].
+[49.580s] -- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/arm_msg__rosidl_typesupport_cppExport.cmake
+[49.585s] -- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/arm_msg__rosidl_typesupport_cppExport-noconfig.cmake
+[49.586s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/export_arm_msg__rosidl_generator_pyExport.cmake
+[49.586s] -- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/export_arm_msg__rosidl_generator_pyExport-noconfig.cmake
+[49.591s] -- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/rosidl_cmake-extras.cmake
+[49.593s] -- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/ament_cmake_export_dependencies-extras.cmake
+[49.595s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/ament_cmake_export_include_directories-extras.cmake
+[49.596s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/ament_cmake_export_libraries-extras.cmake
+[49.601s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/ament_cmake_export_targets-extras.cmake
+[49.606s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[49.606s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[49.606s] -- Installing: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/arm_msgConfig.cmake
+[49.606s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/cmake/arm_msgConfig-version.cmake
+[49.606s] -- Up-to-date: /home/itheima/dev_ws/install/arm_msg/share/arm_msg/package.xml
+[49.607s] Invoked command in '/home/itheima/dev_ws/build/arm_msg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=\n(TraeAI-5) \w [$?] $ __trae_PS1=\n(TraeAI-5) \w [$?] $ /usr/bin/cmake --install /home/itheima/dev_ws/build/arm_msg

@@ -1,0 +1,37 @@
+[3.703s] Invoking command in '/home/itheima/dev_ws/src/arm_pkg': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=\n(TraeAI-5) \w [$?] $ PYTHONPATH=/home/itheima/dev_ws/build/arm_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/itheima/dev_ws/install/arm_pkg/lib/python3.12/site-packages:${PYTHONPATH} __trae_PS1=\n(TraeAI-5) \w [$?] $ /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/arm_pkg build --build-base /home/itheima/dev_ws/build/arm_pkg/build install --record /home/itheima/dev_ws/build/arm_pkg/install.log --single-version-externally-managed install_data
+[4.733s] running egg_info
+[4.735s] creating ../../build/arm_pkg/arm_pkg.egg-info
+[4.780s] writing ../../build/arm_pkg/arm_pkg.egg-info/PKG-INFO
+[4.782s] writing dependency_links to ../../build/arm_pkg/arm_pkg.egg-info/dependency_links.txt
+[4.784s] writing entry points to ../../build/arm_pkg/arm_pkg.egg-info/entry_points.txt
+[4.785s] writing requirements to ../../build/arm_pkg/arm_pkg.egg-info/requires.txt
+[4.786s] writing top-level names to ../../build/arm_pkg/arm_pkg.egg-info/top_level.txt
+[4.787s] writing manifest file '../../build/arm_pkg/arm_pkg.egg-info/SOURCES.txt'
+[4.919s] reading manifest file '../../build/arm_pkg/arm_pkg.egg-info/SOURCES.txt'
+[4.923s] writing manifest file '../../build/arm_pkg/arm_pkg.egg-info/SOURCES.txt'
+[4.925s] running build
+[4.930s] running build_py
+[4.934s] creating /home/itheima/dev_ws/build/arm_pkg/build
+[4.934s] creating /home/itheima/dev_ws/build/arm_pkg/build/lib
+[4.936s] creating /home/itheima/dev_ws/build/arm_pkg/build/lib/arm_pkg
+[4.937s] copying arm_pkg/arm_joint_node.py -> /home/itheima/dev_ws/build/arm_pkg/build/lib/arm_pkg
+[4.938s] copying arm_pkg/__init__.py -> /home/itheima/dev_ws/build/arm_pkg/build/lib/arm_pkg
+[4.940s] running install
+[4.955s] running install_lib
+[5.002s] creating /home/itheima/dev_ws/install/arm_pkg/lib/python3.12/site-packages/arm_pkg
+[5.004s] copying /home/itheima/dev_ws/build/arm_pkg/build/lib/arm_pkg/arm_joint_node.py -> /home/itheima/dev_ws/install/arm_pkg/lib/python3.12/site-packages/arm_pkg
+[5.010s] copying /home/itheima/dev_ws/build/arm_pkg/build/lib/arm_pkg/__init__.py -> /home/itheima/dev_ws/install/arm_pkg/lib/python3.12/site-packages/arm_pkg
+[5.012s] byte-compiling /home/itheima/dev_ws/install/arm_pkg/lib/python3.12/site-packages/arm_pkg/arm_joint_node.py to arm_joint_node.cpython-312.pyc
+[5.015s] byte-compiling /home/itheima/dev_ws/install/arm_pkg/lib/python3.12/site-packages/arm_pkg/__init__.py to __init__.cpython-312.pyc
+[5.017s] running install_data
+[5.018s] creating /home/itheima/dev_ws/install/arm_pkg/share/ament_index
+[5.019s] creating /home/itheima/dev_ws/install/arm_pkg/share/ament_index/resource_index
+[5.019s] creating /home/itheima/dev_ws/install/arm_pkg/share/ament_index/resource_index/packages
+[5.020s] copying resource/arm_pkg -> /home/itheima/dev_ws/install/arm_pkg/share/ament_index/resource_index/packages
+[5.021s] copying package.xml -> /home/itheima/dev_ws/install/arm_pkg/share/arm_pkg
+[5.023s] running install_egg_info
+[5.069s] Copying ../../build/arm_pkg/arm_pkg.egg-info to /home/itheima/dev_ws/install/arm_pkg/lib/python3.12/site-packages/arm_pkg-0.0.0-py3.12.egg-info
+[5.071s] running install_scripts
+[5.569s] Installing arm_joint_node script to /home/itheima/dev_ws/install/arm_pkg/lib/arm_pkg
+[5.574s] writing list of installed files to '/home/itheima/dev_ws/build/arm_pkg/install.log'
+[5.745s] Invoked command in '/home/itheima/dev_ws/src/arm_pkg' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=\n(TraeAI-5) \w [$?] $ PYTHONPATH=/home/itheima/dev_ws/build/arm_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/itheima/dev_ws/install/arm_pkg/lib/python3.12/site-packages:${PYTHONPATH} __trae_PS1=\n(TraeAI-5) \w [$?] $ /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/arm_pkg build --build-base /home/itheima/dev_ws/build/arm_pkg/build install --record /home/itheima/dev_ws/build/arm_pkg/install.log --single-version-externally-managed install_data

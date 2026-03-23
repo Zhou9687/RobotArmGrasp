@@ -1,0 +1,26 @@
+[2.484s] Invoking command in '/home/itheima/dev_ws/src/arm_pkg': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/itheima/dev_ws/build/arm_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/itheima/dev_ws/install/arm_pkg/lib/python3.12/site-packages:/home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages:/home/itheima/dev_ws/install/vision_pkg/lib/python3.12/site-packages:/home/itheima/dev_ws/install/turtle_pkg/lib/python3.12/site-packages:/home/itheima/dev_ws/install/my_package/lib/python3.12/site-packages:/home/itheima/dev_ws/install/arm_pkg/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/arm_pkg build --build-base /home/itheima/dev_ws/build/arm_pkg/build install --record /home/itheima/dev_ws/build/arm_pkg/install.log --single-version-externally-managed install_data
+[3.450s] running egg_info
+[3.522s] writing ../../build/arm_pkg/arm_pkg.egg-info/PKG-INFO
+[3.523s] writing dependency_links to ../../build/arm_pkg/arm_pkg.egg-info/dependency_links.txt
+[3.524s] writing entry points to ../../build/arm_pkg/arm_pkg.egg-info/entry_points.txt
+[3.525s] writing requirements to ../../build/arm_pkg/arm_pkg.egg-info/requires.txt
+[3.526s] writing top-level names to ../../build/arm_pkg/arm_pkg.egg-info/top_level.txt
+[3.652s] reading manifest file '../../build/arm_pkg/arm_pkg.egg-info/SOURCES.txt'
+[3.654s] writing manifest file '../../build/arm_pkg/arm_pkg.egg-info/SOURCES.txt'
+[3.655s] running build
+[3.655s] running build_py
+[3.656s] running install
+[3.674s] running install_lib
+[3.738s] running install_data
+[3.738s] running install_egg_info
+[3.797s] removing '/home/itheima/dev_ws/install/arm_pkg/lib/python3.12/site-packages/arm_pkg-0.0.0-py3.12.egg-info' (and everything under it)
+[3.797s] Copying ../../build/arm_pkg/arm_pkg.egg-info to /home/itheima/dev_ws/install/arm_pkg/lib/python3.12/site-packages/arm_pkg-0.0.0-py3.12.egg-info
+[3.800s] running install_scripts
+[4.271s] Installing arm_catch_box_node script to /home/itheima/dev_ws/install/arm_pkg/lib/arm_pkg
+[4.272s] Installing arm_joint_node script to /home/itheima/dev_ws/install/arm_pkg/lib/arm_pkg
+[4.273s] Installing arm_playback_node script to /home/itheima/dev_ws/install/arm_pkg/lib/arm_pkg
+[4.274s] Installing arm_record_node script to /home/itheima/dev_ws/install/arm_pkg/lib/arm_pkg
+[4.275s] Installing arm_record_playback_node script to /home/itheima/dev_ws/install/arm_pkg/lib/arm_pkg
+[4.275s] Installing gui_record_playback_node script to /home/itheima/dev_ws/install/arm_pkg/lib/arm_pkg
+[4.277s] writing list of installed files to '/home/itheima/dev_ws/build/arm_pkg/install.log'
+[4.416s] Invoked command in '/home/itheima/dev_ws/src/arm_pkg' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/itheima/dev_ws/build/arm_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/itheima/dev_ws/install/arm_pkg/lib/python3.12/site-packages:/home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages:/home/itheima/dev_ws/install/vision_pkg/lib/python3.12/site-packages:/home/itheima/dev_ws/install/turtle_pkg/lib/python3.12/site-packages:/home/itheima/dev_ws/install/my_package/lib/python3.12/site-packages:/home/itheima/dev_ws/install/arm_pkg/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/arm_pkg build --build-base /home/itheima/dev_ws/build/arm_pkg/build install --record /home/itheima/dev_ws/build/arm_pkg/install.log --single-version-externally-managed install_data

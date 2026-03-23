@@ -1,0 +1,30 @@
+[2.650s] Invoking command in '/home/itheima/dev_ws/src/arm_pkg': AMENT_PREFIX_PATH=/home/itheima/dev_ws/install/arm_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/itheima/dev_ws/install/arm_msg:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/itheima/dev_ws/install/arm_msg/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PS1=\n(TraeAI-6) \w [$?] $ PYTHONPATH=/home/itheima/dev_ws/build/arm_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/itheima/dev_ws/install/arm_pkg/lib/python3.12/site-packages:/home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages:${PYTHONPATH} __trae_PS1=\n(TraeAI-6) \w [$?] $ /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/arm_pkg build --build-base /home/itheima/dev_ws/build/arm_pkg/build install --record /home/itheima/dev_ws/build/arm_pkg/install.log --single-version-externally-managed install_data
+[3.436s] running egg_info
+[3.482s] writing ../../build/arm_pkg/arm_pkg.egg-info/PKG-INFO
+[3.483s] writing dependency_links to ../../build/arm_pkg/arm_pkg.egg-info/dependency_links.txt
+[3.483s] writing entry points to ../../build/arm_pkg/arm_pkg.egg-info/entry_points.txt
+[3.483s] writing requirements to ../../build/arm_pkg/arm_pkg.egg-info/requires.txt
+[3.484s] writing top-level names to ../../build/arm_pkg/arm_pkg.egg-info/top_level.txt
+[3.593s] reading manifest file '../../build/arm_pkg/arm_pkg.egg-info/SOURCES.txt'
+[3.595s] writing manifest file '../../build/arm_pkg/arm_pkg.egg-info/SOURCES.txt'
+[3.596s] running build
+[3.596s] running build_py
+[3.597s] copying arm_pkg/arm_catch_box_node2.py -> /home/itheima/dev_ws/build/arm_pkg/build/lib/arm_pkg
+[3.597s] running install
+[3.611s] running install_lib
+[3.671s] copying /home/itheima/dev_ws/build/arm_pkg/build/lib/arm_pkg/arm_catch_box_node2.py -> /home/itheima/dev_ws/install/arm_pkg/lib/python3.12/site-packages/arm_pkg
+[3.672s] byte-compiling /home/itheima/dev_ws/install/arm_pkg/lib/python3.12/site-packages/arm_pkg/arm_catch_box_node2.py to arm_catch_box_node2.cpython-312.pyc
+[3.679s] running install_data
+[3.681s] running install_egg_info
+[3.746s] removing '/home/itheima/dev_ws/install/arm_pkg/lib/python3.12/site-packages/arm_pkg-0.0.0-py3.12.egg-info' (and everything under it)
+[3.746s] Copying ../../build/arm_pkg/arm_pkg.egg-info to /home/itheima/dev_ws/install/arm_pkg/lib/python3.12/site-packages/arm_pkg-0.0.0-py3.12.egg-info
+[3.751s] running install_scripts
+[4.184s] Installing arm_catch_box_node script to /home/itheima/dev_ws/install/arm_pkg/lib/arm_pkg
+[4.185s] Installing arm_catch_box_node2 script to /home/itheima/dev_ws/install/arm_pkg/lib/arm_pkg
+[4.186s] Installing arm_joint_node script to /home/itheima/dev_ws/install/arm_pkg/lib/arm_pkg
+[4.187s] Installing arm_playback_node script to /home/itheima/dev_ws/install/arm_pkg/lib/arm_pkg
+[4.188s] Installing arm_record_node script to /home/itheima/dev_ws/install/arm_pkg/lib/arm_pkg
+[4.188s] Installing arm_record_playback_node script to /home/itheima/dev_ws/install/arm_pkg/lib/arm_pkg
+[4.189s] Installing gui_record_playback_node script to /home/itheima/dev_ws/install/arm_pkg/lib/arm_pkg
+[4.191s] writing list of installed files to '/home/itheima/dev_ws/build/arm_pkg/install.log'
+[4.266s] Invoked command in '/home/itheima/dev_ws/src/arm_pkg' returned '0': AMENT_PREFIX_PATH=/home/itheima/dev_ws/install/arm_msg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/itheima/dev_ws/install/arm_msg:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/itheima/dev_ws/install/arm_msg/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PS1=\n(TraeAI-6) \w [$?] $ PYTHONPATH=/home/itheima/dev_ws/build/arm_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/itheima/dev_ws/install/arm_pkg/lib/python3.12/site-packages:/home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages:${PYTHONPATH} __trae_PS1=\n(TraeAI-6) \w [$?] $ /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/arm_pkg build --build-base /home/itheima/dev_ws/build/arm_pkg/build install --record /home/itheima/dev_ws/build/arm_pkg/install.log --single-version-externally-managed install_data

@@ -1,0 +1,357 @@
+[0.390s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.391s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=2, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7cecac4ac170>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7cecac5d8890>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7cecac5d8890>>, mixin_verb=('build',))
+[0.529s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.530s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.530s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.530s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.530s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.530s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.530s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/itheima/dev_ws'
+[0.531s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.531s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.532s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.532s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.532s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.532s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.534s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.534s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.534s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.626s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.626s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.627s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.627s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.627s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.628s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.628s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.628s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.630s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.630s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.631s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.631s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.632s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.632s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.632s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.634s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.634s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.635s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.635s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.635s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.635s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.636s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.636s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.636s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.636s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.636s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.636s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.638s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.638s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_msg) by extensions ['ignore', 'ignore_ament_install']
+[0.639s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_msg) by extension 'ignore'
+[0.639s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_msg) by extension 'ignore_ament_install'
+[0.639s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_msg) by extensions ['colcon_pkg']
+[0.640s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_msg) by extension 'colcon_pkg'
+[0.640s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_msg) by extensions ['colcon_meta']
+[0.640s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_msg) by extension 'colcon_meta'
+[0.640s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_msg) by extensions ['ros']
+[0.640s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_msg) by extension 'ros'
+[0.649s] DEBUG:colcon.colcon_core.package_identification:Package 'src/arm_msg' with type 'ros.ament_cmake' and name 'arm_msg'
+[0.650s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_pkg) by extensions ['ignore', 'ignore_ament_install']
+[0.651s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_pkg) by extension 'ignore'
+[0.651s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_pkg) by extension 'ignore_ament_install'
+[0.651s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_pkg) by extensions ['colcon_pkg']
+[0.651s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_pkg) by extension 'colcon_pkg'
+[0.651s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_pkg) by extensions ['colcon_meta']
+[0.651s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_pkg) by extension 'colcon_meta'
+[0.651s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_pkg) by extensions ['ros']
+[0.652s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_pkg) by extension 'ros'
+[0.654s] DEBUG:colcon.colcon_core.package_identification:Package 'src/arm_pkg' with type 'ros.ament_python' and name 'arm_pkg'
+[0.655s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_package) by extensions ['ignore', 'ignore_ament_install']
+[0.655s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_package) by extension 'ignore'
+[0.655s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_package) by extension 'ignore_ament_install'
+[0.656s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_package) by extensions ['colcon_pkg']
+[0.656s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_package) by extension 'colcon_pkg'
+[0.656s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_package) by extensions ['colcon_meta']
+[0.656s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_package) by extension 'colcon_meta'
+[0.656s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_package) by extensions ['ros']
+[0.656s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_package) by extension 'ros'
+[0.659s] DEBUG:colcon.colcon_core.package_identification:Package 'src/my_package' with type 'ros.ament_python' and name 'my_package'
+[0.659s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtle_pkg) by extensions ['ignore', 'ignore_ament_install']
+[0.659s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtle_pkg) by extension 'ignore'
+[0.660s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtle_pkg) by extension 'ignore_ament_install'
+[0.660s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtle_pkg) by extensions ['colcon_pkg']
+[0.660s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtle_pkg) by extension 'colcon_pkg'
+[0.660s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtle_pkg) by extensions ['colcon_meta']
+[0.660s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtle_pkg) by extension 'colcon_meta'
+[0.660s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtle_pkg) by extensions ['ros']
+[0.660s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtle_pkg) by extension 'ros'
+[0.663s] DEBUG:colcon.colcon_core.package_identification:Package 'src/turtle_pkg' with type 'ros.ament_python' and name 'turtle_pkg'
+[0.663s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_pkg) by extensions ['ignore', 'ignore_ament_install']
+[0.664s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_pkg) by extension 'ignore'
+[0.664s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_pkg) by extension 'ignore_ament_install'
+[0.664s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_pkg) by extensions ['colcon_pkg']
+[0.664s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_pkg) by extension 'colcon_pkg'
+[0.664s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_pkg) by extensions ['colcon_meta']
+[0.664s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_pkg) by extension 'colcon_meta'
+[0.664s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_pkg) by extensions ['ros']
+[0.664s] Level 1:colcon.colcon_core.package_identification:_identify(src/vision_pkg) by extension 'ros'
+[0.666s] DEBUG:colcon.colcon_core.package_identification:Package 'src/vision_pkg' with type 'ros.ament_python' and name 'vision_pkg'
+[0.666s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.666s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.666s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.666s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.666s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.727s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.728s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.734s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 5 installed packages in /home/itheima/dev_ws/install
+[0.738s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 294 installed packages in /opt/ros/jazzy
+[0.740s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.910s] Level 5:colcon.colcon_core.verb:set package 'arm_msg' build argument 'cmake_args' from command line to 'None'
+[0.911s] Level 5:colcon.colcon_core.verb:set package 'arm_msg' build argument 'cmake_target' from command line to 'None'
+[0.911s] Level 5:colcon.colcon_core.verb:set package 'arm_msg' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.911s] Level 5:colcon.colcon_core.verb:set package 'arm_msg' build argument 'cmake_clean_cache' from command line to 'False'
+[0.911s] Level 5:colcon.colcon_core.verb:set package 'arm_msg' build argument 'cmake_clean_first' from command line to 'False'
+[0.911s] Level 5:colcon.colcon_core.verb:set package 'arm_msg' build argument 'cmake_force_configure' from command line to 'False'
+[0.911s] Level 5:colcon.colcon_core.verb:set package 'arm_msg' build argument 'ament_cmake_args' from command line to 'None'
+[0.912s] Level 5:colcon.colcon_core.verb:set package 'arm_msg' build argument 'catkin_cmake_args' from command line to 'None'
+[0.912s] Level 5:colcon.colcon_core.verb:set package 'arm_msg' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.912s] DEBUG:colcon.colcon_core.verb:Building package 'arm_msg' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/itheima/dev_ws/build/arm_msg', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/itheima/dev_ws/install/arm_msg', 'merge_install': False, 'path': '/home/itheima/dev_ws/src/arm_msg', 'symlink_install': False, 'test_result_base': None}
+[0.913s] Level 5:colcon.colcon_core.verb:set package 'my_package' build argument 'cmake_args' from command line to 'None'
+[0.915s] Level 5:colcon.colcon_core.verb:set package 'my_package' build argument 'cmake_target' from command line to 'None'
+[0.915s] Level 5:colcon.colcon_core.verb:set package 'my_package' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.915s] Level 5:colcon.colcon_core.verb:set package 'my_package' build argument 'cmake_clean_cache' from command line to 'False'
+[0.915s] Level 5:colcon.colcon_core.verb:set package 'my_package' build argument 'cmake_clean_first' from command line to 'False'
+[0.915s] Level 5:colcon.colcon_core.verb:set package 'my_package' build argument 'cmake_force_configure' from command line to 'False'
+[0.915s] Level 5:colcon.colcon_core.verb:set package 'my_package' build argument 'ament_cmake_args' from command line to 'None'
+[0.915s] Level 5:colcon.colcon_core.verb:set package 'my_package' build argument 'catkin_cmake_args' from command line to 'None'
+[0.915s] Level 5:colcon.colcon_core.verb:set package 'my_package' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.915s] DEBUG:colcon.colcon_core.verb:Building package 'my_package' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/itheima/dev_ws/build/my_package', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/itheima/dev_ws/install/my_package', 'merge_install': False, 'path': '/home/itheima/dev_ws/src/my_package', 'symlink_install': False, 'test_result_base': None}
+[0.916s] Level 5:colcon.colcon_core.verb:set package 'turtle_pkg' build argument 'cmake_args' from command line to 'None'
+[0.916s] Level 5:colcon.colcon_core.verb:set package 'turtle_pkg' build argument 'cmake_target' from command line to 'None'
+[0.916s] Level 5:colcon.colcon_core.verb:set package 'turtle_pkg' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.916s] Level 5:colcon.colcon_core.verb:set package 'turtle_pkg' build argument 'cmake_clean_cache' from command line to 'False'
+[0.916s] Level 5:colcon.colcon_core.verb:set package 'turtle_pkg' build argument 'cmake_clean_first' from command line to 'False'
+[0.916s] Level 5:colcon.colcon_core.verb:set package 'turtle_pkg' build argument 'cmake_force_configure' from command line to 'False'
+[0.916s] Level 5:colcon.colcon_core.verb:set package 'turtle_pkg' build argument 'ament_cmake_args' from command line to 'None'
+[0.916s] Level 5:colcon.colcon_core.verb:set package 'turtle_pkg' build argument 'catkin_cmake_args' from command line to 'None'
+[0.916s] Level 5:colcon.colcon_core.verb:set package 'turtle_pkg' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.916s] DEBUG:colcon.colcon_core.verb:Building package 'turtle_pkg' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/itheima/dev_ws/build/turtle_pkg', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/itheima/dev_ws/install/turtle_pkg', 'merge_install': False, 'path': '/home/itheima/dev_ws/src/turtle_pkg', 'symlink_install': False, 'test_result_base': None}
+[0.916s] Level 5:colcon.colcon_core.verb:set package 'vision_pkg' build argument 'cmake_args' from command line to 'None'
+[0.916s] Level 5:colcon.colcon_core.verb:set package 'vision_pkg' build argument 'cmake_target' from command line to 'None'
+[0.916s] Level 5:colcon.colcon_core.verb:set package 'vision_pkg' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.916s] Level 5:colcon.colcon_core.verb:set package 'vision_pkg' build argument 'cmake_clean_cache' from command line to 'False'
+[0.916s] Level 5:colcon.colcon_core.verb:set package 'vision_pkg' build argument 'cmake_clean_first' from command line to 'False'
+[0.916s] Level 5:colcon.colcon_core.verb:set package 'vision_pkg' build argument 'cmake_force_configure' from command line to 'False'
+[0.916s] Level 5:colcon.colcon_core.verb:set package 'vision_pkg' build argument 'ament_cmake_args' from command line to 'None'
+[0.916s] Level 5:colcon.colcon_core.verb:set package 'vision_pkg' build argument 'catkin_cmake_args' from command line to 'None'
+[0.916s] Level 5:colcon.colcon_core.verb:set package 'vision_pkg' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.916s] DEBUG:colcon.colcon_core.verb:Building package 'vision_pkg' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/itheima/dev_ws/build/vision_pkg', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/itheima/dev_ws/install/vision_pkg', 'merge_install': False, 'path': '/home/itheima/dev_ws/src/vision_pkg', 'symlink_install': False, 'test_result_base': None}
+[0.916s] Level 5:colcon.colcon_core.verb:set package 'arm_pkg' build argument 'cmake_args' from command line to 'None'
+[0.917s] Level 5:colcon.colcon_core.verb:set package 'arm_pkg' build argument 'cmake_target' from command line to 'None'
+[0.917s] Level 5:colcon.colcon_core.verb:set package 'arm_pkg' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.917s] Level 5:colcon.colcon_core.verb:set package 'arm_pkg' build argument 'cmake_clean_cache' from command line to 'False'
+[0.917s] Level 5:colcon.colcon_core.verb:set package 'arm_pkg' build argument 'cmake_clean_first' from command line to 'False'
+[0.917s] Level 5:colcon.colcon_core.verb:set package 'arm_pkg' build argument 'cmake_force_configure' from command line to 'False'
+[0.917s] Level 5:colcon.colcon_core.verb:set package 'arm_pkg' build argument 'ament_cmake_args' from command line to 'None'
+[0.918s] Level 5:colcon.colcon_core.verb:set package 'arm_pkg' build argument 'catkin_cmake_args' from command line to 'None'
+[0.918s] Level 5:colcon.colcon_core.verb:set package 'arm_pkg' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.918s] DEBUG:colcon.colcon_core.verb:Building package 'arm_pkg' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/itheima/dev_ws/build/arm_pkg', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/itheima/dev_ws/install/arm_pkg', 'merge_install': False, 'path': '/home/itheima/dev_ws/src/arm_pkg', 'symlink_install': False, 'test_result_base': None}
+[0.918s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.928s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.932s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/itheima/dev_ws/src/arm_msg' with build type 'ament_cmake'
+[0.934s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/itheima/dev_ws/src/arm_msg'
+[0.940s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.941s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.941s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.961s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/itheima/dev_ws/src/my_package' with build type 'ament_python'
+[0.965s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_package', 'ament_prefix_path')
+[0.966s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/itheima/dev_ws/install/my_package/share/my_package/hook/ament_prefix_path.ps1'
+[0.976s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/itheima/dev_ws/install/my_package/share/my_package/hook/ament_prefix_path.dsv'
+[0.982s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/itheima/dev_ws/install/my_package/share/my_package/hook/ament_prefix_path.sh'
+[0.990s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.991s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.080s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/itheima/dev_ws/build/arm_msg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/itheima/dev_ws/install/vision_pkg:/home/itheima/dev_ws/install/turtle_pkg:/home/itheima/dev_ws/install/my_package:/home/itheima/dev_ws/install/arm_pkg:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/itheima/dev_ws/build/arm_msg -- -j2 -l2
+[2.369s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/itheima/dev_ws/src/my_package'
+[2.370s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.370s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[4.919s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/itheima/dev_ws/build/arm_msg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/itheima/dev_ws/install/vision_pkg:/home/itheima/dev_ws/install/turtle_pkg:/home/itheima/dev_ws/install/my_package:/home/itheima/dev_ws/install/arm_pkg:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/itheima/dev_ws/build/arm_msg -- -j2 -l2
+[4.979s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/itheima/dev_ws/build/arm_msg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/itheima/dev_ws/install/vision_pkg:/home/itheima/dev_ws/install/turtle_pkg:/home/itheima/dev_ws/install/my_package:/home/itheima/dev_ws/install/arm_pkg:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/itheima/dev_ws/build/arm_msg
+[5.373s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/itheima/dev_ws/src/my_package': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/itheima/dev_ws/build/my_package/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/itheima/dev_ws/install/my_package/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_package build --build-base /home/itheima/dev_ws/build/my_package/build install --record /home/itheima/dev_ws/build/my_package/install.log --single-version-externally-managed install_data
+[5.847s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(arm_msg)
+[5.856s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/itheima/dev_ws/build/arm_msg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/itheima/dev_ws/install/vision_pkg:/home/itheima/dev_ws/install/turtle_pkg:/home/itheima/dev_ws/install/my_package:/home/itheima/dev_ws/install/arm_pkg:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/itheima/dev_ws/build/arm_msg
+[5.872s] Level 1:colcon.colcon_core.environment:checking '/home/itheima/dev_ws/install/arm_msg' for CMake module files
+[5.875s] Level 1:colcon.colcon_core.environment:checking '/home/itheima/dev_ws/install/arm_msg' for CMake config files
+[5.879s] Level 1:colcon.colcon_core.shell:create_environment_hook('arm_msg', 'cmake_prefix_path')
+[5.879s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/itheima/dev_ws/install/arm_msg/share/arm_msg/hook/cmake_prefix_path.ps1'
+[5.882s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/itheima/dev_ws/install/arm_msg/share/arm_msg/hook/cmake_prefix_path.dsv'
+[5.883s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/itheima/dev_ws/install/arm_msg/share/arm_msg/hook/cmake_prefix_path.sh'
+[5.886s] Level 1:colcon.colcon_core.environment:checking '/home/itheima/dev_ws/install/arm_msg/lib'
+[5.887s] Level 1:colcon.colcon_core.shell:create_environment_hook('arm_msg', 'ld_library_path_lib')
+[5.887s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/itheima/dev_ws/install/arm_msg/share/arm_msg/hook/ld_library_path_lib.ps1'
+[5.888s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/itheima/dev_ws/install/arm_msg/share/arm_msg/hook/ld_library_path_lib.dsv'
+[5.891s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/itheima/dev_ws/install/arm_msg/share/arm_msg/hook/ld_library_path_lib.sh'
+[5.892s] Level 1:colcon.colcon_core.environment:checking '/home/itheima/dev_ws/install/arm_msg/bin'
+[5.892s] Level 1:colcon.colcon_core.environment:checking '/home/itheima/dev_ws/install/arm_msg/lib/pkgconfig/arm_msg.pc'
+[5.892s] Level 1:colcon.colcon_core.environment:checking '/home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages'
+[5.894s] Level 1:colcon.colcon_core.shell:create_environment_hook('arm_msg', 'pythonpath')
+[5.895s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/itheima/dev_ws/install/arm_msg/share/arm_msg/hook/pythonpath.ps1'
+[5.896s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/itheima/dev_ws/install/arm_msg/share/arm_msg/hook/pythonpath.dsv'
+[5.896s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/itheima/dev_ws/install/arm_msg/share/arm_msg/hook/pythonpath.sh'
+[5.903s] Level 1:colcon.colcon_core.environment:checking '/home/itheima/dev_ws/install/arm_msg/bin'
+[5.904s] INFO:colcon.colcon_core.shell:Creating package script '/home/itheima/dev_ws/install/arm_msg/share/arm_msg/package.ps1'
+[5.907s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/itheima/dev_ws/install/arm_msg/share/arm_msg/package.dsv'
+[5.908s] INFO:colcon.colcon_core.shell:Creating package script '/home/itheima/dev_ws/install/arm_msg/share/arm_msg/package.sh'
+[5.912s] INFO:colcon.colcon_core.shell:Creating package script '/home/itheima/dev_ws/install/arm_msg/share/arm_msg/package.bash'
+[5.915s] INFO:colcon.colcon_core.shell:Creating package script '/home/itheima/dev_ws/install/arm_msg/share/arm_msg/package.zsh'
+[5.916s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/itheima/dev_ws/install/arm_msg/share/colcon-core/packages/arm_msg)
+[5.919s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(arm_msg)
+[5.919s] Level 1:colcon.colcon_core.environment:checking '/home/itheima/dev_ws/install/arm_msg' for CMake module files
+[5.920s] Level 1:colcon.colcon_core.environment:checking '/home/itheima/dev_ws/install/arm_msg' for CMake config files
+[5.922s] Level 1:colcon.colcon_core.shell:create_environment_hook('arm_msg', 'cmake_prefix_path')
+[5.922s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/itheima/dev_ws/install/arm_msg/share/arm_msg/hook/cmake_prefix_path.ps1'
+[5.924s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/itheima/dev_ws/install/arm_msg/share/arm_msg/hook/cmake_prefix_path.dsv'
+[5.926s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/itheima/dev_ws/install/arm_msg/share/arm_msg/hook/cmake_prefix_path.sh'
+[5.927s] Level 1:colcon.colcon_core.environment:checking '/home/itheima/dev_ws/install/arm_msg/lib'
+[5.927s] Level 1:colcon.colcon_core.shell:create_environment_hook('arm_msg', 'ld_library_path_lib')
+[5.927s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/itheima/dev_ws/install/arm_msg/share/arm_msg/hook/ld_library_path_lib.ps1'
+[5.928s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/itheima/dev_ws/install/arm_msg/share/arm_msg/hook/ld_library_path_lib.dsv'
+[5.931s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/itheima/dev_ws/install/arm_msg/share/arm_msg/hook/ld_library_path_lib.sh'
+[5.931s] Level 1:colcon.colcon_core.environment:checking '/home/itheima/dev_ws/install/arm_msg/bin'
+[5.932s] Level 1:colcon.colcon_core.environment:checking '/home/itheima/dev_ws/install/arm_msg/lib/pkgconfig/arm_msg.pc'
+[5.932s] Level 1:colcon.colcon_core.environment:checking '/home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages'
+[5.934s] Level 1:colcon.colcon_core.shell:create_environment_hook('arm_msg', 'pythonpath')
+[5.935s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/itheima/dev_ws/install/arm_msg/share/arm_msg/hook/pythonpath.ps1'
+[5.936s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/itheima/dev_ws/install/arm_msg/share/arm_msg/hook/pythonpath.dsv'
+[5.939s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/itheima/dev_ws/install/arm_msg/share/arm_msg/hook/pythonpath.sh'
+[5.943s] Level 1:colcon.colcon_core.environment:checking '/home/itheima/dev_ws/install/arm_msg/bin'
+[5.944s] INFO:colcon.colcon_core.shell:Creating package script '/home/itheima/dev_ws/install/arm_msg/share/arm_msg/package.ps1'
+[5.952s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/itheima/dev_ws/install/arm_msg/share/arm_msg/package.dsv'
+[5.956s] INFO:colcon.colcon_core.shell:Creating package script '/home/itheima/dev_ws/install/arm_msg/share/arm_msg/package.sh'
+[5.966s] INFO:colcon.colcon_core.shell:Creating package script '/home/itheima/dev_ws/install/arm_msg/share/arm_msg/package.bash'
+[5.971s] INFO:colcon.colcon_core.shell:Creating package script '/home/itheima/dev_ws/install/arm_msg/share/arm_msg/package.zsh'
+[5.975s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/itheima/dev_ws/install/arm_msg/share/colcon-core/packages/arm_msg)
+[5.980s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/itheima/dev_ws/src/turtle_pkg' with build type 'ament_python'
+[5.981s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtle_pkg', 'ament_prefix_path')
+[5.982s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/itheima/dev_ws/install/turtle_pkg/share/turtle_pkg/hook/ament_prefix_path.ps1'
+[5.984s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/itheima/dev_ws/install/turtle_pkg/share/turtle_pkg/hook/ament_prefix_path.dsv'
+[5.984s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/itheima/dev_ws/install/turtle_pkg/share/turtle_pkg/hook/ament_prefix_path.sh'
+[5.987s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[5.988s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[7.038s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/itheima/dev_ws/src/turtle_pkg'
+[7.039s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[7.039s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[9.488s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/itheima/dev_ws/src/turtle_pkg': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/itheima/dev_ws/build/turtle_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/itheima/dev_ws/install/turtle_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/turtle_pkg build --build-base /home/itheima/dev_ws/build/turtle_pkg/build install --record /home/itheima/dev_ws/build/turtle_pkg/install.log --single-version-externally-managed install_data
+[11.234s] Level 1:colcon.colcon_core.environment:checking '/home/itheima/dev_ws/install/turtle_pkg' for CMake module files
+[11.236s] Level 1:colcon.colcon_core.environment:checking '/home/itheima/dev_ws/install/turtle_pkg' for CMake config files
+[11.236s] Level 1:colcon.colcon_core.environment:checking '/home/itheima/dev_ws/install/turtle_pkg/lib'
+[11.235s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/itheima/dev_ws/src/turtle_pkg' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/itheima/dev_ws/build/turtle_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/itheima/dev_ws/install/turtle_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/turtle_pkg build --build-base /home/itheima/dev_ws/build/turtle_pkg/build install --record /home/itheima/dev_ws/build/turtle_pkg/install.log --single-version-externally-managed install_data
+[11.238s] Level 1:colcon.colcon_core.environment:checking '/home/itheima/dev_ws/install/turtle_pkg/bin'
+[11.238s] Level 1:colcon.colcon_core.environment:checking '/home/itheima/dev_ws/install/turtle_pkg/lib/pkgconfig/turtle_pkg.pc'
+[11.239s] Level 1:colcon.colcon_core.environment:checking '/home/itheima/dev_ws/install/turtle_pkg/lib/python3.12/site-packages'
+[11.239s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtle_pkg', 'pythonpath')
+[11.239s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/itheima/dev_ws/install/turtle_pkg/share/turtle_pkg/hook/pythonpath.ps1'
+[11.242s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/itheima/dev_ws/install/turtle_pkg/share/turtle_pkg/hook/pythonpath.dsv'
+[11.243s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/itheima/dev_ws/install/turtle_pkg/share/turtle_pkg/hook/pythonpath.sh'
+[11.244s] Level 1:colcon.colcon_core.environment:checking '/home/itheima/dev_ws/install/turtle_pkg/bin'
+[11.246s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(turtle_pkg)
+[11.246s] INFO:colcon.colcon_core.shell:Creating package script '/home/itheima/dev_ws/install/turtle_pkg/share/turtle_pkg/package.ps1'
+[11.248s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/itheima/dev_ws/install/turtle_pkg/share/turtle_pkg/package.dsv'
+[11.250s] INFO:colcon.colcon_core.shell:Creating package script '/home/itheima/dev_ws/install/turtle_pkg/share/turtle_pkg/package.sh'
+[11.251s] INFO:colcon.colcon_core.shell:Creating package script '/home/itheima/dev_ws/install/turtle_pkg/share/turtle_pkg/package.bash'
+[11.251s] INFO:colcon.colcon_core.shell:Creating package script '/home/itheima/dev_ws/install/turtle_pkg/share/turtle_pkg/package.zsh'
+[11.253s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/itheima/dev_ws/install/turtle_pkg/share/colcon-core/packages/turtle_pkg)
+[11.255s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/itheima/dev_ws/src/vision_pkg' with build type 'ament_python'
+[11.255s] Level 1:colcon.colcon_core.shell:create_environment_hook('vision_pkg', 'ament_prefix_path')
+[11.256s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/itheima/dev_ws/install/vision_pkg/share/vision_pkg/hook/ament_prefix_path.ps1'
+[11.259s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/itheima/dev_ws/install/vision_pkg/share/vision_pkg/hook/ament_prefix_path.dsv'
+[11.260s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/itheima/dev_ws/install/vision_pkg/share/vision_pkg/hook/ament_prefix_path.sh'
+[11.262s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[11.262s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[13.540s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/itheima/dev_ws/src/vision_pkg'
+[13.540s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[13.540s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[16.872s] Level 1:colcon.colcon_core.environment:checking '/home/itheima/dev_ws/install/my_package' for CMake module files
+[16.876s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/itheima/dev_ws/src/my_package' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/itheima/dev_ws/build/my_package/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/itheima/dev_ws/install/my_package/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_package build --build-base /home/itheima/dev_ws/build/my_package/build install --record /home/itheima/dev_ws/build/my_package/install.log --single-version-externally-managed install_data
+[16.877s] Level 1:colcon.colcon_core.environment:checking '/home/itheima/dev_ws/install/my_package' for CMake config files
+[16.879s] Level 1:colcon.colcon_core.environment:checking '/home/itheima/dev_ws/install/my_package/lib'
+[16.880s] Level 1:colcon.colcon_core.environment:checking '/home/itheima/dev_ws/install/my_package/bin'
+[16.880s] Level 1:colcon.colcon_core.environment:checking '/home/itheima/dev_ws/install/my_package/lib/pkgconfig/my_package.pc'
+[16.881s] Level 1:colcon.colcon_core.environment:checking '/home/itheima/dev_ws/install/my_package/lib/python3.12/site-packages'
+[16.882s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_package', 'pythonpath')
+[16.882s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/itheima/dev_ws/install/my_package/share/my_package/hook/pythonpath.ps1'
+[16.884s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/itheima/dev_ws/install/my_package/share/my_package/hook/pythonpath.dsv'
+[16.886s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/itheima/dev_ws/install/my_package/share/my_package/hook/pythonpath.sh'
+[16.889s] Level 1:colcon.colcon_core.environment:checking '/home/itheima/dev_ws/install/my_package/bin'
+[16.891s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_package)
+[16.891s] INFO:colcon.colcon_core.shell:Creating package script '/home/itheima/dev_ws/install/my_package/share/my_package/package.ps1'
+[16.897s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/itheima/dev_ws/install/my_package/share/my_package/package.dsv'
+[16.906s] INFO:colcon.colcon_core.shell:Creating package script '/home/itheima/dev_ws/install/my_package/share/my_package/package.sh'
+[16.912s] INFO:colcon.colcon_core.shell:Creating package script '/home/itheima/dev_ws/install/my_package/share/my_package/package.bash'
+[16.919s] INFO:colcon.colcon_core.shell:Creating package script '/home/itheima/dev_ws/install/my_package/share/my_package/package.zsh'
+[16.930s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/itheima/dev_ws/install/my_package/share/colcon-core/packages/my_package)
+[16.939s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/itheima/dev_ws/src/arm_pkg' with build type 'ament_python'
+[16.940s] Level 1:colcon.colcon_core.shell:create_environment_hook('arm_pkg', 'ament_prefix_path')
+[16.941s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/itheima/dev_ws/install/arm_pkg/share/arm_pkg/hook/ament_prefix_path.ps1'
+[16.945s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/itheima/dev_ws/install/arm_pkg/share/arm_pkg/hook/ament_prefix_path.dsv'
+[16.947s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/itheima/dev_ws/install/arm_pkg/share/arm_pkg/hook/ament_prefix_path.sh'
+[16.950s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[16.951s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[18.080s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/itheima/dev_ws/src/arm_pkg'
+[18.080s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[18.081s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[18.118s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/itheima/dev_ws/src/vision_pkg': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/itheima/dev_ws/build/vision_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/itheima/dev_ws/install/vision_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/vision_pkg build --build-base /home/itheima/dev_ws/build/vision_pkg/build install --record /home/itheima/dev_ws/build/vision_pkg/install.log --single-version-externally-managed install_data
+[20.458s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/itheima/dev_ws/src/arm_pkg': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/itheima/dev_ws/build/arm_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/itheima/dev_ws/install/arm_pkg/lib/python3.12/site-packages:/home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages:/home/itheima/dev_ws/install/vision_pkg/lib/python3.12/site-packages:/home/itheima/dev_ws/install/turtle_pkg/lib/python3.12/site-packages:/home/itheima/dev_ws/install/my_package/lib/python3.12/site-packages:/home/itheima/dev_ws/install/arm_pkg/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/arm_pkg build --build-base /home/itheima/dev_ws/build/arm_pkg/build install --record /home/itheima/dev_ws/build/arm_pkg/install.log --single-version-externally-managed install_data
+[21.543s] Level 1:colcon.colcon_core.environment:checking '/home/itheima/dev_ws/install/vision_pkg' for CMake module files
+[21.544s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/itheima/dev_ws/src/vision_pkg' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/itheima/dev_ws/build/vision_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/itheima/dev_ws/install/vision_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/vision_pkg build --build-base /home/itheima/dev_ws/build/vision_pkg/build install --record /home/itheima/dev_ws/build/vision_pkg/install.log --single-version-externally-managed install_data
+[21.546s] Level 1:colcon.colcon_core.environment:checking '/home/itheima/dev_ws/install/vision_pkg' for CMake config files
+[21.547s] Level 1:colcon.colcon_core.environment:checking '/home/itheima/dev_ws/install/vision_pkg/lib'
+[21.547s] Level 1:colcon.colcon_core.environment:checking '/home/itheima/dev_ws/install/vision_pkg/bin'
+[21.547s] Level 1:colcon.colcon_core.environment:checking '/home/itheima/dev_ws/install/vision_pkg/lib/pkgconfig/vision_pkg.pc'
+[21.548s] Level 1:colcon.colcon_core.environment:checking '/home/itheima/dev_ws/install/vision_pkg/lib/python3.12/site-packages'
+[21.548s] Level 1:colcon.colcon_core.shell:create_environment_hook('vision_pkg', 'pythonpath')
+[21.548s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/itheima/dev_ws/install/vision_pkg/share/vision_pkg/hook/pythonpath.ps1'
+[21.551s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/itheima/dev_ws/install/vision_pkg/share/vision_pkg/hook/pythonpath.dsv'
+[21.553s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/itheima/dev_ws/install/vision_pkg/share/vision_pkg/hook/pythonpath.sh'
+[21.556s] Level 1:colcon.colcon_core.environment:checking '/home/itheima/dev_ws/install/vision_pkg/bin'
+[21.556s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(vision_pkg)
+[21.558s] INFO:colcon.colcon_core.shell:Creating package script '/home/itheima/dev_ws/install/vision_pkg/share/vision_pkg/package.ps1'
+[21.560s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/itheima/dev_ws/install/vision_pkg/share/vision_pkg/package.dsv'
+[21.563s] INFO:colcon.colcon_core.shell:Creating package script '/home/itheima/dev_ws/install/vision_pkg/share/vision_pkg/package.sh'
+[21.564s] INFO:colcon.colcon_core.shell:Creating package script '/home/itheima/dev_ws/install/vision_pkg/share/vision_pkg/package.bash'
+[21.566s] INFO:colcon.colcon_core.shell:Creating package script '/home/itheima/dev_ws/install/vision_pkg/share/vision_pkg/package.zsh'
+[21.567s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/itheima/dev_ws/install/vision_pkg/share/colcon-core/packages/vision_pkg)
+[22.536s] Level 1:colcon.colcon_core.environment:checking '/home/itheima/dev_ws/install/arm_pkg' for CMake module files
+[22.541s] Level 1:colcon.colcon_core.environment:checking '/home/itheima/dev_ws/install/arm_pkg' for CMake config files
+[22.543s] Level 1:colcon.colcon_core.environment:checking '/home/itheima/dev_ws/install/arm_pkg/lib'
+[22.544s] Level 1:colcon.colcon_core.environment:checking '/home/itheima/dev_ws/install/arm_pkg/bin'
+[22.544s] Level 1:colcon.colcon_core.environment:checking '/home/itheima/dev_ws/install/arm_pkg/lib/pkgconfig/arm_pkg.pc'
+[22.547s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/itheima/dev_ws/src/arm_pkg' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/itheima/dev_ws/build/arm_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/itheima/dev_ws/install/arm_pkg/lib/python3.12/site-packages:/home/itheima/dev_ws/install/arm_msg/lib/python3.12/site-packages:/home/itheima/dev_ws/install/vision_pkg/lib/python3.12/site-packages:/home/itheima/dev_ws/install/turtle_pkg/lib/python3.12/site-packages:/home/itheima/dev_ws/install/my_package/lib/python3.12/site-packages:/home/itheima/dev_ws/install/arm_pkg/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/arm_pkg build --build-base /home/itheima/dev_ws/build/arm_pkg/build install --record /home/itheima/dev_ws/build/arm_pkg/install.log --single-version-externally-managed install_data
+[22.548s] Level 1:colcon.colcon_core.environment:checking '/home/itheima/dev_ws/install/arm_pkg/lib/python3.12/site-packages'
+[22.549s] Level 1:colcon.colcon_core.shell:create_environment_hook('arm_pkg', 'pythonpath')
+[22.551s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/itheima/dev_ws/install/arm_pkg/share/arm_pkg/hook/pythonpath.ps1'
+[22.554s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/itheima/dev_ws/install/arm_pkg/share/arm_pkg/hook/pythonpath.dsv'
+[22.557s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/itheima/dev_ws/install/arm_pkg/share/arm_pkg/hook/pythonpath.sh'
+[22.559s] Level 1:colcon.colcon_core.environment:checking '/home/itheima/dev_ws/install/arm_pkg/bin'
+[22.560s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(arm_pkg)
+[22.560s] INFO:colcon.colcon_core.shell:Creating package script '/home/itheima/dev_ws/install/arm_pkg/share/arm_pkg/package.ps1'
+[22.563s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/itheima/dev_ws/install/arm_pkg/share/arm_pkg/package.dsv'
+[22.566s] INFO:colcon.colcon_core.shell:Creating package script '/home/itheima/dev_ws/install/arm_pkg/share/arm_pkg/package.sh'
+[22.568s] INFO:colcon.colcon_core.shell:Creating package script '/home/itheima/dev_ws/install/arm_pkg/share/arm_pkg/package.bash'
+[22.571s] INFO:colcon.colcon_core.shell:Creating package script '/home/itheima/dev_ws/install/arm_pkg/share/arm_pkg/package.zsh'
+[22.572s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/itheima/dev_ws/install/arm_pkg/share/colcon-core/packages/arm_pkg)
+[22.576s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[22.579s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[22.580s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[22.581s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[22.607s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[22.607s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[22.607s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[22.676s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[22.676s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/itheima/dev_ws/install/local_setup.ps1'
+[22.682s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/itheima/dev_ws/install/_local_setup_util_ps1.py'
+[22.686s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/itheima/dev_ws/install/setup.ps1'
+[22.692s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/itheima/dev_ws/install/local_setup.sh'
+[22.694s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/itheima/dev_ws/install/_local_setup_util_sh.py'
+[22.699s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/itheima/dev_ws/install/setup.sh'
+[22.704s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/itheima/dev_ws/install/local_setup.bash'
+[22.727s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/itheima/dev_ws/install/setup.bash'
+[22.746s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/itheima/dev_ws/install/local_setup.zsh'
+[22.757s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/itheima/dev_ws/install/setup.zsh'

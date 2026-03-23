@@ -1,0 +1,21 @@
+[4.919s] Invoking command in '/home/itheima/dev_ws/src/arm_pkg': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/itheima/dev_ws/build/arm_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/itheima/dev_ws/install/arm_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/arm_pkg build --build-base /home/itheima/dev_ws/build/arm_pkg/build install --record /home/itheima/dev_ws/build/arm_pkg/install.log --single-version-externally-managed install_data
+[6.019s] running egg_info
+[6.080s] writing ../../build/arm_pkg/arm_pkg.egg-info/PKG-INFO
+[6.086s] writing dependency_links to ../../build/arm_pkg/arm_pkg.egg-info/dependency_links.txt
+[6.087s] writing entry points to ../../build/arm_pkg/arm_pkg.egg-info/entry_points.txt
+[6.091s] writing requirements to ../../build/arm_pkg/arm_pkg.egg-info/requires.txt
+[6.093s] writing top-level names to ../../build/arm_pkg/arm_pkg.egg-info/top_level.txt
+[6.258s] reading manifest file '../../build/arm_pkg/arm_pkg.egg-info/SOURCES.txt'
+[6.347s] writing manifest file '../../build/arm_pkg/arm_pkg.egg-info/SOURCES.txt'
+[6.358s] running build
+[6.361s] running build_py
+[6.364s] running install
+[6.391s] running install_lib
+[6.488s] running install_data
+[6.494s] running install_egg_info
+[6.567s] removing '/home/itheima/dev_ws/install/arm_pkg/lib/python3.12/site-packages/arm_pkg-0.0.0-py3.12.egg-info' (and everything under it)
+[6.572s] Copying ../../build/arm_pkg/arm_pkg.egg-info to /home/itheima/dev_ws/install/arm_pkg/lib/python3.12/site-packages/arm_pkg-0.0.0-py3.12.egg-info
+[6.576s] running install_scripts
+[7.051s] Installing arm_joint_node script to /home/itheima/dev_ws/install/arm_pkg/lib/arm_pkg
+[7.054s] writing list of installed files to '/home/itheima/dev_ws/build/arm_pkg/install.log'
+[7.218s] Invoked command in '/home/itheima/dev_ws/src/arm_pkg' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/itheima/dev_ws/build/arm_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/itheima/dev_ws/install/arm_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/arm_pkg build --build-base /home/itheima/dev_ws/build/arm_pkg/build install --record /home/itheima/dev_ws/build/arm_pkg/install.log --single-version-externally-managed install_data

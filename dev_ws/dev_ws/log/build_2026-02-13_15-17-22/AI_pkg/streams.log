@@ -1,0 +1,41 @@
+[2.237s] Invoking command in '/home/itheima/dev_ws/src/AI_pkg': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=\n(TraeAI-6) \w [$?] $ PYTHONPATH=/home/itheima/dev_ws/build/AI_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/itheima/dev_ws/install/AI_pkg/lib/python3.12/site-packages:${PYTHONPATH} __trae_PS1=\n(TraeAI-6) \w [$?] $ /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/AI_pkg build --build-base /home/itheima/dev_ws/build/AI_pkg/build install --record /home/itheima/dev_ws/build/AI_pkg/install.log --single-version-externally-managed install_data
+[2.924s] running egg_info
+[2.925s] creating ../../build/AI_pkg/AI_pkg.egg-info
+[2.975s] writing ../../build/AI_pkg/AI_pkg.egg-info/PKG-INFO
+[2.977s] writing dependency_links to ../../build/AI_pkg/AI_pkg.egg-info/dependency_links.txt
+[2.977s] writing entry points to ../../build/AI_pkg/AI_pkg.egg-info/entry_points.txt
+[2.977s] writing requirements to ../../build/AI_pkg/AI_pkg.egg-info/requires.txt
+[2.978s] writing top-level names to ../../build/AI_pkg/AI_pkg.egg-info/top_level.txt
+[2.978s] writing manifest file '../../build/AI_pkg/AI_pkg.egg-info/SOURCES.txt'
+[3.089s] reading manifest file '../../build/AI_pkg/AI_pkg.egg-info/SOURCES.txt'
+[3.090s] writing manifest file '../../build/AI_pkg/AI_pkg.egg-info/SOURCES.txt'
+[3.092s] running build
+[3.092s] running build_py
+[3.092s] creating /home/itheima/dev_ws/build/AI_pkg/build
+[3.093s] creating /home/itheima/dev_ws/build/AI_pkg/build/lib
+[3.093s] creating /home/itheima/dev_ws/build/AI_pkg/build/lib/AI_pkg
+[3.093s] copying AI_pkg/llm_agent_node.py -> /home/itheima/dev_ws/build/AI_pkg/build/lib/AI_pkg
+[3.094s] copying AI_pkg/mcp_server_node.py -> /home/itheima/dev_ws/build/AI_pkg/build/lib/AI_pkg
+[3.094s] copying AI_pkg/__init__.py -> /home/itheima/dev_ws/build/AI_pkg/build/lib/AI_pkg
+[3.095s] running install
+[3.108s] running install_lib
+[3.168s] creating /home/itheima/dev_ws/install/AI_pkg/lib/python3.12/site-packages/AI_pkg
+[3.169s] copying /home/itheima/dev_ws/build/AI_pkg/build/lib/AI_pkg/llm_agent_node.py -> /home/itheima/dev_ws/install/AI_pkg/lib/python3.12/site-packages/AI_pkg
+[3.169s] copying /home/itheima/dev_ws/build/AI_pkg/build/lib/AI_pkg/mcp_server_node.py -> /home/itheima/dev_ws/install/AI_pkg/lib/python3.12/site-packages/AI_pkg
+[3.169s] copying /home/itheima/dev_ws/build/AI_pkg/build/lib/AI_pkg/__init__.py -> /home/itheima/dev_ws/install/AI_pkg/lib/python3.12/site-packages/AI_pkg
+[3.170s] byte-compiling /home/itheima/dev_ws/install/AI_pkg/lib/python3.12/site-packages/AI_pkg/llm_agent_node.py to llm_agent_node.cpython-312.pyc
+[3.171s] byte-compiling /home/itheima/dev_ws/install/AI_pkg/lib/python3.12/site-packages/AI_pkg/mcp_server_node.py to mcp_server_node.cpython-312.pyc
+[3.172s] byte-compiling /home/itheima/dev_ws/install/AI_pkg/lib/python3.12/site-packages/AI_pkg/__init__.py to __init__.cpython-312.pyc
+[3.172s] running install_data
+[3.173s] creating /home/itheima/dev_ws/install/AI_pkg/share/ament_index
+[3.173s] creating /home/itheima/dev_ws/install/AI_pkg/share/ament_index/resource_index
+[3.173s] creating /home/itheima/dev_ws/install/AI_pkg/share/ament_index/resource_index/packages
+[3.173s] copying resource/AI_pkg -> /home/itheima/dev_ws/install/AI_pkg/share/ament_index/resource_index/packages
+[3.173s] copying package.xml -> /home/itheima/dev_ws/install/AI_pkg/share/AI_pkg
+[3.174s] running install_egg_info
+[3.223s] Copying ../../build/AI_pkg/AI_pkg.egg-info to /home/itheima/dev_ws/install/AI_pkg/lib/python3.12/site-packages/AI_pkg-0.0.0-py3.12.egg-info
+[3.226s] running install_scripts
+[3.545s] Installing llm_agent_node script to /home/itheima/dev_ws/install/AI_pkg/lib/AI_pkg
+[3.546s] Installing mcp_server_node script to /home/itheima/dev_ws/install/AI_pkg/lib/AI_pkg
+[3.546s] writing list of installed files to '/home/itheima/dev_ws/build/AI_pkg/install.log'
+[3.627s] Invoked command in '/home/itheima/dev_ws/src/AI_pkg' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=\n(TraeAI-6) \w [$?] $ PYTHONPATH=/home/itheima/dev_ws/build/AI_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/itheima/dev_ws/install/AI_pkg/lib/python3.12/site-packages:${PYTHONPATH} __trae_PS1=\n(TraeAI-6) \w [$?] $ /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/AI_pkg build --build-base /home/itheima/dev_ws/build/AI_pkg/build install --record /home/itheima/dev_ws/build/AI_pkg/install.log --single-version-externally-managed install_data

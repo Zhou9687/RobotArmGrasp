@@ -1,0 +1,19 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from arm_msg/srv/RecordControl.srv
+// generated code does not contain a copyright notice
+
+
+module arm_msg {
+  module srv {
+    struct RecordControl_Request {
+      string action;
+
+      string filename;
+    };
+    struct RecordControl_Response {
+      boolean success;
+
+      string message;
+    };
+  };
+};

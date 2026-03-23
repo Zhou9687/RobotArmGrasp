@@ -1,0 +1,3 @@
+[console_scripts]
+llm_agent_node = AI_pkg.llm_agent_node:main
+mcp_server_node = AI_pkg.mcp_server_node:main

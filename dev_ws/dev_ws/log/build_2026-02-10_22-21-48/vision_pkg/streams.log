@@ -1,0 +1,30 @@
+[11.756s] Invoking command in '/home/itheima/dev_ws/src/vision_pkg': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=\n(TraeAI-5) \w [$?] $ PYTHONPATH=/home/itheima/dev_ws/build/vision_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/itheima/dev_ws/install/vision_pkg/lib/python3.12/site-packages:${PYTHONPATH} __trae_PS1=\n(TraeAI-5) \w [$?] $ /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/vision_pkg build --build-base /home/itheima/dev_ws/build/vision_pkg/build install --record /home/itheima/dev_ws/build/vision_pkg/install.log --single-version-externally-managed install_data
+[15.129s] running egg_info
+[15.742s] writing ../../build/vision_pkg/vision_pkg.egg-info/PKG-INFO
+[15.784s] writing dependency_links to ../../build/vision_pkg/vision_pkg.egg-info/dependency_links.txt
+[15.819s] writing entry points to ../../build/vision_pkg/vision_pkg.egg-info/entry_points.txt
+[15.835s] writing requirements to ../../build/vision_pkg/vision_pkg.egg-info/requires.txt
+[15.846s] writing top-level names to ../../build/vision_pkg/vision_pkg.egg-info/top_level.txt
+[17.199s] reading manifest file '../../build/vision_pkg/vision_pkg.egg-info/SOURCES.txt'
+[17.219s] writing manifest file '../../build/vision_pkg/vision_pkg.egg-info/SOURCES.txt'
+[17.224s] running build
+[17.227s] running build_py
+[17.239s] copying vision_pkg/box_tf_node.py -> /home/itheima/dev_ws/build/vision_pkg/build/lib/vision_pkg
+[17.243s] copying vision_pkg/box_detect_node.py -> /home/itheima/dev_ws/build/vision_pkg/build/lib/vision_pkg
+[17.247s] running install
+[17.403s] running install_lib
+[18.029s] copying /home/itheima/dev_ws/build/vision_pkg/build/lib/vision_pkg/box_tf_node.py -> /home/itheima/dev_ws/install/vision_pkg/lib/python3.12/site-packages/vision_pkg
+[18.031s] copying /home/itheima/dev_ws/build/vision_pkg/build/lib/vision_pkg/box_detect_node.py -> /home/itheima/dev_ws/install/vision_pkg/lib/python3.12/site-packages/vision_pkg
+[18.031s] byte-compiling /home/itheima/dev_ws/install/vision_pkg/lib/python3.12/site-packages/vision_pkg/box_tf_node.py to box_tf_node.cpython-312.pyc
+[18.043s] byte-compiling /home/itheima/dev_ws/install/vision_pkg/lib/python3.12/site-packages/vision_pkg/box_detect_node.py to box_detect_node.cpython-312.pyc
+[18.052s] running install_data
+[18.063s] running install_egg_info
+[18.288s] removing '/home/itheima/dev_ws/install/vision_pkg/lib/python3.12/site-packages/vision_pkg-0.0.0-py3.12.egg-info' (and everything under it)
+[18.295s] Copying ../../build/vision_pkg/vision_pkg.egg-info to /home/itheima/dev_ws/install/vision_pkg/lib/python3.12/site-packages/vision_pkg-0.0.0-py3.12.egg-info
+[18.324s] running install_scripts
+[20.101s] Installing box_detect_node script to /home/itheima/dev_ws/install/vision_pkg/lib/vision_pkg
+[20.101s] Installing box_tf_node script to /home/itheima/dev_ws/install/vision_pkg/lib/vision_pkg
+[20.128s] Installing camera_native_node script to /home/itheima/dev_ws/install/vision_pkg/lib/vision_pkg
+[20.151s] Installing hsv_image_node script to /home/itheima/dev_ws/install/vision_pkg/lib/vision_pkg
+[20.160s] writing list of installed files to '/home/itheima/dev_ws/build/vision_pkg/install.log'
+[21.021s] Invoked command in '/home/itheima/dev_ws/src/vision_pkg' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=\n(TraeAI-5) \w [$?] $ PYTHONPATH=/home/itheima/dev_ws/build/vision_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/itheima/dev_ws/install/vision_pkg/lib/python3.12/site-packages:${PYTHONPATH} __trae_PS1=\n(TraeAI-5) \w [$?] $ /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/vision_pkg build --build-base /home/itheima/dev_ws/build/vision_pkg/build install --record /home/itheima/dev_ws/build/vision_pkg/install.log --single-version-externally-managed install_data

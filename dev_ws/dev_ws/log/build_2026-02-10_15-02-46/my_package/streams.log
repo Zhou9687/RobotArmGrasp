@@ -1,0 +1,22 @@
+[15.173s] Invoking command in '/home/itheima/dev_ws/src/my_package': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/itheima/dev_ws/build/my_package/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/itheima/dev_ws/install/my_package/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_package build --build-base /home/itheima/dev_ws/build/my_package/build install --record /home/itheima/dev_ws/build/my_package/install.log --single-version-externally-managed install_data
+[19.577s] running egg_info
+[19.580s] writing ../../build/my_package/my_package.egg-info/PKG-INFO
+[19.584s] writing dependency_links to ../../build/my_package/my_package.egg-info/dependency_links.txt
+[19.585s] writing entry points to ../../build/my_package/my_package.egg-info/entry_points.txt
+[19.585s] writing requirements to ../../build/my_package/my_package.egg-info/requires.txt
+[19.585s] writing top-level names to ../../build/my_package/my_package.egg-info/top_level.txt
+[19.585s] reading manifest file '../../build/my_package/my_package.egg-info/SOURCES.txt'
+[19.585s] writing manifest file '../../build/my_package/my_package.egg-info/SOURCES.txt'
+[19.585s] running build
+[19.601s] running build_py
+[19.605s] running install
+[19.605s] running install_lib
+[19.605s] running install_data
+[19.605s] running install_egg_info
+[19.605s] removing '/home/itheima/dev_ws/install/my_package/lib/python3.12/site-packages/my_package-0.0.0-py3.12.egg-info' (and everything under it)
+[19.605s] Copying ../../build/my_package/my_package.egg-info to /home/itheima/dev_ws/install/my_package/lib/python3.12/site-packages/my_package-0.0.0-py3.12.egg-info
+[19.637s] running install_scripts
+[21.920s] Installing hello_node script to /home/itheima/dev_ws/install/my_package/lib/my_package
+[21.924s] Installing my_node script to /home/itheima/dev_ws/install/my_package/lib/my_package
+[21.929s] writing list of installed files to '/home/itheima/dev_ws/build/my_package/install.log'
+[22.257s] Invoked command in '/home/itheima/dev_ws/src/my_package' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/itheima/dev_ws/build/my_package/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/itheima/dev_ws/install/my_package/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_package build --build-base /home/itheima/dev_ws/build/my_package/build install --record /home/itheima/dev_ws/build/my_package/install.log --single-version-externally-managed install_data

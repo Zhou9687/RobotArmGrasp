@@ -1,0 +1,7 @@
+{
+  "package_name": "arm_msg",
+  "non_idl_tuples": [
+    "/home/itheima/dev_ws/src/arm_msg:msg/ArmJointAngles.msg",
+    "/home/itheima/dev_ws/src/arm_msg:srv/RecordControl.srv"
+  ]
+}

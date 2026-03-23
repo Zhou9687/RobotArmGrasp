@@ -1,0 +1,27 @@
+running egg_info
+writing ../../build/arm_pkg/arm_pkg.egg-info/PKG-INFO
+writing dependency_links to ../../build/arm_pkg/arm_pkg.egg-info/dependency_links.txt
+writing entry points to ../../build/arm_pkg/arm_pkg.egg-info/entry_points.txt
+writing requirements to ../../build/arm_pkg/arm_pkg.egg-info/requires.txt
+writing top-level names to ../../build/arm_pkg/arm_pkg.egg-info/top_level.txt
+reading manifest file '../../build/arm_pkg/arm_pkg.egg-info/SOURCES.txt'
+writing manifest file '../../build/arm_pkg/arm_pkg.egg-info/SOURCES.txt'
+running build
+running build_py
+copying arm_pkg/urdf_ik.py -> /home/itheima/dev_ws/build/arm_pkg/build/lib/arm_pkg
+running install
+running install_lib
+copying /home/itheima/dev_ws/build/arm_pkg/build/lib/arm_pkg/urdf_ik.py -> /home/itheima/dev_ws/install/arm_pkg/lib/python3.12/site-packages/arm_pkg
+byte-compiling /home/itheima/dev_ws/install/arm_pkg/lib/python3.12/site-packages/arm_pkg/urdf_ik.py to urdf_ik.cpython-312.pyc
+running install_data
+running install_egg_info
+removing '/home/itheima/dev_ws/install/arm_pkg/lib/python3.12/site-packages/arm_pkg-0.0.0-py3.12.egg-info' (and everything under it)
+Copying ../../build/arm_pkg/arm_pkg.egg-info to /home/itheima/dev_ws/install/arm_pkg/lib/python3.12/site-packages/arm_pkg-0.0.0-py3.12.egg-info
+running install_scripts
+Installing arm_catch_box_node script to /home/itheima/dev_ws/install/arm_pkg/lib/arm_pkg
+Installing arm_joint_node script to /home/itheima/dev_ws/install/arm_pkg/lib/arm_pkg
+Installing arm_playback_node script to /home/itheima/dev_ws/install/arm_pkg/lib/arm_pkg
+Installing arm_record_node script to /home/itheima/dev_ws/install/arm_pkg/lib/arm_pkg
+Installing arm_record_playback_node script to /home/itheima/dev_ws/install/arm_pkg/lib/arm_pkg
+Installing gui_record_playback_node script to /home/itheima/dev_ws/install/arm_pkg/lib/arm_pkg
+writing list of installed files to '/home/itheima/dev_ws/build/arm_pkg/install.log'

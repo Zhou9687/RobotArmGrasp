@@ -1,0 +1,4 @@
+msg/ArmJointAngles.idl
+msg/ArmJointAngles.msg
+srv/RecordControl.idl
+srv/RecordControl.srv

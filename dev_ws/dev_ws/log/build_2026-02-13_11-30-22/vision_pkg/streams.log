@@ -1,0 +1,34 @@
+[3.281s] Invoking command in '/home/itheima/dev_ws/src/vision_pkg': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/itheima/dev_ws/build/vision_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/itheima/dev_ws/install/vision_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/vision_pkg build --build-base /home/itheima/dev_ws/build/vision_pkg/build install --record /home/itheima/dev_ws/build/vision_pkg/install.log --single-version-externally-managed install_data
+[4.141s] running egg_info
+[4.186s] writing ../../build/vision_pkg/vision_pkg.egg-info/PKG-INFO
+[4.188s] writing dependency_links to ../../build/vision_pkg/vision_pkg.egg-info/dependency_links.txt
+[4.189s] writing entry points to ../../build/vision_pkg/vision_pkg.egg-info/entry_points.txt
+[4.190s] writing requirements to ../../build/vision_pkg/vision_pkg.egg-info/requires.txt
+[4.190s] writing top-level names to ../../build/vision_pkg/vision_pkg.egg-info/top_level.txt
+[4.290s] reading manifest file '../../build/vision_pkg/vision_pkg.egg-info/SOURCES.txt'
+[4.291s] writing manifest file '../../build/vision_pkg/vision_pkg.egg-info/SOURCES.txt'
+[4.292s] running build
+[4.292s] running build_py
+[4.293s] copying vision_pkg/hsv_image_node.py -> /home/itheima/dev_ws/build/vision_pkg/build/lib/vision_pkg
+[4.293s] copying vision_pkg/camera_native_node.py -> /home/itheima/dev_ws/build/vision_pkg/build/lib/vision_pkg
+[4.294s] copying vision_pkg/box_detect_node.py -> /home/itheima/dev_ws/build/vision_pkg/build/lib/vision_pkg
+[4.294s] running install
+[4.308s] running install_lib
+[4.352s] copying /home/itheima/dev_ws/build/vision_pkg/build/lib/vision_pkg/hsv_image_node.py -> /home/itheima/dev_ws/install/vision_pkg/lib/python3.12/site-packages/vision_pkg
+[4.352s] copying /home/itheima/dev_ws/build/vision_pkg/build/lib/vision_pkg/camera_native_node.py -> /home/itheima/dev_ws/install/vision_pkg/lib/python3.12/site-packages/vision_pkg
+[4.353s] copying /home/itheima/dev_ws/build/vision_pkg/build/lib/vision_pkg/box_detect_node.py -> /home/itheima/dev_ws/install/vision_pkg/lib/python3.12/site-packages/vision_pkg
+[4.354s] byte-compiling /home/itheima/dev_ws/install/vision_pkg/lib/python3.12/site-packages/vision_pkg/hsv_image_node.py to hsv_image_node.cpython-312.pyc
+[4.357s] byte-compiling /home/itheima/dev_ws/install/vision_pkg/lib/python3.12/site-packages/vision_pkg/camera_native_node.py to camera_native_node.cpython-312.pyc
+[4.359s] byte-compiling /home/itheima/dev_ws/install/vision_pkg/lib/python3.12/site-packages/vision_pkg/box_detect_node.py to box_detect_node.cpython-312.pyc
+[4.361s] running install_data
+[4.361s] copying package.xml -> /home/itheima/dev_ws/install/vision_pkg/share/vision_pkg
+[4.361s] running install_egg_info
+[4.411s] removing '/home/itheima/dev_ws/install/vision_pkg/lib/python3.12/site-packages/vision_pkg-0.0.0-py3.12.egg-info' (and everything under it)
+[4.411s] Copying ../../build/vision_pkg/vision_pkg.egg-info to /home/itheima/dev_ws/install/vision_pkg/lib/python3.12/site-packages/vision_pkg-0.0.0-py3.12.egg-info
+[4.415s] running install_scripts
+[4.775s] Installing box_detect_node script to /home/itheima/dev_ws/install/vision_pkg/lib/vision_pkg
+[4.776s] Installing box_tf_node script to /home/itheima/dev_ws/install/vision_pkg/lib/vision_pkg
+[4.776s] Installing camera_native_node script to /home/itheima/dev_ws/install/vision_pkg/lib/vision_pkg
+[4.776s] Installing hsv_image_node script to /home/itheima/dev_ws/install/vision_pkg/lib/vision_pkg
+[4.778s] writing list of installed files to '/home/itheima/dev_ws/build/vision_pkg/install.log'
+[5.464s] Invoked command in '/home/itheima/dev_ws/src/vision_pkg' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/itheima/dev_ws/build/vision_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/itheima/dev_ws/install/vision_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/vision_pkg build --build-base /home/itheima/dev_ws/build/vision_pkg/build install --record /home/itheima/dev_ws/build/vision_pkg/install.log --single-version-externally-managed install_data

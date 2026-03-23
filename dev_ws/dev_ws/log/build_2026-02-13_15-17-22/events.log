@@ -1,0 +1,87 @@
+[0.000000] (-) TimerEvent: {}
+[0.001150] (-) JobUnselected: {'identifier': 'arm_msg'}
+[0.001315] (-) JobUnselected: {'identifier': 'arm_pkg'}
+[0.001365] (-) JobUnselected: {'identifier': 'my_package'}
+[0.002061] (-) JobUnselected: {'identifier': 'turtle_pkg'}
+[0.002206] (-) JobUnselected: {'identifier': 'vision_pkg'}
+[0.002251] (AI_pkg) JobQueued: {'identifier': 'AI_pkg', 'dependencies': OrderedDict()}
+[0.002289] (AI_pkg) JobStarted: {'identifier': 'AI_pkg'}
+[0.096699] (-) TimerEvent: {}
+[0.197141] (-) TimerEvent: {}
+[0.297753] (-) TimerEvent: {}
+[0.398763] (-) TimerEvent: {}
+[0.499647] (-) TimerEvent: {}
+[0.600413] (-) TimerEvent: {}
+[0.701067] (-) TimerEvent: {}
+[0.802004] (-) TimerEvent: {}
+[0.902772] (-) TimerEvent: {}
+[1.003887] (-) TimerEvent: {}
+[1.104785] (-) TimerEvent: {}
+[1.205993] (-) TimerEvent: {}
+[1.306543] (-) TimerEvent: {}
+[1.407450] (-) TimerEvent: {}
+[1.507916] (-) TimerEvent: {}
+[1.608442] (-) TimerEvent: {}
+[1.709595] (-) TimerEvent: {}
+[1.811038] (-) TimerEvent: {}
+[1.911790] (-) TimerEvent: {}
+[2.012621] (-) TimerEvent: {}
+[2.113903] (-) TimerEvent: {}
+[2.215004] (-) TimerEvent: {}
+[2.233994] (AI_pkg) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/AI_pkg', 'build', '--build-base', '/home/itheima/dev_ws/build/AI_pkg/build', 'install', '--record', '/home/itheima/dev_ws/build/AI_pkg/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/itheima/dev_ws/src/AI_pkg', 'env': {'PYTHON_BASIC_REPL': '1', 'SERVER_SCRIPT_PRODUCT': '/home/itheima/.trae-server/bin/stable-6760d4717bb2d737020d3518f6955593ea520429-debian10/product.json', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'ARCH': 'x86_64', 'SERVER_PACKAGE_NAME': 'Trae-linux-x64-1111401405698_11.tar.gz', 'AI_AGENT': 'TRAE', 'USER': 'itheima', 'SSH_CLIENT': '192.168.67.1 13982 22', 'DISTRO_COMMIT': '6760d4717bb2d737020d3518f6955593ea520429', 'XDG_SESSION_TYPE': 'tty', 'GIT_ASKPASS': '/home/itheima/.trae-server/bin/stable-6760d4717bb2d737020d3518f6955593ea520429-debian10/extensions/git/dist/askpass.sh', 'SERVER_LISTEN_FLAG': '--port=0', 'MANAGER_LOGS_DIR': '/home/itheima/.trae-server/manager-logs/1770953121546_340486', 'SCRIPT_ID': 'c79293227d65aff7dc5c4d71', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib:', 'BROWSER': '/home/itheima/.trae-server/bin/stable-6760d4717bb2d737020d3518f6955593ea520429-debian10/bin/helpers/browser.sh', 'HOME': '/home/itheima', 'OLDPWD': '/home/itheima/dev_ws/src', 'TERM_PROGRAM_VERSION': '1.107.1', 'SERVER_APP_NAME': 'Trae', 'VSCODE_IPC_HOOK_CLI': '/run/user/1000/vscode-ipc-326d40d0-c6de-4fc8-b9f9-61c87d69c70a.sock', 'OS_RELEASE_ID': 'ubuntu', 'TRAE_SANDBOX_CLI_PATH': '/home/itheima/.trae-server/bin/stable-6760d4717bb2d737020d3518f6955593ea520429-debian10/modules/sandbox/trae-sandbox', 'ROS_PYTHON_VERSION': '3', 'TRAE_RESOLVE_TYPE': 'ssh', 'PAGER': '', 'VSCODE_GIT_ASKPASS_MAIN': '/home/itheima/.trae-server/bin/stable-6760d4717bb2d737020d3518f6955593ea520429-debian10/extensions/git/dist/askpass-main.js', 'SERVER_DOWNLOAD_PREFIX': 'https://lf-cdn.trae.com.cn/obj/trae-com-cn/pkg/server/releases/stable/6760d4717bb2d737020d3518f6955593ea520429/linux-debian10/', 'PS1': '\\n(TraeAI-6) \\w [$?] $', 'VSCODE_GIT_ASKPASS_NODE': '/home/itheima/.trae-server/bin/stable-6760d4717bb2d737020d3518f6955593ea520429-debian10/node', 'TRAE_AI_SHELL_ID': '6', 'NO_USE_FETCH': '', 'TRAE_SANDBOX_SOURCE_FLAG_PATH': '/tmp/sandbox-source-flag-07690cab-22ed-4968-9208-28c4903ebe29', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'BUNDLED_DEBUGPY_PATH': '/home/itheima/.trae-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/libs/debugpy', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'SERVER_DIR': '/home/itheima/.trae-server/bin/stable-6760d4717bb2d737020d3518f6955593ea520429-debian10', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'TRAE_SANDBOX_STORAGE_PATH': '/home/itheima/.trae-server/ai-agent/sandbox', 'SAFE_RM_AUTO_ADD_TEMP': '1', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'itheima', 'SAFE_RM_DENIED_PATH': '/home/itheima/dev_ws/.vscode:/home/itheima/dev_ws/.vscode:/home/itheima/dev_ws/.trae:/home/itheima/dev_ws/.trae:/home/itheima/dev_ws/.git:/home/itheima/dev_ws/.git', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TRAE_REMOTE_SKIP_REMOTE_CHECK': '', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'DISTRO_VERSION': '1.107.1', 'XDG_SESSION_ID': '8', 'SERVER_INITIAL_EXTENSIONS': '', 'TRAE_SANDBOX_LOG_DIR': '/home/itheima/.trae-server/manager-logs/1770953121546_340486/Modular', 'EXTRACT_RETRY_COUNT': '0', 'TRAE_DETECT_COUNTRY_CODE': '', 'AHA_RUNTIME_DIR': '/home/itheima/.trae-server/socks/4594/6760d47', 'HISTCONTROL': 'ignorespace', 'vscode_base_dir': '/home/itheima/.trae-server', 'PATH': '\\home\\itheima/.trae-server/tools/trae-gopls/current:\\home\\itheima/.trae-server/sdks/workspaces/ace97eb0/versions/node/current:\\home\\itheima/.trae-server/sdks/versions/node/current:\\home\\itheima/.trae-server/tools/trae-gopls/current:\\home\\itheima/.trae-server/sdks/workspaces/ace97eb0/versions/node/current:\\home\\itheima/.trae-server/sdks/versions/node/current:/home/itheima/.trae-server/bin/stable-6760d4717bb2d737020d3518f6955593ea520429-debian10/bin/remote-cli:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/itheima/.trae-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/scripts/noConfigScripts', 'PLATFORM': 'linux', 'DISTRO_QUALITY': 'stable', 'XDG_RUNTIME_DIR': '/run/user/1000', 'SERVER_SCRIPT': '/home/itheima/.trae-server/bin/stable-6760d4717bb2d737020d3518f6955593ea520429-debian10/index_trae.js', 'FILESYSTEM_CASE_SENSITIVE': 'true', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/home/itheima/.trae-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-f1d63b5d414e3bdf.txt', 'LANG': 'zh_CN.UTF-8', 'PYTHONSTARTUP': '/home/itheima/.trae-server/data/User/workspaceStorage/ace97eb09d01d6ba12e8fe713876833b/ms-python.python/pythonrc.py', 'SERVER_PIDFILE': '/home/itheima/.trae-server/.stable-6760d4717bb2d737020d3518f6955593ea520429.pid', 'TRAE_SANDBOX_CONFIG_NAME': '697e0036efc9b5849a769e73', 'SERVER_LOGS_DIR': '/home/itheima/.trae-server/logs', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'DOWNLOAD_RETRY_COUNT': '0', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-7f837b2386.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', '__trae_PS1': '\\n(TraeAI-6) \\w [$?] $', 'SERVER_HOST': '127.0.0.1', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'SERVER_LOGFILE': '/home/itheima/.trae-server/.stable-6760d4717bb2d737020d3518f6955593ea520429.log', 'TRAE_SANDBOX_TRACE_FILE': '/tmp/trae_sandbox_trace_6763f752-06b8-4585-94ce-219eedc4184d.jsonl', 'TRAE_STORE_REGION': 'SG', 'DISTRO_VSCODIUM_RELEASE': '', 'TMP_DIR': '/run/user/1000', 'SERVER_TOKENFILE': '/home/itheima/.trae-server/.stable-6760d4717bb2d737020d3518f6955593ea520429.token', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'GIT_PAGER': '', 'TRAE_REMOTE_EXTENSION_REGION': 'cn', 'SERVER_EXTENSIONS_DIR': '/home/itheima/.trae-server/extensions', 'PWD': '/home/itheima/dev_ws/build/AI_pkg', 'SAFE_RM_ALLOWED_PATH': '/home/itheima/dev_ws:/home/itheima/dev_ws', 'SERVER_APP_VERSION': '', 'TERM_PRODUCT': 'Trae', 'SSH_CONNECTION': '192.168.67.1 13982 192.168.67.136 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'SERVER_ARCH': 'x64', 'PYTHONPATH': '/home/itheima/dev_ws/build/AI_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/itheima/dev_ws/install/AI_pkg/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'SAFE_RM_PROTECTION_FLAG': '/tmp/safe-rm-protection-flag-a659392f-4908-45dd-aeba-3ef1770134a9', 'TRAE_DETECT_REGION': 'CN', 'COLCON': '1', 'SAFE_RM_SOURCE_FLAG': '/tmp/safe-rm-source-flag-4b8062ea-bf68-44fa-9b09-a464264ab585', 'SERVER_APP_QUALITY': 'stable', 'SERVER_DATA_DIR': '/home/itheima/.trae-server', 'REMOTE_VERSION': '1111401405698_11', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[2.315676] (-) TimerEvent: {}
+[2.416729] (-) TimerEvent: {}
+[2.517637] (-) TimerEvent: {}
+[2.618540] (-) TimerEvent: {}
+[2.719624] (-) TimerEvent: {}
+[2.820915] (-) TimerEvent: {}
+[2.921546] (-) TimerEvent: {}
+[2.925881] (AI_pkg) StdoutLine: {'line': b'running egg_info\n'}
+[2.926729] (AI_pkg) StdoutLine: {'line': b'creating ../../build/AI_pkg/AI_pkg.egg-info\n'}
+[2.976572] (AI_pkg) StdoutLine: {'line': b'writing ../../build/AI_pkg/AI_pkg.egg-info/PKG-INFO\n'}
+[2.978591] (AI_pkg) StdoutLine: {'line': b'writing dependency_links to ../../build/AI_pkg/AI_pkg.egg-info/dependency_links.txt\n'}
+[2.979067] (AI_pkg) StdoutLine: {'line': b'writing entry points to ../../build/AI_pkg/AI_pkg.egg-info/entry_points.txt\n'}
+[2.979284] (AI_pkg) StdoutLine: {'line': b'writing requirements to ../../build/AI_pkg/AI_pkg.egg-info/requires.txt\n'}
+[2.979742] (AI_pkg) StdoutLine: {'line': b'writing top-level names to ../../build/AI_pkg/AI_pkg.egg-info/top_level.txt\n'}
+[2.979879] (AI_pkg) StdoutLine: {'line': b"writing manifest file '../../build/AI_pkg/AI_pkg.egg-info/SOURCES.txt'\n"}
+[3.021901] (-) TimerEvent: {}
+[3.090071] (AI_pkg) StdoutLine: {'line': b"reading manifest file '../../build/AI_pkg/AI_pkg.egg-info/SOURCES.txt'\n"}
+[3.091868] (AI_pkg) StdoutLine: {'line': b"writing manifest file '../../build/AI_pkg/AI_pkg.egg-info/SOURCES.txt'\n"}
+[3.093872] (AI_pkg) StdoutLine: {'line': b'running build\n'}
+[3.094129] (AI_pkg) StdoutLine: {'line': b'running build_py\n'}
+[3.094244] (AI_pkg) StdoutLine: {'line': b'creating /home/itheima/dev_ws/build/AI_pkg/build\n'}
+[3.094890] (AI_pkg) StdoutLine: {'line': b'creating /home/itheima/dev_ws/build/AI_pkg/build/lib\n'}
+[3.095114] (AI_pkg) StdoutLine: {'line': b'creating /home/itheima/dev_ws/build/AI_pkg/build/lib/AI_pkg\n'}
+[3.095225] (AI_pkg) StdoutLine: {'line': b'copying AI_pkg/llm_agent_node.py -> /home/itheima/dev_ws/build/AI_pkg/build/lib/AI_pkg\n'}
+[3.095676] (AI_pkg) StdoutLine: {'line': b'copying AI_pkg/mcp_server_node.py -> /home/itheima/dev_ws/build/AI_pkg/build/lib/AI_pkg\n'}
+[3.095925] (AI_pkg) StdoutLine: {'line': b'copying AI_pkg/__init__.py -> /home/itheima/dev_ws/build/AI_pkg/build/lib/AI_pkg\n'}
+[3.096950] (AI_pkg) StdoutLine: {'line': b'running install\n'}
+[3.109807] (AI_pkg) StdoutLine: {'line': b'running install_lib\n'}
+[3.122144] (-) TimerEvent: {}
+[3.169444] (AI_pkg) StdoutLine: {'line': b'creating /home/itheima/dev_ws/install/AI_pkg/lib/python3.12/site-packages/AI_pkg\n'}
+[3.170714] (AI_pkg) StdoutLine: {'line': b'copying /home/itheima/dev_ws/build/AI_pkg/build/lib/AI_pkg/llm_agent_node.py -> /home/itheima/dev_ws/install/AI_pkg/lib/python3.12/site-packages/AI_pkg\n'}
+[3.170880] (AI_pkg) StdoutLine: {'line': b'copying /home/itheima/dev_ws/build/AI_pkg/build/lib/AI_pkg/mcp_server_node.py -> /home/itheima/dev_ws/install/AI_pkg/lib/python3.12/site-packages/AI_pkg\n'}
+[3.170945] (AI_pkg) StdoutLine: {'line': b'copying /home/itheima/dev_ws/build/AI_pkg/build/lib/AI_pkg/__init__.py -> /home/itheima/dev_ws/install/AI_pkg/lib/python3.12/site-packages/AI_pkg\n'}
+[3.171703] (AI_pkg) StdoutLine: {'line': b'byte-compiling /home/itheima/dev_ws/install/AI_pkg/lib/python3.12/site-packages/AI_pkg/llm_agent_node.py to llm_agent_node.cpython-312.pyc\n'}
+[3.172755] (AI_pkg) StdoutLine: {'line': b'byte-compiling /home/itheima/dev_ws/install/AI_pkg/lib/python3.12/site-packages/AI_pkg/mcp_server_node.py to mcp_server_node.cpython-312.pyc\n'}
+[3.174043] (AI_pkg) StdoutLine: {'line': b'byte-compiling /home/itheima/dev_ws/install/AI_pkg/lib/python3.12/site-packages/AI_pkg/__init__.py to __init__.cpython-312.pyc\n'}
+[3.174299] (AI_pkg) StdoutLine: {'line': b'running install_data\n'}
+[3.174945] (AI_pkg) StdoutLine: {'line': b'creating /home/itheima/dev_ws/install/AI_pkg/share/ament_index\n'}
+[3.175086] (AI_pkg) StdoutLine: {'line': b'creating /home/itheima/dev_ws/install/AI_pkg/share/ament_index/resource_index\n'}
+[3.175143] (AI_pkg) StdoutLine: {'line': b'creating /home/itheima/dev_ws/install/AI_pkg/share/ament_index/resource_index/packages\n'}
+[3.175191] (AI_pkg) StdoutLine: {'line': b'copying resource/AI_pkg -> /home/itheima/dev_ws/install/AI_pkg/share/ament_index/resource_index/packages\n'}
+[3.175242] (AI_pkg) StdoutLine: {'line': b'copying package.xml -> /home/itheima/dev_ws/install/AI_pkg/share/AI_pkg\n'}
+[3.175793] (AI_pkg) StdoutLine: {'line': b'running install_egg_info\n'}
+[3.222461] (-) TimerEvent: {}
+[3.225037] (AI_pkg) StdoutLine: {'line': b'Copying ../../build/AI_pkg/AI_pkg.egg-info to /home/itheima/dev_ws/install/AI_pkg/lib/python3.12/site-packages/AI_pkg-0.0.0-py3.12.egg-info\n'}
+[3.228457] (AI_pkg) StdoutLine: {'line': b'running install_scripts\n'}
+[3.322857] (-) TimerEvent: {}
+[3.423516] (-) TimerEvent: {}
+[3.525046] (-) TimerEvent: {}
+[3.547024] (AI_pkg) StdoutLine: {'line': b'Installing llm_agent_node script to /home/itheima/dev_ws/install/AI_pkg/lib/AI_pkg\n'}
+[3.547933] (AI_pkg) StdoutLine: {'line': b'Installing mcp_server_node script to /home/itheima/dev_ws/install/AI_pkg/lib/AI_pkg\n'}
+[3.548061] (AI_pkg) StdoutLine: {'line': b"writing list of installed files to '/home/itheima/dev_ws/build/AI_pkg/install.log'\n"}
+[3.627038] (AI_pkg) CommandEnded: {'returncode': 0}
+[3.630097] (-) TimerEvent: {}
+[3.649910] (AI_pkg) JobEnded: {'identifier': 'AI_pkg', 'rc': 0}
+[3.651528] (-) EventReactorShutdown: {}
